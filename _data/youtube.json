@@ -202,16 +202,30 @@
    "published": "2026-11-07",
    "thumbnail": "https://i.ytimg.com/vi/iFSCPvhZoK8/hqdefault.jpg",
    "description": "Try Lian Wu (Mac): https://lianwu.app/yt\n\nNext month's ad budget? Ask three AIs. Open Roundtable from Guilds and choose Challenge a plan. Ask how to sell next month, and attach your ads, your plan and…"
-  },
-  {
-   "id": "eVA-QwHEf6I",
-   "title": "Roundtable: three AIs argue your decision, then sum it up",
-   "published": "2026-11-06",
-   "thumbnail": "https://i.ytimg.com/vi/eVA-QwHEf6I/hqdefault.jpg",
-   "description": "Try Lian Wu (Mac): https://lianwu.app/yt\n\nBig decision? Don't ask just one AI. Open Roundtable from Guilds and pick the kind of discussion: make a decision, brainstorm ideas, challenge a plan, or expl…"
   }
  ],
  "shorts": [
+  {
+   "id": "th1iMjgVPOg",
+   "title": "Made in a Game Engine: 5 New Things in Godot 4.8 #Shorts",
+   "published": "2026-11-28T19:27:51+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/th1iMjgVPOg/hqdefault.jpg",
+   "description": "The space shots at the start came out of Godot, a free and open-source game engine; we use it to animate planets and spacecraft for our space videos. Godot 4.8 just reached its first release candidate…"
+  },
+  {
+   "id": "PhzKY_0hDm0",
+   "title": "A Spaceship Named for Apollo 13's Jim Lovell Launches Sunday #Shorts",
+   "published": "2026-11-28T17:34:18+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/PhzKY_0hDm0/hqdefault.jpg",
+   "description": "A cargo ship named for Apollo 13's Jim Lovell launches Sunday. Northrop Grumman's Cygnus XL, the S.S. James \"Jim\" A. Lovell, is set to lift off on a SpaceX Falcon 9 from Space Launch Complex 40 at Cap…"
+  },
+  {
+   "id": "_gnYfJWlw9s",
+   "title": "Astra Means \"Stars.\" Now It Hunts Planets #Shorts",
+   "published": "2026-11-28T12:00:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/_gnYfJWlw9s/hqdefault.jpg",
+   "description": "Astra means \"stars.\" Now it hunts planets. OpenAI engineer Kevin Bond, who photographs the night sky, used Codex to search old public data from NASA's Kepler telescope: about 100,000 stars. One AI age…"
+  },
   {
    "id": "3A9dNIA7_lY",
    "title": "It Took 5 AIs to Find 15,072 Cosmic Lenses #Shorts",
@@ -526,27 +540,6 @@
    "published": "2026-11-11T16:08:21+00:00",
    "thumbnail": "https://i.ytimg.com/vi/JAM3ToAoGhM/hqdefault.jpg",
    "description": "One prompt, and a team of Gemini 4 Carbon agents turned historical photos and engineering plates into an interactive 3D exhibition of how the Eiffel Tower was built.\n\n- /swarm in Google Antigravity (p…"
-  },
-  {
-   "id": "Fq5_8aXsh0U",
-   "title": "Talk it out, Claude draws the whiteboard #Shorts",
-   "published": "2026-11-11T12:03:54+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Fq5_8aXsh0U/hqdefault.jpg",
-   "description": "Talk through a messy plan out loud, and Claude turns it into a whiteboard your whole team can edit live.\n\n- Claude Whiteboards (beta): dictate a brain dump; Claude groups the ideas, puts the steps in …"
-  },
-  {
-   "id": "ObCN9It1nfg",
-   "title": "No ice: should the cafe fill the cup? Three AIs debated it (narrated) | Roundtable #Shorts",
-   "published": "2026-11-10T14:31:55+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/ObCN9It1nfg/hqdefault.jpg",
-   "description": "Lian Wu（Mac）: https://lianwu.app/yt\n\n這一版是我自己用中文配音。\n\n客人點冰飲選去冰或少冰，杯子會空出一截，店家要不要補滿？我在 Roundtable 讓三個 AI 討論了三輪，題目是咖啡店店長的兩個做法：\nA. 免費用飲料補滿。\nB. 預設不補，只給原配方的飲料量，但客人可以加價（例如 15 元）補滿。\n三個 AI 各用不同的模型，思考程度都設「低」。\n\n- …"
-  },
-  {
-   "id": "Vmt7JkrKWIY",
-   "title": "No ice or less ice: should the cafe fill the cup? Three AIs debated it | Roundtable #Shorts",
-   "published": "2026-11-10T05:01:36+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Vmt7JkrKWIY/hqdefault.jpg",
-   "description": "Lian Wu（Mac）: https://lianwu.app/yt\n\n客人點冰飲選去冰或少冰，杯子會空出一截，店家要不要補滿？我在 Roundtable 讓三個 AI 討論了三輪，題目是咖啡店店長的兩個做法：\nA. 免費用飲料補滿。\nB. 預設不補，只給原配方的飲料量，但客人可以加價（例如 15 元）補滿。\n三個 AI 各用不同的模型，思考程度都設「低」。\n\n- Ella（GPT-6 Luna…"
   }
  ]
 }
