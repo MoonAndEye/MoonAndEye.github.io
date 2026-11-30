@@ -181,30 +181,16 @@
    "published": "2026-11-10",
    "thumbnail": "https://i.ytimg.com/vi/U2XJam5H3Lg/hqdefault.jpg",
    "description": "Claude Fable 5.2 is out. Here's what's new, from Anthropic's announcement of November 9, 2026.\n\nOne Anthropic engineer gave it an empty folder. Eight days and over 1,000 subagents later, it had an ope…"
-  },
-  {
-   "id": "f7AhPYTHkRk",
-   "title": "How I actually use ChatGPT Images 2.6 (Part 2)",
-   "published": "2026-11-08",
-   "thumbnail": "https://i.ytimg.com/vi/f7AhPYTHkRk/hqdefault.jpg",
-   "description": "Lian Wu, the Mac app I'm building to switch AI models mid-conversation: https://lianwu.app/yt\n\nPart 2: how I actually use ChatGPT Images 2.6, in my own work.\nPart 1, where I tested what's new:    • I …"
-  },
-  {
-   "id": "41HjLEeBkOU",
-   "title": "I tested ChatGPT Images 2.6: GIFs, saved references, SVG",
-   "published": "2026-11-07",
-   "thumbnail": "https://i.ytimg.com/vi/41HjLEeBkOU/hqdefault.jpg",
-   "description": "Lian Wu, the desktop app I'm building to switch AI models mid-conversation: https://lianwu.app/yt\n\nChatGPT can now make GIFs. I tested everything new in Images 2.6 on my own account. Here is what actu…"
-  },
-  {
-   "id": "iFSCPvhZoK8",
-   "title": "Next month's ad budget? Ask three AIs (Roundtable)",
-   "published": "2026-11-07",
-   "thumbnail": "https://i.ytimg.com/vi/iFSCPvhZoK8/hqdefault.jpg",
-   "description": "Try Lian Wu (Mac): https://lianwu.app/yt\n\nNext month's ad budget? Ask three AIs. Open Roundtable from Guilds and choose Challenge a plan. Ask how to sell next month, and attach your ads, your plan and…"
   }
  ],
  "shorts": [
+  {
+   "id": "yfzMAS7KkdY",
+   "title": "The Riemann Hypothesis Proof Got 200x Shorter. Still Unread #Shorts",
+   "published": "2026-11-29T18:01:26+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/yfzMAS7KkdY/hqdefault.jpg",
+   "description": "The proof of the Riemann Hypothesis was 17 million lines of code. Five days later a second version had about 76,000: roughly 200 times less. A mathematician at Anthropic found the proof working with C…"
+  },
   {
    "id": "th1iMjgVPOg",
    "title": "Made in a Game Engine: 5 New Things in Godot 4.8 #Shorts",
@@ -533,13 +519,6 @@
    "published": "2026-11-12T14:36:43+00:00",
    "thumbnail": "https://i.ytimg.com/vi/MeBPrHX73b0/hqdefault.jpg",
    "description": "Grok Bot 1.0 is xAI's move from chatbot to AI teammate: a bot your whole team shares, that joins your meetings and does real work.\n\n- Team Bots: several people work with the same bot instead of making…"
-  },
-  {
-   "id": "JAM3ToAoGhM",
-   "title": "One prompt, a team of agents: Gemini 4 Carbon #Shorts",
-   "published": "2026-11-11T16:08:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/JAM3ToAoGhM/hqdefault.jpg",
-   "description": "One prompt, and a team of Gemini 4 Carbon agents turned historical photos and engineering plates into an interactive 3D exhibition of how the Eiffel Tower was built.\n\n- /swarm in Google Antigravity (p…"
   }
  ]
 }
