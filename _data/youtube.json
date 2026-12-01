@@ -1,6 +1,41 @@
 {
  "videos": [
   {
+   "id": "cuhIVfPST_4",
+   "title": "I Built 4 Godot Scenes for $0: Free and Paid Game Assets for Godot (2026)",
+   "published": "2026-11-30",
+   "thumbnail": "https://i.ytimg.com/vi/cuhIVfPST_4/hqdefault.jpg",
+   "description": "Four scenes in Godot: a camp, a dungeon maze, a treasure room and a farm village. 1,540 models, all from Kenney's free kits (CC0), and I spent $0. Then the rest of the guide for Godot developers: what…"
+  },
+  {
+   "id": "VX3RL4bVt-g",
+   "title": "The Riemann Hypothesis Proof Got 200x Shorter. Still No Mathematician Has Read It All",
+   "published": "2026-11-29",
+   "thumbnail": "https://i.ytimg.com/vi/VX3RL4bVt-g/hqdefault.jpg",
+   "description": "One week after a machine-checked proof of the Riemann Hypothesis was released, a second version cut it from 17 million lines of code to about 76,000. In the same week at least six reading guides appea…"
+  },
+  {
+   "id": "tnlIwo50Fuw",
+   "title": "Godot 4.8: What's New, Tested on a Real Project",
+   "published": "2026-11-29",
+   "thumbnail": "https://i.ytimg.com/vi/tnlIwo50Fuw/hqdefault.jpg",
+   "description": "We moved a real project to Godot 4.8 RC 1: the Earth scene behind our space videos. Nothing broke. Zero files changed, the same picture, the same render time. Then we went through what is new in 4.8, …"
+  },
+  {
+   "id": "x57ZHLOMJW4",
+   "title": "He Searched 100,000 Stars From His Laptop. Two Signals Stood Out",
+   "published": "2026-11-28",
+   "thumbnail": "https://i.ytimg.com/vi/x57ZHLOMJW4/hqdefault.jpg",
+   "description": "OpenAI engineer Kevin Bond photographs the night sky. He used Codex, OpenAI's coding agent, to search old public data from NASA's Kepler telescope: about 100,000 stars. In this film he tells the story…"
+  },
+  {
+   "id": "vfon4EEfoXI",
+   "title": "Uranus and Neptune Are Twins. Why Does Neptune Leak 5× More Heat?",
+   "published": "2026-11-28",
+   "thumbnail": "https://i.ytimg.com/vi/vfon4EEfoXI/hqdefault.jpg",
+   "description": "Uranus and Neptune are almost the same size and made of almost the same stuff. Neptune is one and a half times farther from the Sun and gets less than half as much sunlight, yet both glow like a body …"
+  },
+  {
    "id": "J9iMb42H4Qk",
    "title": "We Hit an Asteroid in 2022. Here's What It Looks Like Now",
    "published": "2026-11-26",
@@ -174,16 +209,23 @@
    "published": "2026-11-11",
    "thumbnail": "https://i.ytimg.com/vi/HzpYayj-8JY/hqdefault.jpg",
    "description": "Talk through a messy plan out loud, and Claude turns it into a whiteboard your whole team can edit live. Here's what Anthropic launched on November 10, 2026: Claude Whiteboards, Claude Sheets, and Cla…"
-  },
-  {
-   "id": "U2XJam5H3Lg",
-   "title": "Claude Fable 5.2 built an operating system. Here's what else is new",
-   "published": "2026-11-10",
-   "thumbnail": "https://i.ytimg.com/vi/U2XJam5H3Lg/hqdefault.jpg",
-   "description": "Claude Fable 5.2 is out. Here's what's new, from Anthropic's announcement of November 9, 2026.\n\nOne Anthropic engineer gave it an empty folder. Eight days and over 1,000 subagents later, it had an ope…"
   }
  ],
  "shorts": [
+  {
+   "id": "O-t-aQXe1lE",
+   "title": "Steam Cancelled Next Fest: Too Many Games to Review #Shorts",
+   "published": "2026-12-01T07:05:28+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/O-t-aQXe1lE/hqdefault.jpg",
+   "description": "Steam has cancelled its February 2027 Next Fest (Feb 22 – Mar 1), with no replacement event. Valve's reason: so many games, demos and DLC are shipping that its review queue is badly delayed, and it ge…"
+  },
+  {
+   "id": "aTEdoUxFHus",
+   "title": "4 Godot Scenes for $0: Every Model Free and Public Domain #Shorts",
+   "published": "2026-12-01T06:12:06+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/aTEdoUxFHus/hqdefault.jpg",
+   "description": "Four scenes in Godot: a camp, a dungeon maze, a treasure room and a farm village. Every model came from Kenney's free kits, and I spent $0.\n\nThe farm alone uses 1,178 models. Kenney's assets are publi…"
+  },
   {
    "id": "yfzMAS7KkdY",
    "title": "The Riemann Hypothesis Proof Got 200x Shorter. Still Unread #Shorts",
@@ -505,20 +547,6 @@
    "published": "2026-11-12T15:56:27+00:00",
    "thumbnail": "https://i.ytimg.com/vi/oLSIBvpj718/hqdefault.jpg",
    "description": "Jensen Huang has resigned as NVIDIA's President, CEO and a member of the Board, effective immediately. The facts from NVIDIA's own press release (Nov 12, 2026):\n\n- Colette Kress, NVIDIA's CFO since 20…"
-  },
-  {
-   "id": "hPGd1YUmgqg",
-   "title": "Anthropic's IPO in 60 seconds #Shorts",
-   "published": "2026-11-12T14:44:17+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/hPGd1YUmgqg/hqdefault.jpg",
-   "description": "Anthropic filed to go public: $70 to $78 a share, on the Nasdaq, under the ticker ANT. What its own S-1/A says, in under a minute.\n\n- At the $74 midpoint, the offering is about $61 billion. For scale:…"
-  },
-  {
-   "id": "MeBPrHX73b0",
-   "title": "Grok Bot 1.0: an AI teammate, not a chat window #Shorts",
-   "published": "2026-11-12T14:36:43+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/MeBPrHX73b0/hqdefault.jpg",
-   "description": "Grok Bot 1.0 is xAI's move from chatbot to AI teammate: a bot your whole team shares, that joins your meetings and does real work.\n\n- Team Bots: several people work with the same bot instead of making…"
   }
  ]
 }
