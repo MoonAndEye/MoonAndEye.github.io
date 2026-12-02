@@ -156,7 +156,7 @@
   },
   {
    "id": "R3UFmDK8Gdw",
-   "title": "Anthropic IPO 完整解析：申報文件到底寫了什麼",
+   "title": "Anthropic 上市前的申報文件寫了什麼（ANT 已於 11/19 上市）",
    "published": "2026-11-14",
    "thumbnail": "https://i.ytimg.com/vi/R3UFmDK8Gdw/hqdefault.jpg",
    "description": "Anthropic 申請上市了：每股 70 到 78 美元，在 Nasdaq 掛牌，股票代號 ANT。這集我直接用它 2026 年 11 月 10 日送給美國證管會 SEC 的申報文件（S-1/A）、官方 IPO 簡報和路演影片來看這次 IPO。來自新聞報導的內容，片中都會標明是報導。這是我用中文自己配音的版本。\n\n發行條件：825,000,000 股 Class A 普通股，其中約 8 億 10…"
@@ -191,7 +191,7 @@
   },
   {
    "id": "TOHgiuxBQGI",
-   "title": "Anthropic's IPO, explained: what the S-1 actually says",
+   "title": "Anthropic's S-1 Before the IPO: What the Filing Said (ANT Listed Nov 19)",
    "published": "2026-11-12",
    "thumbnail": "https://i.ytimg.com/vi/TOHgiuxBQGI/hqdefault.jpg",
    "description": "Anthropic filed to go public: $70 to $78 a share, on the Nasdaq, under the ticker ANT. Here is what its own S-1/A (filed with the SEC on November 10, 2026), its IPO fact sheet and its roadshow video s…"
@@ -202,16 +202,51 @@
    "published": "2026-11-11",
    "thumbnail": "https://i.ytimg.com/vi/HV3eVHoWzDw/hqdefault.jpg",
    "description": "One prompt, and a team of Gemini 4 Carbon agents turned historical photos and engineering plates into an interactive 3D exhibition of how the Eiffel Tower was built. Here's what Google made available …"
-  },
-  {
-   "id": "HzpYayj-8JY",
-   "title": "Claude Whiteboards, Sheets and Data, explained",
-   "published": "2026-11-11",
-   "thumbnail": "https://i.ytimg.com/vi/HzpYayj-8JY/hqdefault.jpg",
-   "description": "Talk through a messy plan out loud, and Claude turns it into a whiteboard your whole team can edit live. Here's what Anthropic launched on November 10, 2026: Claude Whiteboards, Claude Sheets, and Cla…"
   }
  ],
  "shorts": [
+  {
+   "id": "QZjr9FtCpxA",
+   "title": "NASA's Jupiter Probe Is Coming Back to Earth, on Purpose #Shorts",
+   "published": "2026-12-02T11:55:02+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/QZjr9FtCpxA/hqdefault.jpg",
+   "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On Thursday, December 3, it swings back past Earth, within about 3,140 to 3,450 kilometers (1,950 to 2,133 miles) of the surface, …"
+  },
+  {
+   "id": "TuAXek8JMH4",
+   "title": "An AI gave this guard eyes in 2 minutes #Shorts",
+   "published": "2026-12-02T05:39:44+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/TuAXek8JMH4/hqdefault.jpg",
+   "description": "An AI gave this guard eyes in two minutes.\n\nThe idea comes from an Unreal plugin on Fab, NPC Eyes Sight System PRO by BitProtectStudio, free until December 15. The agent never read the plugin's code, …"
+  },
+  {
+   "id": "gieUqh-YxLY",
+   "title": "Warren Buffett Has Died at 96. His Best Investment Wasn't a Stock #Shorts",
+   "published": "2026-12-02T03:07:11+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/gieUqh-YxLY/hqdefault.jpg",
+   "description": "Warren Buffett has died at 96, Berkshire Hathaway announced on December 1, 2026. Last week he was still talking business with Berkshire's CEO, Greg Abel, over a Dilly Bar.\n\nHe bought his first stock a…"
+  },
+  {
+   "id": "SeeGJz3wHb8",
+   "title": "OpenAI Will Pay Companies to Attack Their Own Software #Shorts",
+   "published": "2026-12-02T01:28:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/SeeGJz3wHb8/hqdefault.jpg",
+   "description": "OpenAI will pay companies to attack their own software. At AWS re:Invent, OpenAI announced GPT-6.2 Cyber, its new security model, with early access for eligible customers through the OpenAI API, Codex…"
+  },
+  {
+   "id": "-xeF0igCyiA",
+   "title": "Jensen Huang Told Congress He Made \"Serious Mistakes\" #Shorts",
+   "published": "2026-12-01T16:22:38+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/-xeF0igCyiA/hqdefault.jpg",
+   "description": "Jensen Huang's written statement for a closed-door interview with two House committees (Foreign Affairs and the China Select Committee) on December 1, 2026, in his own words:\n\nOn export controls: \"Nvi…"
+  },
+  {
+   "id": "kwtUJqQxho8",
+   "title": "NVIDIA's Newest AI Data Center Won't Be on Earth #Shorts",
+   "published": "2026-12-01T15:41:47+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/kwtUJqQxho8/hqdefault.jpg",
+   "description": "NVIDIA's newest AI data center is built for orbit. Kyber Galaxy, announced on December 1 at GTC Washington, D.C., packs 72 Rubin GPUs and 36 Vera CPUs into a space-qualified box: the same compute dens…"
+  },
   {
    "id": "O-t-aQXe1lE",
    "title": "Steam Cancelled Next Fest: Too Many Games to Review #Shorts",
@@ -505,48 +540,6 @@
    "published": "2026-11-14T17:31:52+00:00",
    "thumbnail": "https://i.ytimg.com/vi/-z8uaPCvKqM/hqdefault.jpg",
    "description": "Google paired two AI models: a big one that plans, and a fast one that does the work. This is Orchestrator in Google Antigravity, with Gemini 4 Carbon and the new Gemini 4 Hydrogen, in under a minute.…"
-  },
-  {
-   "id": "qqAoyf-NsAc",
-   "title": "ChatGPT Wallet: how an AI agent pays without your card number #Shorts",
-   "published": "2026-11-14T17:31:22+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/qqAoyf-NsAc/hqdefault.jpg",
-   "description": "An AI agent paid $66.30, and it never got the real card number. This is OpenAI's ChatGPT Wallet, launched on November 13, 2026, in under a minute. From OpenAI's announcement and its own demo video; no…"
-  },
-  {
-   "id": "Yqba7A8_8Vo",
-   "title": "Anthropic 申請上市：一分鐘看申報文件的重點 #Shorts",
-   "published": "2026-11-14T17:14:47+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Yqba7A8_8Vo/hqdefault.jpg",
-   "description": "Anthropic 申請上市了：每股 70 到 78 美元，在 Nasdaq 掛牌，股票代號 ANT。以下都來自它 2026 年 11 月 10 日送給美國證管會 SEC 的申報文件（S-1/A）和官方 IPO 簡報。這是我用中文自己配音的版本。\n\n- 用中間價 74 美元算，這次募資約 610 億美元。沙烏地阿美 2019 年募了 256 億美元；SpaceX 2026 年 6 月募了 750 …"
-  },
-  {
-   "id": "hr0_FoBpWI0",
-   "title": "Your AI agent writes outdated web code. Chrome has a fix. #Shorts",
-   "published": "2026-11-14T16:52:11+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/hr0_FoBpWI0/hqdefault.jpg",
-   "description": "Your AI coding agent is writing outdated web code, and Google Chrome has a fix: Modern Web Guidance. Everything here comes from the project's README, as read on November 15, 2026. This is a breakdown …"
-  },
-  {
-   "id": "PzGQn67dzOI",
-   "title": "Why one Microsoft glitch took down Outlook, Teams and Copilot #Shorts",
-   "published": "2026-11-14T08:02:45+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/PzGQn67dzOI/hqdefault.jpg",
-   "description": "One Microsoft problem took down Outlook, Teams and Copilot, and even the Microsoft 365 connectors in ChatGPT and Claude. Downdetector got outage reports from 74 countries and territories.\n\nWhat Micros…"
-  },
-  {
-   "id": "__QuaA-d5bg",
-   "title": "黃仁勳辭去 NVIDIA 執行長：新聞稿說了什麼 #Shorts",
-   "published": "2026-11-13T05:02:27+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/__QuaA-d5bg/hqdefault.jpg",
-   "description": "黃仁勳辭去 NVIDIA 總裁、執行長和董事職務，立即生效。以下只根據 NVIDIA 2026 年 11 月 12 日的新聞稿：\n\n- 財務長 Colette Kress（2013 年起任職）接任代理執行長，並繼續兼任財務長，直到正式執行長產生。董事會會從公司內外尋找人選。\n- Harvey C. Jones 出任 NVIDIA 史上第一位董事長。他曾是新思科技（Synopsys）的執行長和執行董…"
-  },
-  {
-   "id": "oLSIBvpj718",
-   "title": "Jensen Huang resigns as NVIDIA CEO: what the release says #Shorts",
-   "published": "2026-11-12T15:56:27+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/oLSIBvpj718/hqdefault.jpg",
-   "description": "Jensen Huang has resigned as NVIDIA's President, CEO and a member of the Board, effective immediately. The facts from NVIDIA's own press release (Nov 12, 2026):\n\n- Colette Kress, NVIDIA's CFO since 20…"
   }
  ]
 }
