@@ -1,6 +1,20 @@
 {
  "videos": [
   {
+   "id": "jDCaY6c2uvI",
+   "title": "Godot 4.8 Runs on Apple Vision Pro. Apple Wrote Part of It.",
+   "published": "2026-12-02",
+   "thumbnail": "https://i.ytimg.com/vi/jDCaY6c2uvI/hqdefault.jpg",
+   "description": "From Godot 4.8, Apple Vision Pro support is built into the engine, and Apple itself published two plug-ins for it. There are two ways to bring a Godot game in (immersive mode, or a volume beside your …"
+  },
+  {
+   "id": "50qhR8tVhTc",
+   "title": "Elon Musk's 6 Companies Are Now 4. Next: SpaceX + Tesla?",
+   "published": "2026-12-01",
+   "thumbnail": "https://i.ytimg.com/vi/50qhR8tVhTc/hqdefault.jpg",
+   "description": "Two years ago, Elon Musk ran six tech companies. Today only four remain: X and xAI now sit inside SpaceX, and SpaceX and Tesla are in talks to combine. What each company makes, how a rocket company no…"
+  },
+  {
    "id": "cuhIVfPST_4",
    "title": "I Built 4 Godot Scenes for $0: Free and Paid Game Assets for Godot (2026)",
    "published": "2026-11-30",
@@ -195,16 +209,16 @@
    "published": "2026-11-12",
    "thumbnail": "https://i.ytimg.com/vi/TOHgiuxBQGI/hqdefault.jpg",
    "description": "Anthropic filed to go public: $70 to $78 a share, on the Nasdaq, under the ticker ANT. Here is what its own S-1/A (filed with the SEC on November 10, 2026), its IPO fact sheet and its roadshow video s…"
-  },
-  {
-   "id": "HV3eVHoWzDw",
-   "title": "Gemini 4 Carbon, explained: one prompt, a team of agents",
-   "published": "2026-11-11",
-   "thumbnail": "https://i.ytimg.com/vi/HV3eVHoWzDw/hqdefault.jpg",
-   "description": "One prompt, and a team of Gemini 4 Carbon agents turned historical photos and engineering plates into an interactive 3D exhibition of how the Eiffel Tower was built. Here's what Google made available …"
   }
  ],
  "shorts": [
+  {
+   "id": "sJZXY60jmE0",
+   "title": "Jensen Huang Changed One Sentence for the Senate #Shorts",
+   "published": "2026-12-03T15:42:47+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/sJZXY60jmE0/hqdefault.jpg",
+   "description": "Jensen Huang testified in public today, Dec 3, at the Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\". One sentence in his statement changed sin…"
+  },
   {
    "id": "QZjr9FtCpxA",
    "title": "NASA's Jupiter Probe Is Coming Back to Earth, on Purpose #Shorts",
@@ -533,13 +547,6 @@
    "published": "2026-11-15T15:42:50+00:00",
    "thumbnail": "https://i.ytimg.com/vi/OSb9hh_q4Ic/hqdefault.jpg",
    "description": "A launch tower caught a spaceship coming back from orbit, for the first time. This is Starship Flight 15 in under three minutes, from SpaceX's own mission page, webcast and footage.\n\n- The score: Ship…"
-  },
-  {
-   "id": "-z8uaPCvKqM",
-   "title": "Gemini 4 Hydrogen: the big model plans, the fast one does the work #Shorts",
-   "published": "2026-11-14T17:31:52+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/-z8uaPCvKqM/hqdefault.jpg",
-   "description": "Google paired two AI models: a big one that plans, and a fast one that does the work. This is Orchestrator in Google Antigravity, with Gemini 4 Carbon and the new Gemini 4 Hydrogen, in under a minute.…"
   }
  ]
 }
