@@ -1,6 +1,13 @@
 {
  "videos": [
   {
+   "id": "Q2VsmcHHia0",
+   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
+   "published": "2026-12-03",
+   "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
+   "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
+  },
+  {
    "id": "jDCaY6c2uvI",
    "title": "Godot 4.8 Runs on Apple Vision Pro. Apple Wrote Part of It.",
    "published": "2026-12-02",
@@ -205,6 +212,20 @@
   }
  ],
  "shorts": [
+  {
+   "id": "P14StBAWp6Q",
+   "title": "This Radar Sees Through Clouds, and It Just Launched #Shorts",
+   "published": "2026-12-04T16:07:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/P14StBAWp6Q/hqdefault.jpg",
+   "description": "Falcon 9 launched MDA Space's CHORUS radar satellites from pad 40 at Cape Canaveral on Dec 4, 2026, and its first stage landed on Landing Zone 40 about seven and a half minutes later. The booster, B10…"
+  },
+  {
+   "id": "A4SYjskWAS0",
+   "title": "Nvidia Is Down 8%, and Its Quarterly Report Is Missing #Shorts",
+   "published": "2026-12-04T15:52:16+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/A4SYjskWAS0/hqdefault.jpg",
+   "description": "Nvidia's 10-Q, its quarterly report to the SEC for the quarter that ended Oct 25, 2026, is due Dec 4, 2026. As of Friday morning in New York it was not on SEC EDGAR.\n\nIn May and August, Nvidia filed i…"
+  },
   {
    "id": "ighQgaZuW4E",
    "title": "A Senator Asked Jensen Huang If Elvis Is Still Alive #Shorts",
@@ -526,20 +547,6 @@
    "published": "2026-11-16T12:43:59+00:00",
    "thumbnail": "https://i.ytimg.com/vi/w1yWrFFS938/hqdefault.jpg",
    "description": "On November 13 the FAA stopped every flight in the United States from taking off, for four hours and twenty-five minutes. Officials say it started with one router at one remote site. The short version…"
-  },
-  {
-   "id": "KGCB3Chcjtg",
-   "title": "40 Amazon satellites. 0 in orbit. #Shorts",
-   "published": "2026-11-16T10:15:28+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/KGCB3Chcjtg/hqdefault.jpg",
-   "description": "ULA's Vulcan rocket lost 40 Amazon Leo satellites on Sunday, Nov 15. Why it matters for internet from low orbit, and what I'll track next.\n\nFull video, with chapters and sources: https://youtu.be/OyEa…"
-  },
-  {
-   "id": "eOZ7KhfMzjw",
-   "title": "Should a café deliver? Three AIs debate it, then Lian Wu draws the ordering page #Shorts",
-   "published": "2026-11-15T22:57:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/eOZ7KhfMzjw/hqdefault.jpg",
-   "description": "The full film, with chapters and captions: https://youtu.be/hs1BXLCmUzs\n\nThree AIs debated delivery. Then Lian Wu drew the café's ordering page. By the end: a decision, a page brief and a drawn protot…"
   }
  ]
 }
