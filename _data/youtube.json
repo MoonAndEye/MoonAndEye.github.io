@@ -2,14 +2,14 @@
  "videos": [
   {
    "id": "Q2VsmcHHia0",
-   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
+   "title": "NASA's Jupiter Probe Made a U-Turn for Speed",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
   },
   {
    "id": "jDCaY6c2uvI",
-   "title": "Godot 4.8 Runs on Apple Vision Pro. Apple Wrote Part of It.",
+   "title": "Godot 4.8 on Apple Vision Pro: What Works and What Breaks",
    "published": "2026-12-02",
    "thumbnail": "https://i.ytimg.com/vi/jDCaY6c2uvI/hqdefault.jpg",
    "description": "From Godot 4.8, Apple Vision Pro support is built into the engine, and Apple itself published two plug-ins for it. There are two ways to bring a Godot game in (immersive mode, or a volume beside your …"
@@ -202,16 +202,23 @@
    "published": "2026-11-13",
    "thumbnail": "https://i.ytimg.com/vi/q5QtriJ6Bik/hqdefault.jpg",
    "description": "Claude can now join your video calls. You ask it out loud, and it builds the document or the whiteboard while your team is still talking. Anthropic announced Claude Meetings on November 12, 2026, and …"
-  },
-  {
-   "id": "A-Ppm9GSUlI",
-   "title": "Grok Bot 1.0: From Chatbot to AI Teammate",
-   "published": "2026-11-12",
-   "thumbnail": "https://i.ytimg.com/vi/A-Ppm9GSUlI/hqdefault.jpg",
-   "description": "Grok Bot 1.0 is here, and the interesting part is not just another chat window. xAI pitches it as an AI teammate you can share with your team, bring into meetings, and give real work. This is a news b…"
   }
  ],
  "shorts": [
+  {
+   "id": "Xt7cFr6LwTw",
+   "title": "A Small AI Beat Its Big Sibling 7 to 3 at Monopoly #Shorts",
+   "published": "2026-12-05T14:43:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/Xt7cFr6LwTw/hqdefault.jpg",
+   "description": "In AgentMonopoly's mixed-size games, each table had two big and two small models from the same AI family, 10 games per family. Mistral-Nemo-12B won 7 games; Mistral-Small-24B, twice its size, won 3. A…"
+  },
+  {
+   "id": "D-ECzUq6UZY",
+   "title": "The AI That Traded the Most Won 3 of 20 Monopoly Games #Shorts",
+   "published": "2026-12-05T12:40:46+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/D-ECzUq6UZY/hqdefault.jpg",
+   "description": "In AgentMonopoly's cross-family games, four open AI models played 20 games of Monopoly together. Qwen3-32B offered a trade 110 times per 100 dice rolls and won 3 of the 20 games. Gemma4-26B offered 23…"
+  },
   {
    "id": "P14StBAWp6Q",
    "title": "This Radar Sees Through Clouds, and It Just Launched #Shorts",
@@ -533,20 +540,6 @@
    "published": "2026-11-17T16:57:51+00:00",
    "thumbnail": "https://i.ytimg.com/vi/9G2DJtPzPXo/hqdefault.jpg",
    "description": "One link, two QR codes, both with the app icon in the middle: playful dots for a card at a street show, bold squares for a giant sign outside a café. Painter puts each code in its scene, and both pict…"
-  },
-  {
-   "id": "5RunD_EPqlg",
-   "title": "X moved the sliders. Nobody announced it.",
-   "published": "2026-11-17T09:04:14+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/5RunD_EPqlg/hqdefault.jpg",
-   "description": "X changed its For You algorithm in November without an announcement. The changes are in the code X publishes on GitHub.\n\nNov 5: likes +7%, time spent on a post +25%, taps -9%, video opens now count fo…"
-  },
-  {
-   "id": "w1yWrFFS938",
-   "title": "The US grounded every flight for 4 hours. One router. #Shorts",
-   "published": "2026-11-16T12:43:59+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/w1yWrFFS938/hqdefault.jpg",
-   "description": "On November 13 the FAA stopped every flight in the United States from taking off, for four hours and twenty-five minutes. Officials say it started with one router at one remote site. The short version…"
   }
  ]
 }
