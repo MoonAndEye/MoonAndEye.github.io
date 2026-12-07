@@ -1,8 +1,22 @@
 {
  "videos": [
   {
+   "id": "i0TfxYY0fWA",
+   "title": "This Planet Has Two Suns. Here Is How We Found It (The Transit Method)",
+   "published": "2026-12-06",
+   "thumbnail": "https://i.ytimg.com/vi/i0TfxYY0fWA/hqdefault.jpg",
+   "description": "Most of the planets we know were found without anyone seeing them. A star gets a little dimmer at regular times, and that dip is a planet crossing in front of it. This is the transit method: how one d…"
+  },
+  {
+   "id": "gJM0N9tzkNw",
+   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
+   "published": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
+   "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
+  },
+  {
    "id": "Q2VsmcHHia0",
-   "title": "NASA's Jupiter Probe Made a U-Turn for Speed",
+   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
@@ -188,23 +202,23 @@
    "published": "2026-11-14",
    "thumbnail": "https://i.ytimg.com/vi/0KiwE7E0a1s/hqdefault.jpg",
    "description": "Google just paired two AI models: a big one that plans, and a fast one that does the work. Google announced Gemini 4 Hydrogen on November 12, 2026, together with a new option in Google Antigravity cal…"
-  },
-  {
-   "id": "rZ-rkJ7nc38",
-   "title": "ChatGPT Wallet, explained: how an AI agent pays without your card number",
-   "published": "2026-11-14",
-   "thumbnail": "https://i.ytimg.com/vi/rZ-rkJ7nc38/hqdefault.jpg",
-   "description": "ChatGPT Wallet lets an AI agent pay for you, and the agent never gets your real card number. OpenAI launched it on November 13, 2026. This is a news breakdown from OpenAI's announcement, its Help Cent…"
-  },
-  {
-   "id": "q5QtriJ6Bik",
-   "title": "Claude Meetings, explained: Claude joins your call and builds while you talk",
-   "published": "2026-11-13",
-   "thumbnail": "https://i.ytimg.com/vi/q5QtriJ6Bik/hqdefault.jpg",
-   "description": "Claude can now join your video calls. You ask it out loud, and it builds the document or the whiteboard while your team is still talking. Anthropic announced Claude Meetings on November 12, 2026, and …"
   }
  ],
  "shorts": [
+  {
+   "id": "PcwU7qTmGMY",
+   "title": "Jensen Huang Got His Job Back. Not His Security Clearance. #Shorts",
+   "published": "2026-12-07T00:24:12+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/PcwU7qTmGMY/hqdefault.jpg",
+   "description": "Jensen Huang got his job back as NVIDIA CEO, but not his security clearance.\n\nAt the Senate Banking Committee hearing on Dec 3, 2026, Sen. Kevin Cramer (R-N.D.) asked Huang whether he still has a secu…"
+  },
+  {
+   "id": "dxC_6r09V4U",
+   "title": "Godot 4.8 on a Real Project: 0 Errors, 0 Files Changed #Shorts",
+   "published": "2026-12-06T10:50:04+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/dxC_6r09V4U/hqdefault.jpg",
+   "description": "We ran a real Godot project on Godot 4.8 RC 1: the scene kit that draws the planets in our space videos.\n\nWhat we measured, the same files in Godot 4.7.2 and Godot 4.8 RC 1:\n• Errors from our scripts:…"
+  },
   {
    "id": "Xt7cFr6LwTw",
    "title": "A Small AI Beat Its Big Sibling 7 to 3 at Monopoly #Shorts",
@@ -526,20 +540,6 @@
    "published": "2026-11-18T14:20:11+00:00",
    "thumbnail": "https://i.ytimg.com/vi/DNZv2waHSw4/hqdefault.jpg",
    "description": "On November 17, Jensen Huang posted on X that he would be honored to return as NVIDIA's CEO if the board decided it was in the company's best interest. The same day, on NVIDIA's earnings call, board c…"
-  },
-  {
-   "id": "mnSiZwyVPMg",
-   "title": "GPT-6.2 Sol: half a point behind Astra, a fifth of the cost #Shorts",
-   "published": "2026-11-18T11:23:35+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/mnSiZwyVPMg/hqdefault.jpg",
-   "description": "OpenAI released GPT-6.2 Astra on November 17, with a cheaper sibling, Sol. OpenAI says Sol lands within half a point of Astra on FrontierCode 2.0, at about a fifth of the cost.\n\n- API prices, standard…"
-  },
-  {
-   "id": "9G2DJtPzPXo",
-   "title": "One link, two QR codes with your app icon #Shorts",
-   "published": "2026-11-17T16:57:51+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/9G2DJtPzPXo/hqdefault.jpg",
-   "description": "One link, two QR codes, both with the app icon in the middle: playful dots for a card at a street show, bold squares for a giant sign outside a café. Painter puts each code in its scene, and both pict…"
   }
  ]
 }
