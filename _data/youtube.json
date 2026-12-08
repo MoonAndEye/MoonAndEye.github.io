@@ -9,7 +9,7 @@
   },
   {
    "id": "gJM0N9tzkNw",
-   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
+   "title": "What AI Agents Get Wrong at Monopoly, According to 3 Studies",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
@@ -174,37 +174,37 @@
    "published": "2026-11-15",
    "thumbnail": "https://i.ytimg.com/vi/hs1BXLCmUzs/hqdefault.jpg",
    "description": "Three AIs debated delivery. Then Lian Wu drew the café's ordering page. By the end: a decision, a page brief and a drawn prototype.\n\nThe steps as text, with every request: https://lianwu.app/use-cases…"
-  },
-  {
-   "id": "ef9sFhogRYo",
-   "title": "SpaceX caught a Starship from orbit. Here is the whole flight.",
-   "published": "2026-11-15",
-   "thumbnail": "https://i.ytimg.com/vi/ef9sFhogRYo/hqdefault.jpg",
-   "description": "For the first time, a launch tower caught a spaceship coming back from orbit. On Starship's 15th flight, Ship 42 circled the Earth 14 times and was caught by the tower it launched from, 22 hours and 3…"
-  },
-  {
-   "id": "IST0gu54XBE",
-   "title": "One drawing for a café's post, window screen, sign and menu",
-   "published": "2026-11-14",
-   "thumbnail": "https://i.ytimg.com/vi/IST0gu54XBE/hqdefault.jpg",
-   "description": "One drawing became Lian Wu Café's post, screens and menu card. It started with one sentence about this week's drink.\n\nThe steps as text, with every picture: https://lianwu.app/use-cases/one-draw...\n\nL…"
-  },
-  {
-   "id": "R3UFmDK8Gdw",
-   "title": "Anthropic 上市前的申報文件寫了什麼（ANT 已於 11/19 上市）",
-   "published": "2026-11-14",
-   "thumbnail": "https://i.ytimg.com/vi/R3UFmDK8Gdw/hqdefault.jpg",
-   "description": "Anthropic 申請上市了：每股 70 到 78 美元，在 Nasdaq 掛牌，股票代號 ANT。這集我直接用它 2026 年 11 月 10 日送給美國證管會 SEC 的申報文件（S-1/A）、官方 IPO 簡報和路演影片來看這次 IPO。來自新聞報導的內容，片中都會標明是報導。這是我用中文自己配音的版本。\n\n發行條件：825,000,000 股 Class A 普通股，其中約 8 億 10…"
-  },
-  {
-   "id": "0KiwE7E0a1s",
-   "title": "Gemini 4 Hydrogen, explained: the big model plans, the fast one does the work",
-   "published": "2026-11-14",
-   "thumbnail": "https://i.ytimg.com/vi/0KiwE7E0a1s/hqdefault.jpg",
-   "description": "Google just paired two AI models: a big one that plans, and a fast one that does the work. Google announced Gemini 4 Hydrogen on November 12, 2026, together with a new option in Google Antigravity cal…"
   }
  ],
  "shorts": [
+  {
+   "id": "JB7OhOCKSiM",
+   "title": "300 Million Stars in One Picture: NASA Roman's First Images #Shorts",
+   "published": "2026-12-07T23:01:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/JB7OhOCKSiM/hqdefault.jpg",
+   "description": "300 million stars in one picture, from NASA's new telescope. These are the first images from the Nancy Grace Roman Space Telescope, released Dec 7, 2026 at AGU26 in San Francisco.\n\nWhat NASA showed (D…"
+  },
+  {
+   "id": "MVqhvh-zuXw",
+   "title": "The AI Pin Died. Meta Just Shipped One Anyway. #Shorts",
+   "published": "2026-12-07T15:54:37+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/MVqhvh-zuXw/hqdefault.jpg",
+   "description": "Humane's AI Pin was shut off in under a year. Meta just shipped its own AI gadget anyway: Muse Charm.\n\nMark Zuckerberg's post on Dec 7, 2026 was one word: \"Shipped 🚀\"\n\nWhat Meta says Muse Charm is (Me…"
+  },
+  {
+   "id": "pRcoh017bFo",
+   "title": "Godot 4.8: 4 Changes to Know Before You Upgrade #Shorts",
+   "published": "2026-12-07T11:00:17+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/pRcoh017bFo/hqdefault.jpg",
+   "description": "Four changes in Godot 4.8 that can catch a project out when you upgrade:\n\n1. C# projects now need .NET 10 or newer (the minimum was .NET 8). GDScript projects are not affected.\n2. GDScript: a script c…"
+  },
+  {
+   "id": "HBjqoNXqLvQ",
+   "title": "Godot Console Ports: $800 a Year to $0 (PS5 and Xbox in 2027) #Shorts",
+   "published": "2026-12-07T03:02:43+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/HBjqoNXqLvQ/hqdefault.jpg",
+   "description": "On December 4, 2026, W4 Games donated its commercial console porting technology to the Godot Foundation: the source code, the tooling and the infrastructure. W4 says it put millions of dollars into it…"
+  },
   {
    "id": "PcwU7qTmGMY",
    "title": "Jensen Huang Got His Job Back. Not His Security Clearance. #Shorts",
@@ -512,34 +512,6 @@
    "published": "2026-11-19T09:21:03+00:00",
    "thumbnail": "https://i.ytimg.com/vi/aKXJlj5ybEE/hqdefault.jpg",
    "description": "Anthropic just priced the biggest IPO in history: 980 million shares at $83, $81.3 billion. A week ago, its filing planned about $61 billion. Here is what changed, what did not, and the risks the fili…"
-  },
-  {
-   "id": "YcpOlRyXO7c",
-   "title": "SpaceX's cargo Dragon is packed to come home. The ocean said wait. #Shorts",
-   "published": "2026-11-19T01:15:33+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/YcpOlRyXO7c/hqdefault.jpg",
-   "description": "On November 18, NASA called off the departure of SpaceX's CRS-35 cargo Dragon from the International Space Station because of unfavorable weather at the splashdown sites off the coast of California. D…"
-  },
-  {
-   "id": "R5hyJ-jp5OA",
-   "title": "黃仁勳說願意回 NVIDIA，董事會當天就說不 #Shorts",
-   "published": "2026-11-18T16:23:16+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/R5hyJ-jp5OA/hqdefault.jpg",
-   "description": "11 月 17 日早上，黃仁勳在 X 上說：如果董事會認為他回來對公司最好，他很榮幸能再當 NVIDIA 執行長。\n\n當天下午的財報會議上，董事長 Harvey Jones 回了一句：董事會一致接受他的辭職，不打算讓他復職。\n\n注意用詞。董事會說的是「不打算」，不是「永遠不會」。但至少現在，答案是不。\n\n片中只用三份原始資料：黃仁勳的 X 貼文、NVIDIA 11 月 12 日的公告、Q3 FY2…"
-  },
-  {
-   "id": "iYWz-mOrRGM",
-   "title": "Any dance video → a clean motion template | Subject Matte in Lian Wu #Shorts",
-   "published": "2026-11-18T16:00:32+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/iYWz-mOrRGM/hqdefault.jpg",
-   "description": "New in Lian Wu: Subject Matte.\n\nGive it any dance video and it takes the room away. What's left is the dancer in grays: the nearer, the whiter. Fast breakdance spins, three dancers at once, every fram…"
-  },
-  {
-   "id": "DNZv2waHSw4",
-   "title": "Jensen Huang offered to return as NVIDIA's CEO. The board said no. #Shorts",
-   "published": "2026-11-18T14:20:11+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/DNZv2waHSw4/hqdefault.jpg",
-   "description": "On November 17, Jensen Huang posted on X that he would be honored to return as NVIDIA's CEO if the board decided it was in the company's best interest. The same day, on NVIDIA's earnings call, board c…"
   }
  ]
 }
