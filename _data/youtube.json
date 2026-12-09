@@ -1,15 +1,50 @@
 {
  "videos": [
   {
+   "id": "DBRlCJy4Vm4",
+   "title": "Roman Telescope's First Images Explained: 300 Million Stars in One Picture",
+   "published": "2026-12-07",
+   "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
+   "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
+  },
+  {
+   "id": "z70cArgsGoM",
+   "title": "A Data Center Rack, Rebuilt for Space: NVIDIA Kyber Galaxy Explained",
+   "published": "2026-12-07",
+   "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
+   "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
+  },
+  {
+   "id": "13g2rarHjuo",
+   "title": "SpaceX Is Bringing Down About 1 in 11 Starlink Satellites",
+   "published": "2026-12-07",
+   "thumbnail": "https://i.ytimg.com/vi/13g2rarHjuo/hqdefault.jpg",
+   "description": "SpaceX is bringing about 1,000 of its own Starlink satellites down, on purpose. Starlink says it raised its own safety bar: every satellite must now stay in contact with the ground, all the time. It d…"
+  },
+  {
+   "id": "H91x0DNklOo",
+   "title": "Are Game Developers Really Leaving Unity for Godot? The Numbers",
+   "published": "2026-12-07",
+   "thumbnail": "https://i.ytimg.com/vi/H91x0DNklOo/hqdefault.jpg",
+   "description": "For nine years, Unity was the most used engine at the GMTK Game Jam. In 2026 it lost to Godot, a free, open-source engine: 47% of the entries against Unity's 34%. Slay the Spire 2 moved from Unity to …"
+  },
+  {
    "id": "i0TfxYY0fWA",
-   "title": "This Planet Has Two Suns. Here Is How We Found It (The Transit Method)",
+   "title": "How We Found 4,800 Planets Without Ever Seeing One (The Transit Method)",
    "published": "2026-12-06",
    "thumbnail": "https://i.ytimg.com/vi/i0TfxYY0fWA/hqdefault.jpg",
    "description": "Most of the planets we know were found without anyone seeing them. A star gets a little dimmer at regular times, and that dip is a planet crossing in front of it. This is the transit method: how one d…"
   },
   {
+   "id": "l1Nx3t8XzdU",
+   "title": "12 Rules Generate This Dungeon. Nobody Draws It",
+   "published": "2026-12-05",
+   "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
+   "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
+  },
+  {
    "id": "gJM0N9tzkNw",
-   "title": "What AI Agents Get Wrong at Monopoly, According to 3 Studies",
+   "title": "AI Agents Keep Going Broke at Monopoly. 3 Studies Show Why",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
@@ -177,6 +212,48 @@
   }
  ],
  "shorts": [
+  {
+   "id": "vvosZOg9JVM",
+   "title": "Claude Can't Help Break Encryption Anymore #Shorts",
+   "published": "2026-12-09T02:12:39+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/vvosZOg9JVM/hqdefault.jpg",
+   "description": "Since Dec 8, 2026, Anthropic's Usage Policy has a new section, \"Do Not Develop Cryptographic Attacks\": no using Claude to develop novel or improved methods to break widely used cryptography, or to sol…"
+  },
+  {
+   "id": "pL3-LFqUpxI",
+   "title": "Nvidia's Top Lawyer Just Contradicted Jensen Huang #Shorts",
+   "published": "2026-12-08T16:25:53+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/pL3-LFqUpxI/hqdefault.jpg",
+   "description": "Nvidia's top lawyer just contradicted Jensen Huang.\n\nIn his transcribed interview with the House Foreign Affairs Committee and the Select Committee on the CCP on Dec 1, 2026, Huang was asked who at Nv…"
+  },
+  {
+   "id": "WTvRnki8X_E",
+   "title": "This Booster Heads to Florida With Zero Engines #Shorts",
+   "published": "2026-12-08T14:28:05+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/WTvRnki8X_E/hqdefault.jpg",
+   "description": "SpaceX's Super Heavy booster for the first Starship launch from Florida travels from Starbase, Texas, to NASA's Kennedy Space Center without its 33 Raptor 3 engines. Starship V3 has launched four time…"
+  },
+  {
+   "id": "iGUpgDF5RP4",
+   "title": "Godot 4.8 Trail3D: An Orbit Trail in 10 Lines #Shorts",
+   "published": "2026-12-08T11:00:10+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/iGUpgDF5RP4/hqdefault.jpg",
+   "description": "Trail3D is a new node in Godot 4.8 that draws a line behind anything that moves. We added one to a satellite orbiting our Earth scene in Godot 4.8 RC 1. These are the ten lines of GDScript:\n\nvar trail…"
+  },
+  {
+   "id": "PuQUxc_2sss",
+   "title": "Tesla Lost $168 Billion in One Day: The SpaceX Merger Is Off #Shorts",
+   "published": "2026-12-08T08:48:23+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/PuQUxc_2sss/hqdefault.jpg",
+   "description": "Tesla and SpaceX ended their merger talks on Monday. Tesla's 8-K says the two special committees could not agree on terms, including valuation; Tesla's committee was dissolved and its advisers' engage…"
+  },
+  {
+   "id": "iz7xz61jy94",
+   "title": "OpenAI tts-1 Dies Jan 6. The Fix Isn't a Rename. #Shorts",
+   "published": "2026-12-08T08:04:17+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/iz7xz61jy94/hqdefault.jpg",
+   "description": "OpenAI shuts down tts-1, tts-1-hd and gpt-4o-mini-tts on January 6, 2027. The replacement, gpt-realtime-2.1-mini, is not a drop-in swap: it runs only on the Realtime API, not on the old /v1/audio/spee…"
+  },
   {
    "id": "JB7OhOCKSiM",
    "title": "300 Million Stars in One Picture: NASA Roman's First Images #Shorts",
@@ -470,48 +547,6 @@
    "published": "2026-11-21T10:04:45+00:00",
    "thumbnail": "https://i.ytimg.com/vi/ZJbTOMxH5yI/hqdefault.jpg",
    "description": "Falcon 9 booster B1100 just flew for the 11th time and landed on the droneship \"Of Course I Still Love You\" about 8 minutes after liftoff. Liftoff was Friday, November 20, at 8:20 p.m. Pacific time, f…"
-  },
-  {
-   "id": "19UGq2qRPBA",
-   "title": "Voyager 1 Is Now One Light-Day From Earth #Shorts",
-   "published": "2026-11-21T09:12:33+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/19UGq2qRPBA/hqdefault.jpg",
-   "description": "Voyager 1 is now one light-day from Earth: a command sent today arrives tomorrow, and the reply takes another day. How a 1977 spacecraft got there, how it keeps running on a 50-year-old nuclear batter…"
-  },
-  {
-   "id": "mDvRJma8hrk",
-   "title": "One Debug = 2 Days?! Voyager 1 Is One Light-Day Away #Shorts",
-   "published": "2026-11-21T08:48:08+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/mDvRJma8hrk/hqdefault.jpg",
-   "description": "Imagine fixing a bug when every message takes two days to come back. That is the job NASA's Voyager team has right now: Voyager 1 just became the first spacecraft to reach one light-day from Earth, an…"
-  },
-  {
-   "id": "h2Mxf6GdgDs",
-   "title": "Anthropic (ANT) Day One: +34% at the Open, +17% at the Close #Shorts",
-   "published": "2026-11-20T09:51:10+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/h2Mxf6GdgDs/hqdefault.jpg",
-   "description": "Anthropic opened 34% up and closed 17% up on its first day on Nasdaq.\n\nIPO price $83, first trade $111.50, high $115.10, close $97.17. About $1.77 trillion counting options (Reuters). $81.3 billion ra…"
-  },
-  {
-   "id": "6k2iJJGkIXI",
-   "title": "Anthropic (ANT) Day One: Closed at $97.17, Up 17% From the IPO #Shorts",
-   "published": "2026-11-19T21:24:09+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/6k2iJJGkIXI/hqdefault.jpg",
-   "description": "Anthropic's first day on the Nasdaq is done.\n\nANT opened at $111.50 and closed at $97.17: up 17% from the $83 IPO price, but down 13% from the open. High $115.10, low $92.72.\n\nDay one says little abou…"
-  },
-  {
-   "id": "I9uSzPNmbHg",
-   "title": "Anthropic (ANT) First Trade: $111.50 vs the $83 IPO Price #Shorts",
-   "published": "2026-11-19T16:57:15+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/I9uSzPNmbHg/hqdefault.jpg",
-   "description": "Anthropic is now trading on the Nasdaq under ANT. The first trade came in at $111.50 a share, about 34% above the $83 IPO price. The IPO raised $81.3 billion, the biggest in history.\n\nOne day of tradi…"
-  },
-  {
-   "id": "aKXJlj5ybEE",
-   "title": "Anthropic's $81.3B IPO in 80 Seconds #Shorts",
-   "published": "2026-11-19T09:21:03+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/aKXJlj5ybEE/hqdefault.jpg",
-   "description": "Anthropic just priced the biggest IPO in history: 980 million shares at $83, $81.3 billion. A week ago, its filing planned about $61 billion. Here is what changed, what did not, and the risks the fili…"
   }
  ]
 }
