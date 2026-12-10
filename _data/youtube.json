@@ -1,15 +1,22 @@
 {
  "videos": [
   {
+   "id": "pdyo6LkBzZA",
+   "title": "16 Years in the Archive. Claude Found It in 5 Hours.",
+   "published": "2026-12-08",
+   "thumbnail": "https://i.ytimg.com/vi/pdyo6LkBzZA/hqdefault.jpg",
+   "description": "A possible new dwarf planet, 700–900 km across, has turned up beyond Neptune. Telescopes photographed it again and again from 2010 on, and for 16 years nobody noticed. On November 9, 2026, a PhD stude…"
+  },
+  {
    "id": "DBRlCJy4Vm4",
-   "title": "Roman Telescope's First Images Explained: 300 Million Stars in One Picture",
+   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "A Data Center Rack, Rebuilt for Space: NVIDIA Kyber Galaxy Explained",
+   "title": "SpaceX Will Launch NVIDIA's AI Supercomputer. 2027 or 2028?",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
@@ -37,7 +44,7 @@
   },
   {
    "id": "l1Nx3t8XzdU",
-   "title": "12 Rules Generate This Dungeon. Nobody Draws It",
+   "title": "One Rule Draws a Maze. Twelve Build a Dungeon",
    "published": "2026-12-05",
    "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
    "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
@@ -51,14 +58,14 @@
   },
   {
    "id": "Q2VsmcHHia0",
-   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
+   "title": "Earth's Slingshot Sent NASA's Jupiter Probe Faster",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
   },
   {
    "id": "jDCaY6c2uvI",
-   "title": "Godot 4.8 on Apple Vision Pro: What Works and What Breaks",
+   "title": "Godot 4.8 Runs on Apple Vision Pro. C# Projects Don't.",
    "published": "2026-12-02",
    "thumbnail": "https://i.ytimg.com/vi/jDCaY6c2uvI/hqdefault.jpg",
    "description": "From Godot 4.8, Apple Vision Pro support is built into the engine, and Apple itself published two plug-ins for it. There are two ways to bring a Godot game in (immersive mode, or a volume beside your …"
@@ -202,16 +209,37 @@
    "published": "2026-11-15",
    "thumbnail": "https://i.ytimg.com/vi/QSqX6ENd7Qs/hqdefault.jpg",
    "description": "On Friday, November 13, the FAA stopped every flight in the United States from taking off. The stop lasted four hours and twenty-five minutes. The next day, officials said it started with one router a…"
-  },
-  {
-   "id": "hs1BXLCmUzs",
-   "title": "Should a café deliver? Three AIs debate it, then Lian Wu draws the ordering page",
-   "published": "2026-11-15",
-   "thumbnail": "https://i.ytimg.com/vi/hs1BXLCmUzs/hqdefault.jpg",
-   "description": "Three AIs debated delivery. Then Lian Wu drew the café's ordering page. By the end: a decision, a page brief and a drawn prototype.\n\nThe steps as text, with every request: https://lianwu.app/use-cases…"
   }
  ],
  "shorts": [
+  {
+   "id": "8Uxsw21lIII",
+   "title": "Trump Demanded a Cut. The Fed Hiked Anyway. #Shorts",
+   "published": "2026-12-10T05:52:30+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/8Uxsw21lIII/hqdefault.jpg",
+   "description": "Trump demanded a rate cut. On December 9, 2026, the Fed raised rates by a quarter point to 4 to 4.25%, by a 12 to 0 vote.\n\nInflation (PCE, October) was 3.8%, almost double the Fed's 2% goal. A White H…"
+  },
+  {
+   "id": "uEqVwMJ8haU",
+   "title": "One Big Find Past Neptune in 6 Years. Then Two in One Fall. #Shorts",
+   "published": "2026-12-10T03:44:35+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/uEqVwMJ8haU/hqdefault.jpg",
+   "description": "Very bright worlds beyond Neptune had nearly stopped turning up. Then two came in a single autumn.\n\nAnthropic counts them: at least 18 were found in the 2000s, eight in the 2010s, and one from 2020 to…"
+  },
+  {
+   "id": "F2SNRY-mvkM",
+   "title": "Two AIs May Have Each Found a New World #Shorts",
+   "published": "2026-12-10T01:41:16+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/F2SNRY-mvkM/hqdefault.jpg",
+   "description": "Two AI tools may have each found a new world, and none of the three people who used them hunts planets for a living.\n\nOpenAI's story (Nov 24, 2026): Kevin Bond, an engineer at OpenAI, and Ethan Byrd, …"
+  },
+  {
+   "id": "Fjeq92YPtjU",
+   "title": "You Can Now Talk to Your Grok Bots From Your Tesla #Shorts",
+   "published": "2026-12-09T10:12:44+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/Fjeq92YPtjU/hqdefault.jpg",
+   "description": "You can now talk to your Grok Bots from your Tesla. It's part of Tesla's 2026 Holiday Release, which Tesla says is \"rolling out shortly.\"\n\nWhat Tesla lists in the update:\n• Grok Bots: talk to each of …"
+  },
   {
    "id": "vvosZOg9JVM",
    "title": "Claude Can't Help Break Encryption Anymore #Shorts",
@@ -519,34 +547,6 @@
    "published": "2026-11-22T12:53:45+00:00",
    "thumbnail": "https://i.ytimg.com/vi/OOA6RTHk4qc/hqdefault.jpg",
    "description": "Why teach an LLM arithmetic when you can compile it into its weights?\n\nA new paper, \"A CPU Inside an LLM\" (Tanmay Sah), claims exact + / − / × written straight into a pretrained model: zero training e…"
-  },
-  {
-   "id": "25SzqyG4nI4",
-   "title": "A cargo Dragon just splashed down off Los Angeles",
-   "published": "2026-11-22T07:42:39+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/25SzqyG4nI4/hqdefault.jpg",
-   "description": "A cargo Dragon just splashed down off Los Angeles.\n\nNASA: 2:03 p.m. PST, Nov. 21. SpaceX: 2:04 p.m. PT. No livestream.\n\n37 days at the space station. Fourth flight for this capsule.\n\nWhat came home: 3…"
-  },
-  {
-   "id": "TaVtqsYllr4",
-   "title": "167 Years. Proved?! The Riemann Hypothesis Has a Machine-Checked Proof #Shorts",
-   "published": "2026-11-22T04:36:15+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/TaVtqsYllr4/hqdefault.jpg",
-   "description": "This math problem stood for 167 years. Now it has a proof. On November 20, 2026, Levent Alpöge, a mathematician at Anthropic, released a proof of the Riemann Hypothesis as a Lean library of 17 million…"
-  },
-  {
-   "id": "2lEF3s-xqTI",
-   "title": "The Star of 1181: Hubble Sees Its Wreck Up Close #Shorts",
-   "published": "2026-11-22T04:17:44+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/2lEF3s-xqTI/hqdefault.jpg",
-   "description": "In 1181, astronomers in China and Japan wrote down a new star. Hubble just looked at what it left behind, the nebula Pa 30: its straight glowing lines are rows of separate knots, 226 of them counted, …"
-  },
-  {
-   "id": "ZJbTOMxH5yI",
-   "title": "This Falcon 9 Booster Just Flew for the 11th Time #Shorts",
-   "published": "2026-11-21T10:04:45+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/ZJbTOMxH5yI/hqdefault.jpg",
-   "description": "Falcon 9 booster B1100 just flew for the 11th time and landed on the droneship \"Of Course I Still Love You\" about 8 minutes after liftoff. Liftoff was Friday, November 20, at 8:20 p.m. Pacific time, f…"
   }
  ]
 }
