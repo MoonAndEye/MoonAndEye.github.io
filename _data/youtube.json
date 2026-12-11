@@ -9,28 +9,28 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
+   "title": "Roman's 7 First Images: What Each One Shows (and the One That's Dark)",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "SpaceX Will Launch NVIDIA's AI Supercomputer. 2027 or 2028?",
+   "title": "A Data Center Rack, Rebuilt for Space: NVIDIA Kyber Galaxy Explained",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
   },
   {
    "id": "13g2rarHjuo",
-   "title": "SpaceX Is Bringing Down About 1 in 11 Starlink Satellites",
+   "title": "1,000 Starlinks Are Coming Down. Here's What \"Continuous Contact\" Means",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/13g2rarHjuo/hqdefault.jpg",
    "description": "SpaceX is bringing about 1,000 of its own Starlink satellites down, on purpose. Starlink says it raised its own safety bar: every satellite must now stay in contact with the ground, all the time. It d…"
   },
   {
    "id": "H91x0DNklOo",
-   "title": "Are Game Developers Really Leaving Unity for Godot? The Numbers",
+   "title": "Slay the Spire 2 Left Unity for Godot and Sold 3 Million. Is Everyone Switching?",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/H91x0DNklOo/hqdefault.jpg",
    "description": "For nine years, Unity was the most used engine at the GMTK Game Jam. In 2026 it lost to Godot, a free, open-source engine: 47% of the entries against Unity's 34%. Slay the Spire 2 moved from Unity to …"
@@ -44,28 +44,28 @@
   },
   {
    "id": "l1Nx3t8XzdU",
-   "title": "One Rule Draws a Maze. Twelve Build a Dungeon",
+   "title": "How Roguelikes Build a New Dungeon Every Run, in 12 Rules",
    "published": "2026-12-05",
    "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
    "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
   },
   {
    "id": "gJM0N9tzkNw",
-   "title": "AI Agents Keep Going Broke at Monopoly. 3 Studies Show Why",
+   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
   },
   {
    "id": "Q2VsmcHHia0",
-   "title": "Earth's Slingshot Sent NASA's Jupiter Probe Faster",
+   "title": "NASA's Jupiter Probe Made a U-Turn for Speed",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
   },
   {
    "id": "jDCaY6c2uvI",
-   "title": "Godot 4.8 Runs on Apple Vision Pro. C# Projects Don't.",
+   "title": "Godot 4.8 Runs on Apple Vision Pro. Apple Wrote Part of It.",
    "published": "2026-12-02",
    "thumbnail": "https://i.ytimg.com/vi/jDCaY6c2uvI/hqdefault.jpg",
    "description": "From Godot 4.8, Apple Vision Pro support is built into the engine, and Apple itself published two plug-ins for it. There are two ways to bring a Godot game in (immersive mode, or a volume beside your …"
@@ -212,6 +212,13 @@
   }
  ],
  "shorts": [
+  {
+   "id": "Z8L8r32t01U",
+   "title": "Coding Agents Can Now Drive Unity #Shorts",
+   "published": "2026-12-10T16:26:36+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/Z8L8r32t01U/hqdefault.jpg",
+   "description": "Unity 6.7 LTS came out on December 9, 2026, with two years of bug-fix patches. It comes with the Unity CLI, a free command-line tool. Unity says you can automate builds, script repetitive tasks, and l…"
+  },
   {
    "id": "8Uxsw21lIII",
    "title": "Trump Demanded a Cut. The Fed Hiked Anyway. #Shorts",
@@ -540,13 +547,6 @@
    "published": "2026-11-22T13:42:59+00:00",
    "thumbnail": "https://i.ytimg.com/vi/PNC9vbrdUqQ/hqdefault.jpg",
    "description": "This clay mesh wasn’t sculpted.\n\nDirect3D-V3 generates geometry on raw SDF voxels — no VAE — at up to 1536³.\n\nThe stills are official DreamTech demos, not meshes I generated. Geometry only. Code and M…"
-  },
-  {
-   "id": "OOA6RTHk4qc",
-   "title": "Math in the Weights: A CPU Inside an LLM? #Shorts",
-   "published": "2026-11-22T12:53:45+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/OOA6RTHk4qc/hqdefault.jpg",
-   "description": "Why teach an LLM arithmetic when you can compile it into its weights?\n\nA new paper, \"A CPU Inside an LLM\" (Tanmay Sah), claims exact + / − / × written straight into a pretrained model: zero training e…"
   }
  ]
 }
