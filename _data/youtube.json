@@ -9,14 +9,14 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "Roman's 7 First Images: What Each One Shows (and the One That's Dark)",
+   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "A Data Center Rack, Rebuilt for Space: NVIDIA Kyber Galaxy Explained",
+   "title": "SpaceX Will Launch NVIDIA's AI Supercomputer. 2027 or 2028?",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
@@ -37,21 +37,21 @@
   },
   {
    "id": "i0TfxYY0fWA",
-   "title": "How We Found 4,800 Planets Without Ever Seeing One (The Transit Method)",
+   "title": "This Planet Has Two Suns. Here Is How We Found It (The Transit Method)",
    "published": "2026-12-06",
    "thumbnail": "https://i.ytimg.com/vi/i0TfxYY0fWA/hqdefault.jpg",
    "description": "Most of the planets we know were found without anyone seeing them. A star gets a little dimmer at regular times, and that dip is a planet crossing in front of it. This is the transit method: how one d…"
   },
   {
    "id": "l1Nx3t8XzdU",
-   "title": "How Roguelikes Build a New Dungeon Every Run, in 12 Rules",
+   "title": "12 Rules Generate This Dungeon. Nobody Draws It",
    "published": "2026-12-05",
    "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
    "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
   },
   {
    "id": "gJM0N9tzkNw",
-   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
+   "title": "What AI Agents Get Wrong at Monopoly, According to 3 Studies",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
@@ -188,27 +188,6 @@
    "published": "2026-11-17",
    "thumbnail": "https://i.ytimg.com/vi/E7oaOCFQMes/hqdefault.jpg",
    "description": "One link, two QR codes, both with the app icon in the middle: playful dots for a card at a street show, bold squares for a giant sign outside a café. Painter puts each code in its scene, and both pict…"
-  },
-  {
-   "id": "WTBNXLqEBT0",
-   "title": "X changed its algorithm in November. Nobody announced it.",
-   "published": "2026-11-16",
-   "thumbnail": "https://i.ytimg.com/vi/WTBNXLqEBT0/hqdefault.jpg",
-   "description": "X changed the algorithm behind its For You feed in November, without an announcement. The changes are in the code X publishes on GitHub (xai-org/x-algorithm), so I compared the November updates and re…"
-  },
-  {
-   "id": "OyEaTzSUpNo",
-   "title": "40 Amazon satellites. 0 in orbit. Vulcan's failure and the race in low orbit",
-   "published": "2026-11-16",
-   "thumbnail": "https://i.ytimg.com/vi/OyEaTzSUpNo/hqdefault.jpg",
-   "description": "On Sunday, November 15, ULA's Vulcan rocket left Florida with 40 Amazon Leo satellites. About ten minutes in, ULA says, it suffered an anomaly. None of the satellites reached orbit. This is what happe…"
-  },
-  {
-   "id": "QSqX6ENd7Qs",
-   "title": "The US grounded every flight for 4 hours. Officials blame one router.",
-   "published": "2026-11-15",
-   "thumbnail": "https://i.ytimg.com/vi/QSqX6ENd7Qs/hqdefault.jpg",
-   "description": "On Friday, November 13, the FAA stopped every flight in the United States from taking off. The stop lasted four hours and twenty-five minutes. The next day, officials said it started with one router a…"
   }
  ],
  "shorts": [
@@ -533,20 +512,6 @@
    "published": "2026-11-23T15:20:24+00:00",
    "thumbnail": "https://i.ytimg.com/vi/AuaudaXHcww/hqdefault.jpg",
    "description": "Jensen Huang is back as NVIDIA's CEO. On November 23, 2026, NVIDIA's board voted unanimously to reinstate him as President, CEO and board director, effective immediately, 11 days after he stepped down…"
-  },
-  {
-   "id": "nhITOJmLBQI",
-   "title": "Ariane 6 On Hold: 36 Amazon Leo Satellites Stay on the Ground #Shorts",
-   "published": "2026-11-23T14:29:44+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/nhITOJmLBQI/hqdefault.jpg",
-   "description": "Ariane 6 was ready to carry 36 Amazon Leo satellites on November 23, 2026. The countdown stopped on the ground. Arianespace says a technical event hit the launcher's ground support systems, and the co…"
-  },
-  {
-   "id": "PNC9vbrdUqQ",
-   "title": "This clay mesh wasn’t sculpted.",
-   "published": "2026-11-22T13:42:59+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/PNC9vbrdUqQ/hqdefault.jpg",
-   "description": "This clay mesh wasn’t sculpted.\n\nDirect3D-V3 generates geometry on raw SDF voxels — no VAE — at up to 1536³.\n\nThe stills are official DreamTech demos, not meshes I generated. Geometry only. Code and M…"
   }
  ]
 }
