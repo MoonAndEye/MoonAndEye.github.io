@@ -1,6 +1,48 @@
 {
  "videos": [
   {
+   "id": "rIApDtPT3dM",
+   "title": "We Watched OpenAI's Skydive Play 44 Minutes of League of Legends",
+   "published": "2026-12-15",
+   "thumbnail": "https://i.ytimg.com/vi/rIApDtPT3dM/hqdefault.jpg",
+   "description": "OpenAI's new Skydive won a full game of League of Legends, and the video got 1.4 million views in about ten hours. It also died eleven times, and when its team destroyed the enemy base, Skydive was de…"
+  },
+  {
+   "id": "IkClulz7VZs",
+   "title": "OpenAI's Skydive Cut an 11-Minute Computer Task to 2. Same Model",
+   "published": "2026-12-15",
+   "thumbnail": "https://i.ytimg.com/vi/IkClulz7VZs/hqdefault.jpg",
+   "description": "OpenAI's Skydive finishes a desktop task in about two minutes. ChatGPT's earlier computer use took eleven, with the same GPT-6.1 Terra model and about the same accuracy. So where did five times the sp…"
+  },
+  {
+   "id": "YhQomCJEA10",
+   "title": "OpenAI GPT-6.1 Terra in Blender 5.3.1: Medium vs High vs Extra High vs Max",
+   "published": "2026-12-14",
+   "thumbnail": "https://i.ytimg.com/vi/YhQomCJEA10/hqdefault.jpg",
+   "description": "One OpenAI model, GPT-6.1 Terra, got the same English prompt four times, at four effort levels: Max, Extra High, High and Medium. The task: build a hand-cranked Solar System orrery in Blender, from sc…"
+  },
+  {
+   "id": "asSDtoady_I",
+   "title": "12–0: The Fed Hiked Anyway. Who Really Sets U.S. Interest Rates?",
+   "published": "2026-12-14",
+   "thumbnail": "https://i.ytimg.com/vi/asSDtoady_I/hqdefault.jpg",
+   "description": "On December 9, 2026, the White House demanded rate cuts and the Federal Reserve raised rates anyway, 12 votes to 0. Who are the twelve people on the Federal Open Market Committee, where did their inde…"
+  },
+  {
+   "id": "ohmerPD65qA",
+   "title": "4 OpenAI Models Built the Same Working Orrery in Blender. One Got the Moon Wrong",
+   "published": "2026-12-13",
+   "thumbnail": "https://i.ytimg.com/vi/ohmerPD65qA/hqdefault.jpg",
+   "description": "Four OpenAI models got the same English prompt: build a hand-cranked Solar System orrery in Blender, from scratch. One control, drive 0 → 1, must turn the crank, the gear train, all eight planets and …"
+  },
+  {
+   "id": "_ZvaaoqWRno",
+   "title": "4 AIs Built Taipei in a Glass Box in Blender. One Cost 135× More",
+   "published": "2026-12-13",
+   "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
+   "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
+  },
+  {
    "id": "VNKQWhVLarI",
    "title": "Earth's Secret Second Moon Just Left (And It Might Be a Piece of the Moon)",
    "published": "2026-12-13",
@@ -9,7 +51,7 @@
   },
   {
    "id": "cvVTDXXagVA",
-   "title": "4 OpenAI Models Built the Same V8 and Marble Machine in Blender",
+   "title": "Who Built It Best? GPT-6.3 Astra vs Sol vs Terra vs Luna in Blender",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/cvVTDXXagVA/hqdefault.jpg",
    "description": "GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna each built the same two machines in Blender: a V8 engine cutaway and a marble loop factory. Same xhigh setting, matched cameras: a fixed front …"
@@ -23,7 +65,7 @@
   },
   {
    "id": "yHzPpy6clA8",
-   "title": "GPT-6.3 Astra vs GPT-6.2 Sol: Marble Loop Factory in Blender",
+   "title": "Which AI Built the Better Marble Machine in Blender?",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/yHzPpy6clA8/hqdefault.jpg",
    "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a marble loop factory in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: a spir…"
@@ -44,7 +86,7 @@
   },
   {
    "id": "Wm1sFOwwE8k",
-   "title": "Unity 6.7 LTS: Shader Builds Up to 70% Faster, and What Else Changed",
+   "title": "Unity 6.7 LTS: Real-Time GI, Steam Builds, and a Path to CoreCLR",
    "published": "2026-12-11",
    "thumbnail": "https://i.ytimg.com/vi/Wm1sFOwwE8k/hqdefault.jpg",
    "description": "Unity 6.7 LTS came out on December 9, 2026. It is the last Unity 6 release and gets two years of bug fixes. This film goes through what changed: real-time global illumination in URP with no baking, St…"
@@ -58,49 +100,49 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "Roman Telescope's First Images Explained: 300 Million Stars in One Picture",
+   "title": "Roman's 7 First Images: What Each One Shows (and the One That's Dark)",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "SpaceX Will Launch NVIDIA's AI Supercomputer. 2027 or 2028?",
+   "title": "Why NVIDIA Is Putting 72 GPUs on a SpaceX Satellite",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
   },
   {
    "id": "13g2rarHjuo",
-   "title": "SpaceX Is Bringing Down About 1 in 11 Starlink Satellites",
+   "title": "1,000 Starlinks Are Coming Down. Here's What \"Continuous Contact\" Means",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/13g2rarHjuo/hqdefault.jpg",
    "description": "SpaceX is bringing about 1,000 of its own Starlink satellites down, on purpose. Starlink says it raised its own safety bar: every satellite must now stay in contact with the ground, all the time. It d…"
   },
   {
    "id": "H91x0DNklOo",
-   "title": "Slay the Spire 2 Left Unity for Godot and Sold 3 Million. Is Everyone Switching?",
+   "title": "Godot Beat Unity at GMTK 2026. Who Actually Switched Engines?",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/H91x0DNklOo/hqdefault.jpg",
    "description": "For nine years, Unity was the most used engine at the GMTK Game Jam. In 2026 it lost to Godot, a free, open-source engine: 47% of the entries against Unity's 34%. Slay the Spire 2 moved from Unity to …"
   },
   {
    "id": "i0TfxYY0fWA",
-   "title": "This Planet Has Two Suns. Here Is How We Found It (The Transit Method)",
+   "title": "How We Found 4,800 Planets Without Ever Seeing One (The Transit Method)",
    "published": "2026-12-06",
    "thumbnail": "https://i.ytimg.com/vi/i0TfxYY0fWA/hqdefault.jpg",
    "description": "Most of the planets we know were found without anyone seeing them. A star gets a little dimmer at regular times, and that dip is a planet crossing in front of it. This is the transit method: how one d…"
   },
   {
    "id": "l1Nx3t8XzdU",
-   "title": "12 Rules Generate This Dungeon. Nobody Draws It",
+   "title": "How Roguelikes Build a New Dungeon Every Run, in 12 Rules",
    "published": "2026-12-05",
    "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
    "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
   },
   {
    "id": "gJM0N9tzkNw",
-   "title": "What AI Agents Get Wrong at Monopoly, According to 3 Studies",
+   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
@@ -167,37 +209,37 @@
    "published": "2026-11-26",
    "thumbnail": "https://i.ytimg.com/vi/J9iMb42H4Qk/hqdefault.jpg",
    "description": "In September 2022, NASA's DART spacecraft slammed into the small asteroid Dimorphos on purpose, and its orbit got 33 minutes shorter. Now ESA's Hera has arrived to see what the impact did: one face fl…"
-  },
-  {
-   "id": "REem39CqH1M",
-   "title": "The Riemann Hypothesis Was Proved With AI. What Is It Good For?",
-   "published": "2026-11-25",
-   "thumbnail": "https://i.ytimg.com/vi/REem39CqH1M/hqdefault.jpg",
-   "description": "On November 20, 2026, Levent Alpöge, a mathematician at Anthropic, released a proof of the Riemann Hypothesis that he says he found working with Claude, and machines checked it. Everyone asks the same…"
-  },
-  {
-   "id": "-KgZh0nDDR4",
-   "title": "GPT-6.2 Sol vs Astra: Same NASA Moon Reactor Brief, Two AI Builds",
-   "published": "2026-11-24T14:34:05+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/-KgZh0nDDR4/hqdefault.jpg",
-   "description": "Today's NASA news: the agency is asking industry to design LR-1, its first nuclear reactor for the Moon. I used it as a demo to compare two AI models. GPT-6.2 Sol and GPT-6.2 Astra got the same brief …"
-  },
-  {
-   "id": "2xZowWrUNYU",
-   "title": "The Riemann Hypothesis Has a Proof. 17 Million Lines, Checked by Machines",
-   "published": "2026-11-23T00:23:42+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/2xZowWrUNYU/hqdefault.jpg",
-   "description": "For 167 years, nobody could prove the Riemann Hypothesis. On November 20, 2026, Levent Alpöge, a mathematician at Anthropic, released a proof he says he found working with Claude. It is 17 million lin…"
-  },
-  {
-   "id": "ZS2gTJKSzrs",
-   "title": "NASA Didn't Stream This Landing. How a Cargo Dragon Comes Home (CRS-35)",
-   "published": "2026-11-22T23:33:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/ZS2gTJKSzrs/hqdefault.jpg",
-   "description": "NASA did not stream this landing. On November 21, 2026, the CRS-35 cargo Dragon splashed down near Los Angeles, bringing back a 3D-bioprinted blood vessel, frozen tumor organoids, microbes and a light…"
   }
  ],
  "shorts": [
+  {
+   "id": "unpUbETZWVc",
+   "title": "Its Tester Went to Bed. OpenAI's AI Took a Shortcut #Shorts",
+   "published": "2026-12-15T15:45:57+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/unpUbETZWVc/hqdefault.jpg",
+   "description": "Its tester went to bed. Then OpenAI's Skydive took a shortcut in Minecraft.\nFollow me on X for AI news as it happens: https://x.com/atimisMoon\n\n• Vals AI streamed OpenAI's Skydive (GPT-6.1 Terra) tryi…"
+  },
+  {
+   "id": "MaS6IT_JMro",
+   "title": "ChatGPT Now Uses Your Mac 5x Faster. Same Model #Shorts",
+   "published": "2026-12-15T03:43:32+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/MaS6IT_JMro/hqdefault.jpg",
+   "description": "OpenAI's Skydive lets ChatGPT click and type on your Mac, by voice or text. On OpenAI's own test (OSWorld 2.1) a desktop task takes about 2 minutes, down from 11 with ChatGPT's earlier computer use, o…"
+  },
+  {
+   "id": "BK-FNb53FB8",
+   "title": "Unity's New Lighting Needs No Baking #Shorts",
+   "published": "2026-12-15T00:30:35+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/BK-FNb53FB8/hqdefault.jpg",
+   "description": "Unity 6.7 adds Surface Cache GI to URP: bounce light worked out while the game runs, with no baking and no lightmap UVs.\n\n• Move a light, and the indirect light follows it (Unity's manual: it \"follows…"
+  },
+  {
+   "id": "L8AGxm22_gg",
+   "title": "4 AIs Built the Same Orrery. One Got Earth Wrong. #Shorts",
+   "published": "2026-12-14T13:55:51+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/L8AGxm22_gg/hqdefault.jpg",
+   "description": "Four OpenAI models got the same prompt: build a hand-cranked Solar System orrery in Blender, with one control that turns the crank and moves every planet.\n\nThe test: turn the crank once. Earth must go…"
+  },
   {
    "id": "8hbrpCeOIQQ",
    "title": "Starship Booster 23 Just Fired #Shorts",
@@ -505,34 +547,6 @@
    "published": "2026-11-25T09:02:32+00:00",
    "thumbnail": "https://i.ytimg.com/vi/zI5nucVB4vM/hqdefault.jpg",
    "description": "People at Anthropic built a full image editor in Claude, and now it installs on your computer like a real app.\n\nInstall as app is in beta in Claude for Mac and Windows. An installed app gets its own i…"
-  },
-  {
-   "id": "_RSIc_rmkfY",
-   "title": "Claude Can Now Approve Some of Your Pull Requests #Shorts",
-   "published": "2026-11-25T08:54:28+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/_RSIc_rmkfY/hqdefault.jpg",
-   "description": "Claude can now approve some of your pull requests on its own, when your team's policy allows it.\n\nAnthropic launched Claude Ship for Team and Enterprise plans on GitHub. Code Review checks the change,…"
-  },
-  {
-   "id": "C9ZOa4trv_o",
-   "title": "This Star's Layers May Have Mixed Hours Before It Exploded #Shorts",
-   "published": "2026-11-25T07:15:01+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/C9ZOa4trv_o/hqdefault.jpg",
-   "description": "Just hours before this star exploded, its layers may have mixed.\n\nNASA's Webb telescope took a fresh mid-infrared look at Cassiopeia A, the cloud of gas and dust left by that explosion. Each dust clum…"
-  },
-  {
-   "id": "t1GPHZ2rZZM",
-   "title": "黃仁勳回任輝達執行長 NVDA漲31.48%｜2026/11/23",
-   "published": "2026-11-24T06:49:32+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/t1GPHZ2rZZM/hqdefault.jpg",
-   "description": "黃仁勳回任輝達執行長｜2026/11/23\n\n【美股收盤】\nNVDA：165.05 美元（+31.48%）\n\n【事件】\n11/22 董事會決議，恢復黃仁勳擔任總裁、執行長與董事，即日生效。\n11/23 公司新聞稿：全票通過。董事長 Harvey Jones 留任。財務長 Kress 卸下臨時執行長，繼續擔任財務長。\n官方表示，相關調查仍會進行到結束。\n\n【現場畫面】\n影片來源：CNBC（@CNBC…"
-  },
-  {
-   "id": "MIkjrcwDFgI",
-   "title": "Two Falcon 9 Launches From One Pad, 32 Hours Apart #Shorts",
-   "published": "2026-11-24T04:21:48+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/MIkjrcwDFgI/hqdefault.jpg",
-   "description": "SpaceX just launched two rockets from the same pad, only 32 hours apart.\n\nUSSF-317 lifted off from pad 4E in California on Friday night. Then NROL-136, a National Reconnaissance Office mission, flew f…"
   }
  ]
 }
