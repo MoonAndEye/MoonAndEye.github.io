@@ -1,6 +1,27 @@
 {
  "videos": [
   {
+   "id": "IgY1313_pW4",
+   "title": "Talos Engine: A Rust Game Engine Built for AI Agents, Not Humans",
+   "published": "2026-12-17",
+   "thumbnail": "https://i.ytimg.com/vi/IgY1313_pW4/hqdefault.jpg",
+   "description": "Talos Engine is a new game engine written in Rust and built for AI agents instead of people. Its maker says agents finish the same job 2–3× faster than in Unreal Engine. Here is why the founder built …"
+  },
+  {
+   "id": "kffc84_Zewc",
+   "title": "Unreal Engine 5.9: Epic Built It With AI Agents. Here's What Changed",
+   "published": "2026-12-16",
+   "thumbnail": "https://i.ytimg.com/vi/kffc84_Zewc/hqdefault.jpg",
+   "description": "Unreal Engine 5.9 is the first Unreal built for AI agents. Epic says it built much of 5.9 with agents, Claude Code and Codex now plug straight into the editor, Unreal MCP lets an agent change your pro…"
+  },
+  {
+   "id": "n_tCbSVoV-4",
+   "title": "NEC's AI Department: 237 AI Staff, Zero Humans. A Week Inside",
+   "published": "2026-12-16",
+   "thumbnail": "https://i.ytimg.com/vi/n_tCbSVoV-4/hqdefault.jpg",
+   "description": "NEC's AI department has 237 AI staff and no humans, and even its boss is an AI, nicknamed \"The Big Cheese\". This film follows one week inside it, on NEC's own screens: the Monday board meeting where t…"
+  },
+  {
    "id": "rIApDtPT3dM",
    "title": "OpenAI's Skydive Won a Game of League. It Also Died 11 Times",
    "published": "2026-12-15",
@@ -100,14 +121,14 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "Roman Telescope's First Images Explained: 300 Million Stars in One Picture",
+   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "A Data Center Rack, Rebuilt for Space: NVIDIA Kyber Galaxy Explained",
+   "title": "Why NVIDIA Is Putting 72 GPUs on a SpaceX Satellite",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
@@ -121,7 +142,7 @@
   },
   {
    "id": "H91x0DNklOo",
-   "title": "Are Game Developers Really Leaving Unity for Godot? The Numbers",
+   "title": "Godot Beat Unity at GMTK 2026. Who Actually Switched Engines?",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/H91x0DNklOo/hqdefault.jpg",
    "description": "For nine years, Unity was the most used engine at the GMTK Game Jam. In 2026 it lost to Godot, a free, open-source engine: 47% of the entries against Unity's 34%. Slay the Spire 2 moved from Unity to …"
@@ -135,28 +156,28 @@
   },
   {
    "id": "l1Nx3t8XzdU",
-   "title": "One Rule Draws a Maze. Twelve Build a Dungeon",
+   "title": "How Roguelikes Build a New Dungeon Every Run, in 12 Rules",
    "published": "2026-12-05",
    "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
    "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
   },
   {
    "id": "gJM0N9tzkNw",
-   "title": "AI Agents Keep Going Broke at Monopoly. 3 Studies Show Why",
+   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
    "published": "2026-12-04",
    "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
    "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
   },
   {
    "id": "Q2VsmcHHia0",
-   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
+   "title": "NASA's Jupiter Probe Made a U-Turn for Speed",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
   },
   {
    "id": "jDCaY6c2uvI",
-   "title": "Godot 4.8 on Apple Vision Pro: What Works and What Breaks",
+   "title": "Godot 4.8 Runs on Apple Vision Pro. Apple Wrote Part of It.",
    "published": "2026-12-02",
    "thumbnail": "https://i.ytimg.com/vi/jDCaY6c2uvI/hqdefault.jpg",
    "description": "From Godot 4.8, Apple Vision Pro support is built into the engine, and Apple itself published two plug-ins for it. There are two ways to bring a Godot game in (immersive mode, or a volume beside your …"
@@ -188,23 +209,37 @@
    "published": "2026-11-29",
    "thumbnail": "https://i.ytimg.com/vi/tnlIwo50Fuw/hqdefault.jpg",
    "description": "We moved a real project to Godot 4.8 RC 1: the Earth scene behind our space videos. Nothing broke. Zero files changed, the same picture, the same render time. Then we went through what is new in 4.8, …"
-  },
-  {
-   "id": "x57ZHLOMJW4",
-   "title": "He Searched 100,000 Stars From His Laptop. Two Signals Stood Out",
-   "published": "2026-11-28",
-   "thumbnail": "https://i.ytimg.com/vi/x57ZHLOMJW4/hqdefault.jpg",
-   "description": "OpenAI engineer Kevin Bond photographs the night sky. He used Codex, OpenAI's coding agent, to search old public data from NASA's Kepler telescope: about 100,000 stars. In this film he tells the story…"
-  },
-  {
-   "id": "vfon4EEfoXI",
-   "title": "Uranus and Neptune Are Twins. Why Does Neptune Leak 5× More Heat?",
-   "published": "2026-11-28",
-   "thumbnail": "https://i.ytimg.com/vi/vfon4EEfoXI/hqdefault.jpg",
-   "description": "Uranus and Neptune are almost the same size and made of almost the same stuff. Neptune is one and a half times farther from the Sun and gets less than half as much sunlight, yet both glow like a body …"
   }
  ],
  "shorts": [
+  {
+   "id": "JfC9Hk6ftEU",
+   "title": "Godot 4.8 Texture Streaming: 1 GB of Textures Became 19 MB #Shorts",
+   "published": "2026-12-18T00:39:55+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/JfC9Hk6ftEU/hqdefault.jpg",
+   "description": "Godot 4.8 texture streaming, tested: a street of 64 textures in 4K, loaded the usual way and streamed.\nFollow me on X for AI and game engine news: https://x.com/atimisMoon\n\n• Loaded the usual way, the…"
+  },
+  {
+   "id": "oi5UXxAArzs",
+   "title": "xQc Filmed a Dodge Roll. AI Put It in His Game #Shorts",
+   "published": "2026-12-17T17:03:38+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/oi5UXxAArzs/hqdefault.jpg",
+   "description": "xQc filmed himself doing a dodge roll on his webcam, and about five minutes later the knight in his game did the same roll.\nFollow me on X for AI news as it happens: https://x.com/atimisMoon\n\n• The ga…"
+  },
+  {
+   "id": "xCQtEPGOExE",
+   "title": "Talos Engine: A Rust Game Engine Built for AI Agents #Shorts",
+   "published": "2026-12-17T11:31:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/xCQtEPGOExE/hqdefault.jpg",
+   "description": "Talos Engine is a brand new game engine written in Rust, designed for AI agents instead of people.\nFollow me on X for AI news as it happens: https://x.com/atimisMoon\n\n• The company's own demo: one pro…"
+  },
+  {
+   "id": "4kquGYQ_juU",
+   "title": "Google's New AI Found 100+ Zero-Days in 48 Hours #Shorts",
+   "published": "2026-12-17T07:25:34+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/4kquGYQ_juU/hqdefault.jpg",
+   "description": "Google gave its new cyber security model, Gemini Titanium, to five security researchers for 48 hours. They reported more than 100 zero-days on critical systems.\nFollow me on X for AI news as it happen…"
+  },
   {
    "id": "oceFiXSgiFs",
    "title": "Unreal Blueprints: Gone in UE6, and Half Don't Fit on One Screen #Shorts",
@@ -512,34 +547,6 @@
    "published": "2026-11-28T19:27:51+00:00",
    "thumbnail": "https://i.ytimg.com/vi/th1iMjgVPOg/hqdefault.jpg",
    "description": "The space shots at the start came out of Godot, a free and open-source game engine; we use it to animate planets and spacecraft for our space videos. Godot 4.8 just reached its first release candidate…"
-  },
-  {
-   "id": "PhzKY_0hDm0",
-   "title": "A Spaceship Named for Apollo 13's Jim Lovell Launches Sunday #Shorts",
-   "published": "2026-11-28T17:34:18+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/PhzKY_0hDm0/hqdefault.jpg",
-   "description": "A cargo ship named for Apollo 13's Jim Lovell launches Sunday. Northrop Grumman's Cygnus XL, the S.S. James \"Jim\" A. Lovell, is set to lift off on a SpaceX Falcon 9 from Space Launch Complex 40 at Cap…"
-  },
-  {
-   "id": "_gnYfJWlw9s",
-   "title": "Astra Means \"Stars.\" Now It Hunts Planets #Shorts",
-   "published": "2026-11-28T12:00:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/_gnYfJWlw9s/hqdefault.jpg",
-   "description": "Astra means \"stars.\" Now it hunts planets. OpenAI engineer Kevin Bond, who photographs the night sky, used Codex to search old public data from NASA's Kepler telescope: about 100,000 stars. One AI age…"
-  },
-  {
-   "id": "3A9dNIA7_lY",
-   "title": "It Took 5 AIs to Find 15,072 Cosmic Lenses #Shorts",
-   "published": "2026-11-27T16:00:11+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/3A9dNIA7_lY/hqdefault.jpg",
-   "description": "It took five AIs to find the universe's magnifying glasses. ESA's Euclid space telescope has released the biggest catalogue of strong gravitational lenses yet: 15,072 high-confidence candidates, more …"
-  },
-  {
-   "id": "uR_5MV9aOxc",
-   "title": "Same Size, 5× the Heat: What Is Heating Neptune? #Shorts",
-   "published": "2026-11-27T10:30:32+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/uR_5MV9aOxc/hqdefault.jpg",
-   "description": "Uranus and Neptune are almost the same size and made of almost the same stuff. Yet Neptune leaks over five times as much heat from deep inside: about 433 milliwatts per square metre, against about 78 …"
   }
  ]
 }
