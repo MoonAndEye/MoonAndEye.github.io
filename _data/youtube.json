@@ -1,6 +1,13 @@
 {
  "videos": [
   {
+   "id": "e9j0UjmG76A",
+   "title": "How xQc Builds Games With 50+ AI Agents and Zero Code",
+   "published": "2026-12-18",
+   "thumbnail": "https://i.ytimg.com/vi/e9j0UjmG76A/hqdefault.jpg",
+   "description": "xQc made nine game prototypes in one stream with AI coding agents, and he says he typed zero lines of code. On December 8th he opened Claude Code for the first time; five days later his stream peaked …"
+  },
+  {
    "id": "IgY1313_pW4",
    "title": "Talos Engine: A Rust Game Engine Built for AI Agents, Not Humans",
    "published": "2026-12-17",
@@ -23,14 +30,14 @@
   },
   {
    "id": "rIApDtPT3dM",
-   "title": "OpenAI's Skydive Won a Game of League. It Also Died 11 Times",
+   "title": "We Watched OpenAI's Skydive Play 44 Minutes of League of Legends",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/rIApDtPT3dM/hqdefault.jpg",
    "description": "OpenAI's new Skydive won a full game of League of Legends, and the video got 1.4 million views in about ten hours. It also died eleven times, and when its team destroyed the enemy base, Skydive was de…"
   },
   {
    "id": "IkClulz7VZs",
-   "title": "OpenAI's Skydive Cut an 11-Minute Computer Task to 2. Same Model",
+   "title": "ChatGPT Skydive Explained: Live Video Instead of Screenshots, 17x Faster",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/IkClulz7VZs/hqdefault.jpg",
    "description": "OpenAI's Skydive finishes a desktop task in about two minutes. ChatGPT's earlier computer use took eleven, with the same GPT-6.1 Terra model and about the same accuracy. So where did five times the sp…"
@@ -44,70 +51,70 @@
   },
   {
    "id": "asSDtoady_I",
-   "title": "The Fed Raised Rates While the President Demanded Cuts. The FOMC, Explained",
+   "title": "12–0: The Fed Hiked Anyway. Who Really Sets U.S. Interest Rates?",
    "published": "2026-12-14",
    "thumbnail": "https://i.ytimg.com/vi/asSDtoady_I/hqdefault.jpg",
    "description": "On December 9, 2026, the White House demanded rate cuts and the Federal Reserve raised rates anyway, 12 votes to 0. Who are the twelve people on the Federal Open Market Committee, where did their inde…"
   },
   {
    "id": "ohmerPD65qA",
-   "title": "4 OpenAI Models Built the Same Working Orrery in Blender. One Got the Moon Wrong",
+   "title": "Same Blender Prompt, 4 OpenAI Models: A Hand-Cranked Orrery",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/ohmerPD65qA/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build a hand-cranked Solar System orrery in Blender, from scratch. One control, drive 0 → 1, must turn the crank, the gear train, all eight planets and …"
   },
   {
    "id": "_ZvaaoqWRno",
-   "title": "4 AIs Built Taipei in a Glass Box in Blender. One Cost 135× More",
+   "title": "Same Blender Prompt, 4 OpenAI Models: Taipei in a Glass Box",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
   },
   {
    "id": "VNKQWhVLarI",
-   "title": "Earth's Secret Second Moon Just Left (And It Might Be a Piece of the Moon)",
+   "title": "Earth Had a Second Moon for 225 Days. It Never Finished a Lap.",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/VNKQWhVLarI/hqdefault.jpg",
    "description": "For 225 days in 2026, a rock smaller than a car rode along with Earth. 2026 QQ8 was caught by Earth's gravity in late April, nobody saw it until August 19, and it slipped away on December 7. Two paper…"
   },
   {
    "id": "cvVTDXXagVA",
-   "title": "4 OpenAI Models Built the Same V8 and Marble Machine in Blender",
+   "title": "Who Built It Best? GPT-6.3 Astra vs Sol vs Terra vs Luna in Blender",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/cvVTDXXagVA/hqdefault.jpg",
    "description": "GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna each built the same two machines in Blender: a V8 engine cutaway and a marble loop factory. Same xhigh setting, matched cameras: a fixed front …"
   },
   {
    "id": "XlqElDiZhE8",
-   "title": "GPT-6.3 Astra vs GPT-6.2 Sol: V8 Engine Cutaway in Blender",
+   "title": "Which AI Built the Better V8 Engine in Blender?",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/XlqElDiZhE8/hqdefault.jpg",
    "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a V8 engine cutaway in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: open cyl…"
   },
   {
    "id": "yHzPpy6clA8",
-   "title": "GPT-6.3 Astra vs GPT-6.2 Sol: Marble Loop Factory in Blender",
+   "title": "Which AI Built the Better Marble Machine in Blender?",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/yHzPpy6clA8/hqdefault.jpg",
    "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a marble loop factory in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: a spir…"
   },
   {
    "id": "RYcJqwQVuaw",
-   "title": "Who Was Nancy Grace Roman? The \"Mother of Hubble\" Behind NASA's New Telescope",
+   "title": "She Was Told Women Can't Be Scientists. NASA Named Its New Telescope After Her",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/RYcJqwQVuaw/hqdefault.jpg",
    "description": "They call Nancy Grace Roman the \"Mother of Hubble\". Her high school guidance counselor sneered at her for asking for more algebra instead of Latin. She went on to run NASA's astronomy program from 196…"
   },
   {
    "id": "bsoIY_P4Bf4",
-   "title": "GPT-6.3 Astra Made Its Own Launch Video. Here's What Else Changed",
+   "title": "GPT-6.3 Astra Explained: Hears Sound, Works for a Day, Pushes Past Warnings",
    "published": "2026-12-11",
    "thumbnail": "https://i.ytimg.com/vi/bsoIY_P4Bf4/hqdefault.jpg",
    "description": "OpenAI says GPT-6.3 Astra made its own launch video, with code and animation software. This film goes through what else changed, using OpenAI's launch post (December 11, 2026) and OpenAI's own footage…"
   },
   {
    "id": "Wm1sFOwwE8k",
-   "title": "Unity 6.7 LTS: Shader Builds Up to 70% Faster, and What Else Changed",
+   "title": "Unity 6.7 LTS: Real-Time GI, Steam Builds, and a Path to CoreCLR",
    "published": "2026-12-11",
    "thumbnail": "https://i.ytimg.com/vi/Wm1sFOwwE8k/hqdefault.jpg",
    "description": "Unity 6.7 LTS came out on December 9, 2026. It is the last Unity 6 release and gets two years of bug fixes. This film goes through what changed: real-time global illumination in URP with no baking, St…"
@@ -121,7 +128,7 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
+   "title": "Roman's 7 First Images: What Each One Shows (and the One That's Dark)",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
@@ -135,7 +142,7 @@
   },
   {
    "id": "13g2rarHjuo",
-   "title": "SpaceX Is Bringing Down About 1 in 11 Starlink Satellites",
+   "title": "1,000 Starlinks Are Coming Down. Here's What \"Continuous Contact\" Means",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/13g2rarHjuo/hqdefault.jpg",
    "description": "SpaceX is bringing about 1,000 of its own Starlink satellites down, on purpose. Starlink says it raised its own safety bar: every satellite must now stay in contact with the ground, all the time. It d…"
@@ -170,7 +177,7 @@
   },
   {
    "id": "Q2VsmcHHia0",
-   "title": "NASA's Jupiter Probe Made a U-Turn for Speed",
+   "title": "Why NASA's Jupiter Probe Came Back to Earth (Europa Clipper Flyby)",
    "published": "2026-12-03",
    "thumbnail": "https://i.ytimg.com/vi/Q2VsmcHHia0/hqdefault.jpg",
    "description": "NASA's Europa Clipper left Earth in October 2024, headed for Jupiter. On December 3, 2026, it came back, passing about 3,000 kilometers above Earth, closer than the GPS satellites. It came back on pur…"
@@ -202,16 +209,23 @@
    "published": "2026-11-29",
    "thumbnail": "https://i.ytimg.com/vi/VX3RL4bVt-g/hqdefault.jpg",
    "description": "One week after a machine-checked proof of the Riemann Hypothesis was released, a second version cut it from 17 million lines of code to about 76,000. In the same week at least six reading guides appea…"
-  },
-  {
-   "id": "tnlIwo50Fuw",
-   "title": "Godot 4.8: What's New, Tested on a Real Project",
-   "published": "2026-11-29",
-   "thumbnail": "https://i.ytimg.com/vi/tnlIwo50Fuw/hqdefault.jpg",
-   "description": "We moved a real project to Godot 4.8 RC 1: the Earth scene behind our space videos. Nothing broke. Zero files changed, the same picture, the same render time. Then we went through what is new in 4.8, …"
   }
  ],
  "shorts": [
+  {
+   "id": "QcTukVw3H2s",
+   "title": "Node.js 26 JSON.parse Vulnerability: CVSS 9.8, Upgrade to 26.15.1 #Shorts",
+   "published": "2026-12-18T17:12:38+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/QcTukVw3H2s/hqdefault.jpg",
+   "description": "A critical bug in JSON.parse() in Node.js 26 (CVE-2026-143945): broken, deeply nested JSON can crash the server, and in one reported test it ran the attacker's code.\nFollow me on X for AI and develope…"
+  },
+  {
+   "id": "6ORUUlM8Y9U",
+   "title": "Lutnick Got Grilled for 3 Hours. Nvidia Jumped 12% #Shorts",
+   "published": "2026-12-18T16:17:18+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/6ORUUlM8Y9U/hqdefault.jpg",
+   "description": "Commerce Secretary Howard Lutnick got grilled by the Senate Banking Committee on Dec 17, and Nvidia closed up 12%.\nFollow me on X for AI news as it happens: https://x.com/atimisMoon\n\n• The question: w…"
+  },
   {
    "id": "JfC9Hk6ftEU",
    "title": "Godot 4.8 Texture Streaming: 1 GB of Textures Became 19 MB #Shorts",
@@ -533,20 +547,6 @@
    "published": "2026-12-01T06:12:06+00:00",
    "thumbnail": "https://i.ytimg.com/vi/aTEdoUxFHus/hqdefault.jpg",
    "description": "Four scenes in Godot: a camp, a dungeon maze, a treasure room and a farm village. Every model came from Kenney's free kits, and I spent $0.\n\nThe farm alone uses 1,178 models. Kenney's assets are publi…"
-  },
-  {
-   "id": "yfzMAS7KkdY",
-   "title": "The Riemann Hypothesis Proof Got 200x Shorter. Still Unread #Shorts",
-   "published": "2026-11-29T18:01:26+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/yfzMAS7KkdY/hqdefault.jpg",
-   "description": "The proof of the Riemann Hypothesis was 17 million lines of code. Five days later a second version had about 76,000: roughly 200 times less. A mathematician at Anthropic found the proof working with C…"
-  },
-  {
-   "id": "th1iMjgVPOg",
-   "title": "Made in a Game Engine: 5 New Things in Godot 4.8 #Shorts",
-   "published": "2026-11-28T19:27:51+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/th1iMjgVPOg/hqdefault.jpg",
-   "description": "The space shots at the start came out of Godot, a free and open-source game engine; we use it to animate planets and spacecraft for our space videos. Godot 4.8 just reached its first release candidate…"
   }
  ]
 }
