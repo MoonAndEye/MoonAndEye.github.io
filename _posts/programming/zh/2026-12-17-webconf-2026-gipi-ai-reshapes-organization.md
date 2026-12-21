@@ -49,8 +49,6 @@ Gipi 一開場就說，AI 工具要被用了才有價值。所以他的做法是
 
 他舉了「茶飲研發工作台」的例子：他說團隊在上面發現，動物奶會讓開心果的香氣變淡。
 
-【Marvin 的感想 ：這段有沒有讓你想到軟體開發裡類似的事，例如把經驗變成可以重複的流程？】
-
 ## 讓每個人都有維護 production code 的能力
 
 ![AI Coding 會不會像 Excel 一樣成為必備技能？會](/assets/programming/webconf-2026-gipi-ai-reshapes-organization/webconf-2026-gipi-ai-reshapes-organization-03.jpeg)
@@ -65,8 +63,6 @@ Gipi 問：AI Coding 會不會像 Excel 一樣成為必備技能？投影片上�
 
 現場聊天室也有不同聲音：每個人都要做研發、維護系統，薪水有沒有跟著調？資安的邊界又在哪裡？
 
-【Marvin 的感想 ：你同不同意「每個人都要能維護 production code」？身為工程師，你怎麼看非工程師碰 production code？可以連到你自己工作上或 side project 的經驗。】
-
 ## 先做出 95 分，再談規模
 
 第四個改變是創新。
@@ -80,8 +76,6 @@ Gipi 說，團隊原本做新品會同時要求三件事：成本比符合、供
 ![Steve Jobs：You've got to start with the customer experience and work backwards to the technology.](/assets/programming/webconf-2026-gipi-ai-reshapes-organization/webconf-2026-gipi-ai-reshapes-organization-06.jpeg)
 
 這段他引了 Steve Jobs 的話：「You’ve got to start with the customer experience and work backwards to the technology.」從使用者體驗出發，再回頭找技術。
-
-【Marvin 的感想：做 app 或自己做遊戲時，你是先求能做出來，還是先求 95 分？】
 
 ## 低邊界組織
 
@@ -102,5 +96,7 @@ Gipi 說，團隊原本做新品會同時要求三件事：成本比符合、供
 5. 先矯枉過正，再調整
 
 ## 我的心得
+
+即使是傳統的茶飲產業，在這個時代，還是會不斷的 AI 火花加進去。
 
 這場的共筆在 [HackMD](https://hackmd.io/@webconf/tG5fFJCmQM-iFSXBmqDfTQ)，講者的網站是 [gipi.tw](https://gipi.tw/)。
