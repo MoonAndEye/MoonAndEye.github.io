@@ -10,7 +10,7 @@ summary: "WebConf Taiwan 2026 第一天，Gipi 游舒帆講一家茶飲團隊導
 description: "WebConf Taiwan 2026 第一天，Gipi 游舒帆講一家茶飲團隊導入 AI 半年的四個改變：先讓大家用、把茶的味道拆成 8 個變數、讓每個人都能維護 production code、先做出 95 分再談規模。"
 ---
 
-<!-- 英文版連結放這一行：中文定稿、翻好英文之後再補。格式照舊：*英文版：[標題](/en/programming/webconf-2026-gipi-ai-reshapes-organization/)。* -->
+*英文版：[WebConf Taiwan 2026 Notes: Gipi on "AI x Traditional Industries: How AI Reshapes Organizations"](/en/programming/webconf-2026-gipi-ai-reshapes-organization/)。*
 
 12 月 11、12 日，WebConf Taiwan 2026 在南港的瓶蓋工廠台北製造所。這篇只寫一場：第一天早上 9:10，M 棟，Gipi 游舒帆的〈AI x 傳產，AI 如何重塑組織〉。
 
