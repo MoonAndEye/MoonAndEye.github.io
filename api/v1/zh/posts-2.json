@@ -1,5 +1,29 @@
 [
  {
+  "slug": "open-box-zelda-ver-switch",
+  "title": "開箱薩爾達傳說 王國之淚版 Switch 主機",
+  "lang": "zh",
+  "date": "2023-05-15T13:07:00+08:00",
+  "category": "life",
+  "tags": [
+   "Switch",
+   "Nintendo",
+   "任天堂"
+  ],
+  "summary": "open trailer of Switch, this is Zelda legend",
+  "url": "https://www.marvinswift.com/life/open-box-zelda-ver-switch.html",
+  "hero_image": "https://www.marvinswift.com/assets/life/zelda-switch/inbox.jpeg",
+  "content": "和其他人相比，已經晚了許多天，不過這邊還是紀錄一下開箱。\n\n我是和 momo 下定的，Switch 是和王國之淚一起寄出，所以主機拿到的時間，比市面上還晚，但王國之淚是一起到的。\n\n### 開箱\n![Zelda in box](https://www.marvinswift.com/assets/life/zelda-switch/inbox.jpeg)\n\n### Switch 正反面照\n\n![Switch 正面照](https://www.marvinswift.com/assets/life/zelda-switch/box-front.jpeg)\n\n![Switch 反面照](https://www.marvinswift.com/assets/life/zelda-switch/box-rear.jpeg)\n\n### Switch 在箱子中\n\n![在箱子中的 Switch](https://www.marvinswift.com/assets/life/zelda-switch/box-inner.jpeg)\n\n### Switch deck\n\n![deck 正面](https://www.marvinswift.com/assets/life/zelda-switch/case-front.jpeg)\n\n![deck 反面](https://www.marvinswift.com/assets/life/zelda-switch/case-rear.jpeg)\n\n### Switch\n\n![Switch](https://www.marvinswift.com/assets/life/zelda-switch/switch.jpeg)\n\n### 附送特典\n\n附了鑰匙圈和貼紙，在其他通路上，也有附的是卡片套子，還聽說普雷伊可以選墊子。\n\n![特典](https://www.marvinswift.com/assets/life/zelda-switch/addition.jpeg)\n\n### 朋友的特典 - 墊子\n\n這個墊子非常有質感啊! 真的推薦\n\n![墊子](https://www.marvinswift.com/assets/life/zelda-switch/sheet.jpeg)\n\n## 這次主打 - 創造\n\nYoutube 上已經有各種創造物了，比如說下面這個就很有趣。使用「轟炸機」來炸小波。\n\n### 時代變了，大人\n\n<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/tKuoTrW6tDc\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n\n## 相關連結\n\n[薩爾達王國之淚影片釋出](https://moonandeye.github.io/life/zelda-trail-3rd.html)\n\n[薩爾達傳說 王國之淚 試玩影片發表，製作人青沼英二親自實機試玩](https://moonandeye.github.io/programming/zelda-tears-of-the-kingdom.html)\n",
+  "content_format": "markdown+html",
+  "inline_html_tags": [
+   "iframe"
+  ],
+  "has_insecure_images": false,
+  "word_count": 249,
+  "reading_minutes": 1,
+  "source_path": "_posts/life/zh/2023-05-15-open-box-zelda-ver-switch.md"
+ },
+ {
   "slug": "primary-action-in-alerts",
   "title": "Alerts 出現選項時，主要動作要放哪一邊？左？右？(Apple 的 OS 請放右邊(也就是最後面))",
   "lang": "zh",

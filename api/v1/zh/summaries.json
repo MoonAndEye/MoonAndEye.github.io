@@ -1,5 +1,27 @@
 [
  {
+  "slug": "webconf-2026-gipi-ai-reshapes-organization",
+  "title": "WebConf Taiwan 2026 現場筆記：游舒帆〈AI x 傳產，AI 如何重塑組織〉",
+  "lang": "zh",
+  "date": "2026-12-17T22:00:00+08:00",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "組織轉型",
+   "研討會心得"
+  ],
+  "summary": "WebConf Taiwan 2026 第一天，Gipi 游舒帆講一家茶飲團隊導入 AI 半年的四個改變：先讓大家用、把茶的味道拆成 8 個變數、讓每個人都能維護 production code、先做出 95 分再談規模。",
+  "url": "https://www.marvinswift.com/zh/programming/webconf-2026-gipi-ai-reshapes-organization/",
+  "hero_image": "https://www.marvinswift.com/assets/programming/webconf-2026-gipi-ai-reshapes-organization/webconf-2026-gipi-ai-reshapes-organization-01.jpeg",
+  "content_format": "markdown",
+  "inline_html_tags": [],
+  "has_insecure_images": false,
+  "word_count": 1147,
+  "reading_minutes": 4,
+  "source_path": "_posts/programming/zh/2026-12-17-webconf-2026-gipi-ai-reshapes-organization.md"
+ },
+ {
   "slug": "lianwu-two-qr-codes-with-app-icon",
   "title": "一個連結、兩個 QR Code，中間放 app icon：我用 Lian Wu 做的",
   "lang": "zh",
