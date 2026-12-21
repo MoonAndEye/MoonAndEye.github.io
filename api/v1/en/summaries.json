@@ -1,5 +1,27 @@
 [
  {
+  "slug": "webconf-2026-gipi-ai-reshapes-organization",
+  "title": "WebConf Taiwan 2026 Notes: Gipi on \"AI x Traditional Industries: How AI Reshapes Organizations\"",
+  "lang": "en",
+  "date": "2026-12-17T22:00:00+08:00",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "Organizational Change",
+   "Conference Notes"
+  ],
+  "summary": "On day one of WebConf Taiwan 2026, Gipi (游舒帆) shared four changes from a tea-drink team's first six months with AI: let everyone use it first, break a tea's flavor into 8 variables, give everyone the ability to maintain production code, and build a 95-point product before thinking about scale.",
+  "url": "https://www.marvinswift.com/en/programming/webconf-2026-gipi-ai-reshapes-organization/",
+  "hero_image": "https://www.marvinswift.com/assets/programming/webconf-2026-gipi-ai-reshapes-organization/webconf-2026-gipi-ai-reshapes-organization-01.jpeg",
+  "content_format": "markdown",
+  "inline_html_tags": [],
+  "has_insecure_images": false,
+  "word_count": 833,
+  "reading_minutes": 4,
+  "source_path": "_posts/programming/en/2026-12-17-webconf-2026-gipi-ai-reshapes-organization.md"
+ },
+ {
   "slug": "lianwu-two-qr-codes-with-app-icon",
   "title": "One link, two QR codes with my app icon, made in Lian Wu",
   "lang": "en",
