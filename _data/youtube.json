@@ -1,6 +1,48 @@
 {
  "videos": [
   {
+   "id": "WlpHJNedsUs",
+   "title": "Claude Opus 5.6 Beat the Old Model 5 to 0. It Also Sends Some Questions Back to It",
+   "published": "2026-12-21",
+   "thumbnail": "https://i.ytimg.com/vi/WlpHJNedsUs/hqdefault.jpg",
+   "description": "Claude Opus 5.6 finished the same jigsaw puzzle in five tries out of five. Opus 5.5 never finished it. The price per token is the same. So why do some of your questions still go back to an older model…"
+  },
+  {
+   "id": "KH3SwsVHROE",
+   "title": "OpenAI's GPT-Ada Built the Characters of a Whole Unreal Game. It's Also Rated \"Critical\" for Hacking",
+   "published": "2026-12-21",
+   "thumbnail": "https://i.ytimg.com/vi/KH3SwsVHROE/hqdefault.jpg",
+   "description": "OpenAI's GPT-Ada made the characters of a whole Unreal game, according to OpenAI. It also designs processor cores, speeds up GPU code and teaches robots to play the piano. And it is the model OpenAI w…"
+  },
+  {
+   "id": "fgelMqPnJqY",
+   "title": "SpaceX Caught Starship From Orbit. The Booster Ended Up in the Gulf",
+   "published": "2026-12-21",
+   "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
+   "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
+  },
+  {
+   "id": "C6jxs-I06GI",
+   "title": "OpenAI's Skydive Took Orders From a $5 Donation on xQc's Stream",
+   "published": "2026-12-20",
+   "thumbnail": "https://i.ytimg.com/vi/C6jxs-I06GI/hqdefault.jpg",
+   "description": "A viewer paid $5 for a text-to-speech donation on xQc's stream: \"Sky, please restart computer immediately.\" OpenAI's Skydive, the ChatGPT mode that hears your voice and clicks for you, went from Liste…"
+  },
+  {
+   "id": "pkeAbAcXSww",
+   "title": "OpenAI's Skydive Got a League Account Banned. Riot Says It Didn't Really Cheat",
+   "published": "2026-12-20",
+   "thumbnail": "https://i.ytimg.com/vi/pkeAbAcXSww/hqdefault.jpg",
+   "description": "Next: a $5 donation on xQc's stream gave Skydive an order:    • OpenAI's Skydive Took Orders From a $5 Don...  \nOpenAI's Skydive won a full game of League of Legends, and the video passed 5 million vi…"
+  },
+  {
+   "id": "iQFcWswnDFM",
+   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
+   "published": "2026-12-20",
+   "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
+   "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
+  },
+  {
    "id": "vLePifj4cQU",
    "title": "Auto-Applying With AI? Job Posts Now Hide Traps for It",
    "published": "2026-12-19",
@@ -15,6 +57,13 @@
    "description": "Recruiters are hiding AI traps in job posts: hidden text that only an AI is meant to read. I put 5 of them on a made-up job page and ran over 700 tests across 7 AI models. Only 1 worked every time, an…"
   },
   {
+   "id": "X1rS8xaLrt0",
+   "title": "Anthropic Rattle: A New Programming Language That Proves Code Correct (Don't Use It Yet)",
+   "published": "2026-12-19",
+   "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
+   "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
+  },
+  {
    "id": "pp2IicRBWPI",
    "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
    "published": "2026-12-18",
@@ -23,7 +72,7 @@
   },
   {
    "id": "e9j0UjmG76A",
-   "title": "xQc Made 9 Game Prototypes in One Stream. Zero Code.",
+   "title": "How xQc Builds Games With 50+ AI Agents and Zero Code",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/e9j0UjmG76A/hqdefault.jpg",
    "description": "xQc made nine game prototypes in one stream with AI coding agents, and he says he typed zero lines of code. On December 8th he opened Claude Code for the first time; five days later his stream peaked …"
@@ -44,7 +93,7 @@
   },
   {
    "id": "n_tCbSVoV-4",
-   "title": "NEC's AI Employees: The Boss Is an AI. Inside the 237-Staff Department",
+   "title": "NEC's AI Department: 237 AI Staff, Zero Humans. A Week Inside",
    "published": "2026-12-16",
    "thumbnail": "https://i.ytimg.com/vi/n_tCbSVoV-4/hqdefault.jpg",
    "description": "NEC's AI department has 237 AI staff and no humans, and even its boss is an AI, nicknamed \"The Big Cheese\". This film follows one week inside it, on NEC's own screens: the Monday board meeting where t…"
@@ -58,7 +107,7 @@
   },
   {
    "id": "IkClulz7VZs",
-   "title": "OpenAI's Skydive Cut an 11-Minute Computer Task to 2. Same Model",
+   "title": "ChatGPT Skydive Explained: Live Video Instead of Screenshots, 17x Faster",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/IkClulz7VZs/hqdefault.jpg",
    "description": "OpenAI's Skydive finishes a desktop task in about two minutes. ChatGPT's earlier computer use took eleven, with the same GPT-6.1 Terra model and about the same accuracy. So where did five times the sp…"
@@ -72,7 +121,7 @@
   },
   {
    "id": "asSDtoady_I",
-   "title": "The Fed Raised Rates While the President Demanded Cuts. The FOMC, Explained",
+   "title": "12–0: The Fed Hiked Anyway. Who Really Sets U.S. Interest Rates?",
    "published": "2026-12-14",
    "thumbnail": "https://i.ytimg.com/vi/asSDtoady_I/hqdefault.jpg",
    "description": "On December 9, 2026, the White House demanded rate cuts and the Federal Reserve raised rates anyway, 12 votes to 0. Who are the twelve people on the Federal Open Market Committee, where did their inde…"
@@ -86,7 +135,7 @@
   },
   {
    "id": "_ZvaaoqWRno",
-   "title": "4 AIs Built Taipei in a Glass Box in Blender. One Cost 135× More",
+   "title": "Same Blender Prompt, 4 OpenAI Models: Taipei in a Glass Box",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
@@ -107,7 +156,7 @@
   },
   {
    "id": "XlqElDiZhE8",
-   "title": "GPT-6.3 Astra vs GPT-6.2 Sol: V8 Engine Cutaway in Blender",
+   "title": "Which AI Built the Better V8 Engine in Blender?",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/XlqElDiZhE8/hqdefault.jpg",
    "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a V8 engine cutaway in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: open cyl…"
@@ -128,14 +177,14 @@
   },
   {
    "id": "bsoIY_P4Bf4",
-   "title": "GPT-6.3 Astra Made Its Own Launch Video. Here's What Else Changed",
+   "title": "GPT-6.3 Astra Explained: Hears Sound, Works for a Day, Pushes Past Warnings",
    "published": "2026-12-11",
    "thumbnail": "https://i.ytimg.com/vi/bsoIY_P4Bf4/hqdefault.jpg",
    "description": "OpenAI says GPT-6.3 Astra made its own launch video, with code and animation software. This film goes through what else changed, using OpenAI's launch post (December 11, 2026) and OpenAI's own footage…"
   },
   {
    "id": "Wm1sFOwwE8k",
-   "title": "Unity 6.7 LTS: Shader Builds Up to 70% Faster, and What Else Changed",
+   "title": "Unity 6.7 LTS: Real-Time GI, Steam Builds, and a Path to CoreCLR",
    "published": "2026-12-11",
    "thumbnail": "https://i.ytimg.com/vi/Wm1sFOwwE8k/hqdefault.jpg",
    "description": "Unity 6.7 LTS came out on December 9, 2026. It is the last Unity 6 release and gets two years of bug fixes. This film goes through what changed: real-time global illumination in URP with no baking, St…"
@@ -149,55 +198,41 @@
   },
   {
    "id": "DBRlCJy4Vm4",
-   "title": "Roman's 7 First Images: What Each One Shows (and the One That's Dark)",
+   "title": "NASA's Roman vs Hubble: Same Mirror, 100× the Sky. The First 7 Images Explained",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/DBRlCJy4Vm4/hqdefault.jpg",
    "description": "Every dot in this picture is a star, and there are 300 million of them. NASA's Nancy Grace Roman Space Telescope took it in under a day. Here are all seven of Roman's first images (released Dec 7, 202…"
   },
   {
    "id": "z70cArgsGoM",
-   "title": "SpaceX Will Launch NVIDIA's AI Supercomputer. 2027 or 2028?",
+   "title": "Why NVIDIA Is Putting 72 GPUs on a SpaceX Satellite",
    "published": "2026-12-07",
    "thumbnail": "https://i.ytimg.com/vi/z70cArgsGoM/hqdefault.jpg",
    "description": "NVIDIA is putting 72 of its newest AI chips into orbit. Kyber Galaxy is a Vera Rubin NVL72 system, 72 Rubin GPUs and 36 Vera CPUs, rebuilt for space and codesigned with SpaceX for its first Starmind A…"
-  },
-  {
-   "id": "13g2rarHjuo",
-   "title": "1,000 Starlinks Are Coming Down. Here's What \"Continuous Contact\" Means",
-   "published": "2026-12-07",
-   "thumbnail": "https://i.ytimg.com/vi/13g2rarHjuo/hqdefault.jpg",
-   "description": "SpaceX is bringing about 1,000 of its own Starlink satellites down, on purpose. Starlink says it raised its own safety bar: every satellite must now stay in contact with the ground, all the time. It d…"
-  },
-  {
-   "id": "H91x0DNklOo",
-   "title": "Godot Beat Unity at GMTK 2026. Who Actually Switched Engines?",
-   "published": "2026-12-07",
-   "thumbnail": "https://i.ytimg.com/vi/H91x0DNklOo/hqdefault.jpg",
-   "description": "For nine years, Unity was the most used engine at the GMTK Game Jam. In 2026 it lost to Godot, a free, open-source engine: 47% of the entries against Unity's 34%. Slay the Spire 2 moved from Unity to …"
-  },
-  {
-   "id": "i0TfxYY0fWA",
-   "title": "How We Found 4,800 Planets Without Ever Seeing One (The Transit Method)",
-   "published": "2026-12-06",
-   "thumbnail": "https://i.ytimg.com/vi/i0TfxYY0fWA/hqdefault.jpg",
-   "description": "Most of the planets we know were found without anyone seeing them. A star gets a little dimmer at regular times, and that dip is a planet crossing in front of it. This is the transit method: how one d…"
-  },
-  {
-   "id": "l1Nx3t8XzdU",
-   "title": "12 Rules Generate This Dungeon. Nobody Draws It",
-   "published": "2026-12-05",
-   "thumbnail": "https://i.ytimg.com/vi/l1Nx3t8XzdU/hqdefault.jpg",
-   "description": "This dungeon builds itself from twelve rules, and nobody draws it. MarkovJunior, an open-source project by Maxim Gumin, is a programming language where a program is just an ordered list of rewrite rul…"
-  },
-  {
-   "id": "gJM0N9tzkNw",
-   "title": "Four Top AIs Played 20 Games of Monopoly. The Score Is the Least Interesting Part",
-   "published": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/gJM0N9tzkNw/hqdefault.jpg",
-   "description": "Four of the top AI models played twenty complete games of Monopoly: GPT-6.1 Sol won 8 games, Gemini 4 Argon 7, Claude Opus 5.5 3 and Grok 4.7 2. The study's own author says this is not a ranking. Thre…"
   }
  ],
  "shorts": [
+  {
+   "id": "h3tMb4XC3es",
+   "title": "Claude Opus 5.6 Finished This Puzzle. The Old One Got 24 Pieces #Shorts",
+   "published": "2026-12-21T23:54:45+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/h3tMb4XC3es/hqdefault.jpg",
+   "description": "Claude Opus 5.6 and Opus 5.5 got the same jigsaw puzzle. After 16 minutes the new one had 140 of 144 pieces in place. The old one had 24.\nFollow me on X for AI news as it happens: https://x.com/atimis…"
+  },
+  {
+   "id": "kxe91awM9xI",
+   "title": "Most Pristine Galaxy Ever Found: Almost Pure Big Bang Gas (UMP-DLA-1) #Shorts",
+   "published": "2026-12-21T15:33:16+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/kxe91awM9xI/hqdefault.jpg",
+   "description": "Astronomers found UMP-DLA-1, a galaxy made almost entirely of the hydrogen and helium left over from the Big Bang.\nFollow me on X for space and AI news as it happens: https://x.com/atimisMoon\n\n• Its c…"
+  },
+  {
+   "id": "A6lfyr2ApCw",
+   "title": "Starship Flight 16 in 3D: How SpaceX Plans to Catch Both Halves #Shorts",
+   "published": "2026-12-21T02:32:21+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/A6lfyr2ApCw/hqdefault.jpg",
+   "description": "SpaceX will try two tower catches on Starship Flight 16: the Super Heavy booster about six and a half minutes after liftoff, and the ship more than 22 hours later. This is the whole flight plan in 3D,…"
+  },
   {
    "id": "CNxs9eA5U6E",
    "title": "MITNC License: MIT for Everyone, Except Anthropic #Shorts",
@@ -512,27 +547,6 @@
    "published": "2026-12-04T16:07:21+00:00",
    "thumbnail": "https://i.ytimg.com/vi/P14StBAWp6Q/hqdefault.jpg",
    "description": "Falcon 9 launched MDA Space's CHORUS radar satellites from pad 40 at Cape Canaveral on Dec 4, 2026, and its first stage landed on Landing Zone 40 about seven and a half minutes later. The booster, B10…"
-  },
-  {
-   "id": "A4SYjskWAS0",
-   "title": "Nvidia Is Down 8%, and Its Quarterly Report Is Missing #Shorts",
-   "published": "2026-12-04T15:52:16+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/A4SYjskWAS0/hqdefault.jpg",
-   "description": "Nvidia's 10-Q, its quarterly report to the SEC for the quarter that ended Oct 25, 2026, is due Dec 4, 2026. As of Friday morning in New York it was not on SEC EDGAR.\n\nIn May and August, Nvidia filed i…"
-  },
-  {
-   "id": "ighQgaZuW4E",
-   "title": "A Senator Asked Jensen Huang If Elvis Is Still Alive #Shorts",
-   "published": "2026-12-04T01:47:56+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/ighQgaZuW4E/hqdefault.jpg",
-   "description": "Jensen Huang's public Senate Banking Committee hearing on Dec 3, 2026, ended with a vote. Senators from both parties pressed the NVIDIA CEO on chips reaching China and on Alice Huang, the former head …"
-  },
-  {
-   "id": "sJZXY60jmE0",
-   "title": "Jensen Huang Changed One Sentence for the Senate #Shorts",
-   "published": "2026-12-03T15:42:47+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/sJZXY60jmE0/hqdefault.jpg",
-   "description": "Jensen Huang testified in public today, Dec 3, at the Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\". One sentence in his statement changed sin…"
   }
  ]
 }
