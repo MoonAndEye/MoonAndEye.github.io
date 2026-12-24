@@ -1,6 +1,48 @@
 {
  "videos": [
   {
+   "id": "mocs1lebv1E",
+   "title": "SpaceX Caught the Whole Rocket 15 Hours After Clearing a Heat Shield With 2 Missing Tiles",
+   "published": "2026-12-23",
+   "thumbnail": "https://i.ytimg.com/vi/mocs1lebv1E/hqdefault.jpg",
+   "description": "SpaceX just recovered an entire orbital rocket for the first time: booster and ship, both caught by the tower at Starbase. On the way up, the ship lost two heat-shield tiles, and its path home crossed…"
+  },
+  {
+   "id": "-G3JRKs8Dtc",
+   "title": "xQc Had an AI Copy an Indie Dev's Unreleased Game. The Dev: \"I Feel Pretty Helpless\"",
+   "published": "2026-12-23",
+   "thumbnail": "https://i.ytimg.com/vi/-G3JRKs8Dtc/hqdefault.jpg",
+   "description": "xQc had the Steam page of an unreleased indie game, Basement to the Sky, open on stream. Thirty minutes later an AI agent handed him his own bottle rocket game. The developer of the original says he f…"
+  },
+  {
+   "id": "P7Yfy4Ebh-8",
+   "title": "Godot Movie Maker Flicker: The 2 Settings That Fixed It",
+   "published": "2026-12-23",
+   "thumbnail": "https://i.ytimg.com/vi/P7Yfy4Ebh-8/hqdefault.jpg",
+   "description": "My Godot Movie Maker renders flickered whenever the camera moved. I recorded the same shots 134 times to find the causes, and the two settings that fixed most of it. The checker I used is a free agent…"
+  },
+  {
+   "id": "kciJ-cXcry8",
+   "title": "Claude 5.6 vs 5.5 in Blender: Same Prompt, Same Price. What Did the New Models Build?",
+   "published": "2026-12-23",
+   "thumbnail": "https://i.ytimg.com/vi/kciJ-cXcry8/hqdefault.jpg",
+   "description": "Claude Opus 5.6 vs 5.5 and Claude Sonnet 5.6 vs 5.5 in Blender. All four models got the same prompt at the same effort level (medium): build a V8 engine cutaway and a marble loop factory from scratch,…"
+  },
+  {
+   "id": "YhoqjQD1Q-w",
+   "title": "xQc Made Claude Fire Itself and Hand Its Job to Codex",
+   "published": "2026-12-23",
+   "thumbnail": "https://i.ytimg.com/vi/YhoqjQD1Q-w/hqdefault.jpg",
+   "description": "xQc ran his Roblox game with Claude as the agent in charge. Just after midnight on December 12 he told Claude to fire itself and hand the job to Codex. This is how that handover went, in five orders, …"
+  },
+  {
+   "id": "cHR9bzeC-Bk",
+   "title": "xQc's School of AI Game Dev: Go Big, Scrap It, Keep One Thing",
+   "published": "2026-12-22",
+   "thumbnail": "https://i.ytimg.com/vi/cHR9bzeC-Bk/hqdefault.jpg",
+   "description": "xQc builds games with AI agents live on stream, and three nights in ten days ended the same way. He ordered something huge, scrapped or outgrew it, and came back to one small thing. This is how that g…"
+  },
+  {
    "id": "1DU_HC4tSFU",
    "title": "AI Made an Enzyme Without Copying Nature. It Makes a Reaction 200 Million Times Faster",
    "published": "2026-12-22",
@@ -30,7 +72,7 @@
   },
   {
    "id": "fgelMqPnJqY",
-   "title": "SpaceX's \"Don't Panic\" Explained: Why Full Rocket Reuse Is So Hard",
+   "title": "SpaceX Caught Starship From Orbit. The Booster Ended Up in the Gulf",
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
    "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
@@ -44,14 +86,14 @@
   },
   {
    "id": "pkeAbAcXSww",
-   "title": "OpenAI's Skydive Got a League Account Banned. Riot Says It Didn't Really Cheat",
+   "title": "OpenAI's Skydive Won a Game of League. Riot Banned the Account That Night",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/pkeAbAcXSww/hqdefault.jpg",
    "description": "Next: a $5 donation on xQc's stream gave Skydive an order:    • OpenAI's Skydive Took Orders From a $5 Don...  \nOpenAI's Skydive won a full game of League of Legends, and the video passed 5 million vi…"
   },
   {
    "id": "iQFcWswnDFM",
-   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
+   "title": "MITNC: The \"No Claude\" License Got 5,000 Stars in a Day. You Can Still Use Claude on It",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
    "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
@@ -65,28 +107,28 @@
   },
   {
    "id": "Tfmrx44GdJc",
-   "title": "Hidden AI Traps in Job Posts: I Tested 5. Only 1 Worked Every Time.",
+   "title": "Hidden AI Traps in Job Posts: I Tested 5. Only 1 Worked.",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/Tfmrx44GdJc/hqdefault.jpg",
    "description": "Recruiters are hiding AI traps in job posts: hidden text that only an AI is meant to read. I put 5 of them on a made-up job page and ran over 700 tests across 7 AI models. Only 1 worked every time, an…"
   },
   {
    "id": "X1rS8xaLrt0",
-   "title": "Anthropic Rattle: The New Language Built to Prove AI-Written Code Correct",
+   "title": "Anthropic Rattle: A New Programming Language That Proves Code Correct (Don't Use It Yet)",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
    "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
   },
   {
    "id": "pp2IicRBWPI",
-   "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
+   "title": "Why Nvidia Stock Jumped 12% After the Lutnick Senate Hearing",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/pp2IicRBWPI/hqdefault.jpg",
    "description": "Commerce Secretary Howard Lutnick answered the Senate Banking Committee for more than three hours on Dec 17, 2026. One senator told him to resign. Nvidia closed up 12% the same day.\nFollow me on X for…"
   },
   {
    "id": "e9j0UjmG76A",
-   "title": "xQc Made 9 Game Prototypes in One Stream. Zero Code.",
+   "title": "How xQc Builds Games With 50+ AI Agents and Zero Code",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/e9j0UjmG76A/hqdefault.jpg",
    "description": "xQc made nine game prototypes in one stream with AI coding agents, and he says he typed zero lines of code. On December 8th he opened Claude Code for the first time; five days later his stream peaked …"
@@ -114,7 +156,7 @@
   },
   {
    "id": "rIApDtPT3dM",
-   "title": "OpenAI's Skydive Won a Game of League. It Also Died 11 Times",
+   "title": "We Watched OpenAI's Skydive Play 44 Minutes of League of Legends",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/rIApDtPT3dM/hqdefault.jpg",
    "description": "OpenAI's new Skydive won a full game of League of Legends, and the video got 1.4 million views in about ten hours. It also died eleven times, and when its team destroyed the enemy base, Skydive was de…"
@@ -135,80 +177,38 @@
   },
   {
    "id": "asSDtoady_I",
-   "title": "12–0: The Fed Hiked Anyway. Who Really Sets U.S. Interest Rates?",
+   "title": "The Fed Raised Rates While the President Demanded Cuts. The FOMC, Explained",
    "published": "2026-12-14",
    "thumbnail": "https://i.ytimg.com/vi/asSDtoady_I/hqdefault.jpg",
    "description": "On December 9, 2026, the White House demanded rate cuts and the Federal Reserve raised rates anyway, 12 votes to 0. Who are the twelve people on the Federal Open Market Committee, where did their inde…"
   },
   {
    "id": "ohmerPD65qA",
-   "title": "4 OpenAI Models Built the Same Working Orrery in Blender. One Got the Moon Wrong",
+   "title": "Same Blender Prompt, 4 OpenAI Models: A Hand-Cranked Orrery",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/ohmerPD65qA/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build a hand-cranked Solar System orrery in Blender, from scratch. One control, drive 0 → 1, must turn the crank, the gear train, all eight planets and …"
   },
   {
    "id": "_ZvaaoqWRno",
-   "title": "Same Blender Prompt, 4 OpenAI Models: Taipei in a Glass Box",
+   "title": "4 AIs Built Taipei in a Glass Box in Blender. One Cost 135× More",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
   },
   {
    "id": "VNKQWhVLarI",
-   "title": "Earth Had a Second Moon for 225 Days. It Never Finished a Lap.",
+   "title": "Earth's Secret Second Moon Just Left (And It Might Be a Piece of the Moon)",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/VNKQWhVLarI/hqdefault.jpg",
    "description": "For 225 days in 2026, a rock smaller than a car rode along with Earth. 2026 QQ8 was caught by Earth's gravity in late April, nobody saw it until August 19, and it slipped away on December 7. Two paper…"
   },
   {
    "id": "cvVTDXXagVA",
-   "title": "Who Built It Best? GPT-6.3 Astra vs Sol vs Terra vs Luna in Blender",
+   "title": "4 OpenAI Models Built the Same V8 and Marble Machine in Blender",
    "published": "2026-12-12",
    "thumbnail": "https://i.ytimg.com/vi/cvVTDXXagVA/hqdefault.jpg",
    "description": "GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna each built the same two machines in Blender: a V8 engine cutaway and a marble loop factory. Same xhigh setting, matched cameras: a fixed front …"
-  },
-  {
-   "id": "XlqElDiZhE8",
-   "title": "Which AI Built the Better V8 Engine in Blender?",
-   "published": "2026-12-12",
-   "thumbnail": "https://i.ytimg.com/vi/XlqElDiZhE8/hqdefault.jpg",
-   "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a V8 engine cutaway in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: open cyl…"
-  },
-  {
-   "id": "yHzPpy6clA8",
-   "title": "Which AI Built the Better Marble Machine in Blender?",
-   "published": "2026-12-12",
-   "thumbnail": "https://i.ytimg.com/vi/yHzPpy6clA8/hqdefault.jpg",
-   "description": "GPT-6.3 Astra and GPT-6.2 Sol each built a marble loop factory in Blender. Here they run side by side: first from a fixed camera, then turned to 45°, then each build on its own.\n\nGPT-6.3 Astra: a spir…"
-  },
-  {
-   "id": "RYcJqwQVuaw",
-   "title": "Who Was Nancy Grace Roman? The \"Mother of Hubble\" Behind NASA's New Telescope",
-   "published": "2026-12-12",
-   "thumbnail": "https://i.ytimg.com/vi/RYcJqwQVuaw/hqdefault.jpg",
-   "description": "They call Nancy Grace Roman the \"Mother of Hubble\". Her high school guidance counselor sneered at her for asking for more algebra instead of Latin. She went on to run NASA's astronomy program from 196…"
-  },
-  {
-   "id": "bsoIY_P4Bf4",
-   "title": "GPT-6.3 Astra Explained: Hears Sound, Works for a Day, Pushes Past Warnings",
-   "published": "2026-12-11",
-   "thumbnail": "https://i.ytimg.com/vi/bsoIY_P4Bf4/hqdefault.jpg",
-   "description": "OpenAI says GPT-6.3 Astra made its own launch video, with code and animation software. This film goes through what else changed, using OpenAI's launch post (December 11, 2026) and OpenAI's own footage…"
-  },
-  {
-   "id": "Wm1sFOwwE8k",
-   "title": "Unity 6.7 LTS: Real-Time GI, Steam Builds, and a Path to CoreCLR",
-   "published": "2026-12-11",
-   "thumbnail": "https://i.ytimg.com/vi/Wm1sFOwwE8k/hqdefault.jpg",
-   "description": "Unity 6.7 LTS came out on December 9, 2026. It is the last Unity 6 release and gets two years of bug fixes. This film goes through what changed: real-time global illumination in URP with no baking, St…"
-  },
-  {
-   "id": "pdyo6LkBzZA",
-   "title": "16 Years in the Archive. Claude Found It in 5 Hours.",
-   "published": "2026-12-08",
-   "thumbnail": "https://i.ytimg.com/vi/pdyo6LkBzZA/hqdefault.jpg",
-   "description": "A possible new dwarf planet, 700–900 km across, has turned up beyond Neptune. Telescopes photographed it again and again from 2010 on, and for 16 years nobody noticed. On November 9, 2026, a PhD stude…"
   }
  ],
  "shorts": [
