@@ -1,8 +1,22 @@
 {
  "videos": [
   {
+   "id": "m_XkLlezkfA",
+   "title": "Tesla FSD v15.2 Parks Where You Tap",
+   "published": "2026-12-24",
+   "thumbnail": "https://i.ytimg.com/vi/m_XkLlezkfA/hqdefault.jpg",
+   "description": "Tesla's next FSD update, v15.2, parks the car wherever you tap on the screen. But the screen you tap, Reality View, is not a camera feed: it is video drawn by an AI model. Here is what Tesla showed, h…"
+  },
+  {
+   "id": "GSP9eGh1QXw",
+   "title": "Godot 4.9 Turns On the Setting 4.8 Marked \"Not Recommended for Production\"",
+   "published": "2026-12-24",
+   "thumbnail": "https://i.ytimg.com/vi/GSP9eGh1QXw/hqdefault.jpg",
+   "description": "Godot 4.9 dev 1 is out, 13 days after 4.8 stable. Its headline change is four lines of code: new projects now run rendering on a separate thread by default, a setting the 4.8 manual called \"not recomm…"
+  },
+  {
    "id": "mocs1lebv1E",
-   "title": "SpaceX Caught the Whole Rocket 15 Hours After Clearing a Heat Shield With 2 Missing Tiles",
+   "title": "Starship Flight 16 Explained: 2 Heat-Shield Tiles Fell Off, and SpaceX Still Caught the Whole Rocket",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/mocs1lebv1E/hqdefault.jpg",
    "description": "SpaceX just recovered an entire orbital rocket for the first time: booster and ship, both caught by the tower at Starbase. On the way up, the ship lost two heat-shield tiles, and its path home crossed…"
@@ -16,7 +30,7 @@
   },
   {
    "id": "P7Yfy4Ebh-8",
-   "title": "Godot Movie Maker Flicker: The 2 Settings That Fixed It",
+   "title": "Why Godot Movie Maker Videos Flicker When the Camera Moves (and How to Fix It)",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/P7Yfy4Ebh-8/hqdefault.jpg",
    "description": "My Godot Movie Maker renders flickered whenever the camera moved. I recorded the same shots 134 times to find the causes, and the two settings that fixed most of it. The checker I used is a free agent…"
@@ -72,7 +86,7 @@
   },
   {
    "id": "fgelMqPnJqY",
-   "title": "SpaceX Caught Starship From Orbit. The Booster Ended Up in the Gulf",
+   "title": "SpaceX's \"Don't Panic\" Explained: Why Full Rocket Reuse Is So Hard",
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
    "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
@@ -86,14 +100,14 @@
   },
   {
    "id": "pkeAbAcXSww",
-   "title": "OpenAI's Skydive Won a Game of League. Riot Banned the Account That Night",
+   "title": "OpenAI's Skydive Got a League Account Banned. Riot Says It Didn't Really Cheat",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/pkeAbAcXSww/hqdefault.jpg",
    "description": "Next: a $5 donation on xQc's stream gave Skydive an order:    • OpenAI's Skydive Took Orders From a $5 Don...  \nOpenAI's Skydive won a full game of League of Legends, and the video passed 5 million vi…"
   },
   {
    "id": "iQFcWswnDFM",
-   "title": "MITNC: The \"No Claude\" License Got 5,000 Stars in a Day. You Can Still Use Claude on It",
+   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
    "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
@@ -114,21 +128,21 @@
   },
   {
    "id": "X1rS8xaLrt0",
-   "title": "Anthropic Rattle: A New Programming Language That Proves Code Correct (Don't Use It Yet)",
+   "title": "Anthropic Rattle: The New Language Built to Prove AI-Written Code Correct",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
    "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
   },
   {
    "id": "pp2IicRBWPI",
-   "title": "Why Nvidia Stock Jumped 12% After the Lutnick Senate Hearing",
+   "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/pp2IicRBWPI/hqdefault.jpg",
    "description": "Commerce Secretary Howard Lutnick answered the Senate Banking Committee for more than three hours on Dec 17, 2026. One senator told him to resign. Nvidia closed up 12% the same day.\nFollow me on X for…"
   },
   {
    "id": "e9j0UjmG76A",
-   "title": "How xQc Builds Games With 50+ AI Agents and Zero Code",
+   "title": "xQc Made 9 Game Prototypes in One Stream. Zero Code.",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/e9j0UjmG76A/hqdefault.jpg",
    "description": "xQc made nine game prototypes in one stream with AI coding agents, and he says he typed zero lines of code. On December 8th he opened Claude Code for the first time; five days later his stream peaked …"
@@ -149,21 +163,21 @@
   },
   {
    "id": "n_tCbSVoV-4",
-   "title": "NEC's AI Department: 237 AI Staff, Zero Humans. A Week Inside",
+   "title": "NEC's AI Employees: The Boss Is an AI. Inside the 237-Staff Department",
    "published": "2026-12-16",
    "thumbnail": "https://i.ytimg.com/vi/n_tCbSVoV-4/hqdefault.jpg",
    "description": "NEC's AI department has 237 AI staff and no humans, and even its boss is an AI, nicknamed \"The Big Cheese\". This film follows one week inside it, on NEC's own screens: the Monday board meeting where t…"
   },
   {
    "id": "rIApDtPT3dM",
-   "title": "We Watched OpenAI's Skydive Play 44 Minutes of League of Legends",
+   "title": "OpenAI's Skydive Won a Game of League. It Also Died 11 Times",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/rIApDtPT3dM/hqdefault.jpg",
    "description": "OpenAI's new Skydive won a full game of League of Legends, and the video got 1.4 million views in about ten hours. It also died eleven times, and when its team destroyed the enemy base, Skydive was de…"
   },
   {
    "id": "IkClulz7VZs",
-   "title": "ChatGPT Skydive Explained: Live Video Instead of Screenshots, 17x Faster",
+   "title": "OpenAI's Skydive Cut an 11-Minute Computer Task to 2. Same Model",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/IkClulz7VZs/hqdefault.jpg",
    "description": "OpenAI's Skydive finishes a desktop task in about two minutes. ChatGPT's earlier computer use took eleven, with the same GPT-6.1 Terra model and about the same accuracy. So where did five times the sp…"
@@ -184,7 +198,7 @@
   },
   {
    "id": "ohmerPD65qA",
-   "title": "Same Blender Prompt, 4 OpenAI Models: A Hand-Cranked Orrery",
+   "title": "4 OpenAI Models Built the Same Working Orrery in Blender. One Got the Moon Wrong",
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/ohmerPD65qA/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build a hand-cranked Solar System orrery in Blender, from scratch. One control, drive 0 → 1, must turn the crank, the gear train, all eight planets and …"
@@ -195,23 +209,30 @@
    "published": "2026-12-13",
    "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
    "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
-  },
-  {
-   "id": "VNKQWhVLarI",
-   "title": "Earth's Secret Second Moon Just Left (And It Might Be a Piece of the Moon)",
-   "published": "2026-12-13",
-   "thumbnail": "https://i.ytimg.com/vi/VNKQWhVLarI/hqdefault.jpg",
-   "description": "For 225 days in 2026, a rock smaller than a car rode along with Earth. 2026 QQ8 was caught by Earth's gravity in late April, nobody saw it until August 19, and it slipped away on December 7. Two paper…"
-  },
-  {
-   "id": "cvVTDXXagVA",
-   "title": "4 OpenAI Models Built the Same V8 and Marble Machine in Blender",
-   "published": "2026-12-12",
-   "thumbnail": "https://i.ytimg.com/vi/cvVTDXXagVA/hqdefault.jpg",
-   "description": "GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna each built the same two machines in Blender: a V8 engine cutaway and a marble loop factory. Same xhigh setting, matched cameras: a fixed front …"
   }
  ],
  "shorts": [
+  {
+   "id": "cp-ST4SbN1E",
+   "title": "Starlink in Ukraine: SpaceX Confirms an 80 mph Speed Limit #Shorts",
+   "published": "2026-12-24T23:25:14+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/cp-ST4SbN1E/hqdefault.jpg",
+   "description": "SpaceX just confirmed a speed limit on Starlink in Ukraine: 80 mph, Ukraine's top road speed.\nFollow me on X for space and AI news as it happens: https://x.com/atimisMoon\n\n• The cap is on how fast a t…"
+  },
+  {
+   "id": "iso7cuaseUQ",
+   "title": "UFO Near the Sun? SOHO Most Likely Photographed a Piece of Itself #Shorts",
+   "published": "2026-12-24T16:07:07+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/iso7cuaseUQ/hqdefault.jpg",
+   "description": "That \"UFO\" next to the Sun vanished in two hours. Most likely, the SOHO spacecraft photographed a small piece of itself.\nFollow me on X for space and AI news as it happens: https://x.com/atimisMoon\n\n•…"
+  },
+  {
+   "id": "4DeuWzvJuJQ",
+   "title": "xQc: \"What If I Stole This Guy's Game?\" 30 Minutes Later, AI Made His Version #Shorts",
+   "published": "2026-12-24T03:44:23+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/4DeuWzvJuJQ/hqdefault.jpg",
+   "description": "\"What if I stole this guy's game? I think I would feel terrible about it.\" xQc said that on stream with the Steam page of an unreleased indie game open. Thirty minutes later an AI handed him his own r…"
+  },
   {
    "id": "0qATIw2sE54",
    "title": "Someone Paid $5 to Make AI Restart xQc's PC. It Didn't Work #Shorts",
@@ -526,27 +547,6 @@
    "published": "2026-12-07T00:24:12+00:00",
    "thumbnail": "https://i.ytimg.com/vi/PcwU7qTmGMY/hqdefault.jpg",
    "description": "Jensen Huang got his job back as NVIDIA CEO, but not his security clearance.\n\nAt the Senate Banking Committee hearing on Dec 3, 2026, Sen. Kevin Cramer (R-N.D.) asked Huang whether he still has a secu…"
-  },
-  {
-   "id": "dxC_6r09V4U",
-   "title": "Godot 4.8 on a Real Project: 0 Errors, 0 Files Changed #Shorts",
-   "published": "2026-12-06T10:50:04+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/dxC_6r09V4U/hqdefault.jpg",
-   "description": "We ran a real Godot project on Godot 4.8 RC 1: the scene kit that draws the planets in our space videos.\n\nWhat we measured, the same files in Godot 4.7.2 and Godot 4.8 RC 1:\n• Errors from our scripts:…"
-  },
-  {
-   "id": "Xt7cFr6LwTw",
-   "title": "A Small AI Beat Its Big Sibling 7 to 3 at Monopoly #Shorts",
-   "published": "2026-12-05T14:43:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Xt7cFr6LwTw/hqdefault.jpg",
-   "description": "In AgentMonopoly's mixed-size games, each table had two big and two small models from the same AI family, 10 games per family. Mistral-Nemo-12B won 7 games; Mistral-Small-24B, twice its size, won 3. A…"
-  },
-  {
-   "id": "D-ECzUq6UZY",
-   "title": "The AI That Traded the Most Won 3 of 20 Monopoly Games #Shorts",
-   "published": "2026-12-05T12:40:46+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/D-ECzUq6UZY/hqdefault.jpg",
-   "description": "In AgentMonopoly's cross-family games, four open AI models played 20 games of Monopoly together. Qwen3-32B offered a trade 110 times per 100 dice rolls and won 3 of the 20 games. Gemma4-26B offered 23…"
   }
  ]
 }
