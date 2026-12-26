@@ -1,8 +1,15 @@
 {
  "videos": [
   {
+   "id": "C0vTFn5WduM",
+   "title": "xQc Tried to Clone Fortnite With AI. The AI Said No. Then Someone Remade His Game",
+   "published": "2026-12-25",
+   "thumbnail": "https://i.ytimg.com/vi/C0vTFn5WduM/hqdefault.jpg",
+   "description": "xQc asked an AI agent for Fortnite, \"one to one.\" The agent said no and offered him an original shooter instead. One night earlier, an AI had built him a rocket game 30 minutes after he looked at a so…"
+  },
+  {
    "id": "m_XkLlezkfA",
-   "title": "Tesla FSD v15.2 Parks Where You Tap",
+   "title": "Tesla FSD v15.2 Parks Where You Tap. The Screen You Tap Is AI-Generated Video",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/m_XkLlezkfA/hqdefault.jpg",
    "description": "Tesla's next FSD update, v15.2, parks the car wherever you tap on the screen. But the screen you tap, Reality View, is not a camera feed: it is video drawn by an AI model. Here is what Tesla showed, h…"
@@ -37,7 +44,7 @@
   },
   {
    "id": "kciJ-cXcry8",
-   "title": "Claude 5.6 vs 5.5 in Blender: Same Prompt, Same Price. What Did the New Models Build?",
+   "title": "Claude Opus 5.6 vs 5.5 and Sonnet 5.6 vs 5.5 in Blender: Same Price, 39% Fewer Tokens",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/kciJ-cXcry8/hqdefault.jpg",
    "description": "Claude Opus 5.6 vs 5.5 and Claude Sonnet 5.6 vs 5.5 in Blender. All four models got the same prompt at the same effort level (medium): build a V8 engine cutaway and a marble loop factory from scratch,…"
@@ -86,7 +93,7 @@
   },
   {
    "id": "fgelMqPnJqY",
-   "title": "SpaceX's \"Don't Panic\" Explained: Why Full Rocket Reuse Is So Hard",
+   "title": "SpaceX Caught Starship From Orbit. The Booster Ended Up in the Gulf",
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
    "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
@@ -107,7 +114,7 @@
   },
   {
    "id": "iQFcWswnDFM",
-   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
+   "title": "MITNC: The \"No Claude\" License Got 5,000 Stars in a Day. You Can Still Use Claude on It",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
    "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
@@ -128,14 +135,14 @@
   },
   {
    "id": "X1rS8xaLrt0",
-   "title": "Anthropic Rattle: The New Language Built to Prove AI-Written Code Correct",
+   "title": "Anthropic Rattle: A New Programming Language That Proves Code Correct (Don't Use It Yet)",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
    "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
   },
   {
    "id": "pp2IicRBWPI",
-   "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
+   "title": "Why Nvidia Stock Jumped 12% After the Lutnick Senate Hearing",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/pp2IicRBWPI/hqdefault.jpg",
    "description": "Commerce Secretary Howard Lutnick answered the Senate Banking Committee for more than three hours on Dec 17, 2026. One senator told him to resign. Nvidia closed up 12% the same day.\nFollow me on X for…"
@@ -170,7 +177,7 @@
   },
   {
    "id": "rIApDtPT3dM",
-   "title": "OpenAI's Skydive Won a Game of League. It Also Died 11 Times",
+   "title": "We Watched OpenAI's Skydive Play 44 Minutes of League of Legends",
    "published": "2026-12-15",
    "thumbnail": "https://i.ytimg.com/vi/rIApDtPT3dM/hqdefault.jpg",
    "description": "OpenAI's new Skydive won a full game of League of Legends, and the video got 1.4 million views in about ten hours. It also died eleven times, and when its team destroyed the enemy base, Skydive was de…"
@@ -195,23 +202,23 @@
    "published": "2026-12-14",
    "thumbnail": "https://i.ytimg.com/vi/asSDtoady_I/hqdefault.jpg",
    "description": "On December 9, 2026, the White House demanded rate cuts and the Federal Reserve raised rates anyway, 12 votes to 0. Who are the twelve people on the Federal Open Market Committee, where did their inde…"
-  },
-  {
-   "id": "ohmerPD65qA",
-   "title": "4 OpenAI Models Built the Same Working Orrery in Blender. One Got the Moon Wrong",
-   "published": "2026-12-13",
-   "thumbnail": "https://i.ytimg.com/vi/ohmerPD65qA/hqdefault.jpg",
-   "description": "Four OpenAI models got the same English prompt: build a hand-cranked Solar System orrery in Blender, from scratch. One control, drive 0 → 1, must turn the crank, the gear train, all eight planets and …"
-  },
-  {
-   "id": "_ZvaaoqWRno",
-   "title": "4 AIs Built Taipei in a Glass Box in Blender. One Cost 135× More",
-   "published": "2026-12-13",
-   "thumbnail": "https://i.ytimg.com/vi/_ZvaaoqWRno/hqdefault.jpg",
-   "description": "Four OpenAI models got the same English prompt: build Taipei as a miniature city inside a glass display case, in Blender, from scratch. Eleven landmarks, from Taipei 101 beside Xiangshan to the Presid…"
   }
  ],
  "shorts": [
+  {
+   "id": "81NwMmFvOlQ",
+   "title": "Godot Movie Maker Flicker: One Campfire Light, 30 Times a Second #Shorts",
+   "published": "2026-12-25T16:00:32+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/81NwMmFvOlQ/hqdefault.jpg",
+   "description": "One campfire light made my Godot Movie Maker render flicker 30 times a second. The reason was one number.\nThe full film (4:24), with the two settings that took one roof from 71 blinking pixels to zero…"
+  },
+  {
+   "id": "wAW3dpqBkzY",
+   "title": "Tesla FSD v15.2 Tap to Park: The Screen You Tap Is AI Video #Shorts",
+   "published": "2026-12-25T09:20:46+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/wAW3dpqBkzY/hqdefault.jpg",
+   "description": "Tesla's next FSD update parks wherever you tap the screen. But that screen is not a camera feed: it is video drawn by an AI model.\nThe full breakdown (4:39): https://youtu.be/m_XkLlezkfA\n\n• FSD v15.2:…"
+  },
   {
    "id": "cp-ST4SbN1E",
    "title": "Starlink in Ukraine: SpaceX Confirms an 80 mph Speed Limit #Shorts",
@@ -533,20 +540,6 @@
    "published": "2026-12-07T11:00:17+00:00",
    "thumbnail": "https://i.ytimg.com/vi/pRcoh017bFo/hqdefault.jpg",
    "description": "Four changes in Godot 4.8 that can catch a project out when you upgrade:\n\n1. C# projects now need .NET 10 or newer (the minimum was .NET 8). GDScript projects are not affected.\n2. GDScript: a script c…"
-  },
-  {
-   "id": "HBjqoNXqLvQ",
-   "title": "Godot Console Ports: $800 a Year to $0 (PS5 and Xbox in 2027) #Shorts",
-   "published": "2026-12-07T03:02:43+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/HBjqoNXqLvQ/hqdefault.jpg",
-   "description": "On December 4, 2026, W4 Games donated its commercial console porting technology to the Godot Foundation: the source code, the tooling and the infrastructure. W4 says it put millions of dollars into it…"
-  },
-  {
-   "id": "PcwU7qTmGMY",
-   "title": "Jensen Huang Got His Job Back. Not His Security Clearance. #Shorts",
-   "published": "2026-12-07T00:24:12+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/PcwU7qTmGMY/hqdefault.jpg",
-   "description": "Jensen Huang got his job back as NVIDIA CEO, but not his security clearance.\n\nAt the Senate Banking Committee hearing on Dec 3, 2026, Sen. Kevin Cramer (R-N.D.) asked Huang whether he still has a secu…"
   }
  ]
 }
