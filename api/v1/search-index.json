@@ -1,5 +1,21 @@
 [
  {
+  "slug": "webconf-2026-feiniao-ai-game-marketing",
+  "lang": "zh",
+  "title": "飛鳥：AI 能做遊戲，也能做廣告，但玩家為什麼要點進來？",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "遊戲行銷",
+   "研討會心得"
+  ],
+  "summary": "現在用 AI 可以很快做出好幾版廣告，但在飛鳥分享的案例裡，用既有 IP 做廣告，回報還是比單靠 AI 生成的素材好。",
+  "url": "https://www.marvinswift.com/zh/programming/webconf-2026-feiniao-ai-game-marketing/",
+  "date": "2026-12-22T14:00:00+08:00",
+  "word_count": 666
+ },
+ {
   "slug": "webconf-2026-gipi-ai-reshapes-organization",
   "lang": "en",
   "title": "WebConf Taiwan 2026 Notes: Gipi on \"AI x Traditional Industries: How AI Reshapes Organizations\"",
