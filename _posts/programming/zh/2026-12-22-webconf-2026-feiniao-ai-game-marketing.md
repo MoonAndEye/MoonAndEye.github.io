@@ -10,6 +10,8 @@ summary: "現在用 AI 可以很快做出好幾版廣告，但在飛鳥分享的
 description: "現在用 AI 可以很快做出好幾版廣告，但在飛鳥分享的案例裡，用既有 IP 做廣告，回報還是比單靠 AI 生成的素材好。"
 ---
 
+*英文版：[Sam Liang (飛鳥): AI Can Make Games and Ads, but Why Would Players Click?](/en/programming/webconf-2026-feiniao-ai-game-marketing/)。*
+
 飛鳥在 WebConf 談 AI 怎麼用在遊戲產業，現在用 AI 可以很快做出好幾版廣告，但在他分享的案例裡，用既有 IP 做廣告，回報還是比單靠 AI 生成的素材好。一個玩家認得的角色出現在畫面上，他可能還沒讀完文案，就已經知道那是哪個世界，也想看看這次出了什麼新東西。[飛鳥場次共筆](https://hackmd.io/@webconf/S1trYGikXx/%2FvoJz0RneS3CTxuPmU99yfw)
 
 ![投影片：AI 廣告，一分鐘 CG 從數十萬到「隨時能改」](/assets/programming/webconf-2026-feiniao-ai-game-marketing/webconf-2026-feiniao-ai-game-marketing-01.jpg)
