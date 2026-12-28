@@ -1,7 +1,7 @@
 {
  "api_version": 1,
- "generated_at": "2026-12-27T16:46:16.802320+00:00",
- "build_id": "889663815ddfd997",
+ "generated_at": "2026-12-28T00:40:38.223029+00:00",
+ "build_id": "82ee6c901167b9dd",
  "site": {
   "url": "https://www.marvinswift.com",
   "title": "Marv[in]sight",
@@ -16,28 +16,28 @@
    "count": 272,
    "latest": "2026-12-22T14:00:00+08:00",
    "bytes": 536068,
-   "hash": "49ae06efd86412d9"
+   "hash": "12bf44d0fd8ba25e"
   },
   "en/summaries.json": {
    "path": "/api/v1/en/summaries.json",
-   "count": 106,
-   "latest": "2026-12-17T22:00:00+08:00",
-   "bytes": 91979,
-   "hash": "74698e1dd4fca2af"
+   "count": 107,
+   "latest": "2026-12-22T14:00:00+08:00",
+   "bytes": 92992,
+   "hash": "42aabc888f0a6e1d"
   },
   "categories.json": {
    "path": "/api/v1/categories.json",
    "count": 5,
    "latest": null,
    "bytes": 1182,
-   "hash": "b8f35995f653cf09"
+   "hash": "71c1c3d27da1fa74"
   },
   "videos.json": {
    "path": "/api/v1/videos.json",
    "count": null,
    "latest": null,
    "bytes": 38374,
-   "hash": "a2316c0fdb2b8e48"
+   "hash": "d3ff640470b0972c"
   },
   "series/agent-build-log.json": {
    "path": "/api/v1/series/agent-build-log.json",
@@ -48,10 +48,10 @@
   },
   "search-index.json": {
    "path": "/api/v1/search-index.json",
-   "count": 378,
+   "count": 379,
    "latest": "2026-12-22T14:00:00+08:00",
-   "bytes": 228630,
-   "hash": "218b7690703d35b1"
+   "bytes": 229283,
+   "hash": "617c2610c7d1c2d1"
   },
   "zh/posts.json": {
    "paginated": true,
@@ -61,8 +61,8 @@
      "path": "/api/v1/zh/posts-1.json",
      "count": 160,
      "latest": "2026-12-22T14:00:00+08:00",
-     "bytes": 890264,
-     "hash": "c177065d739f4346"
+     "bytes": 890419,
+     "hash": "e97654f8d345df94"
     },
     {
      "path": "/api/v1/zh/posts-2.json",
@@ -81,16 +81,16 @@
    ],
    "count": 272,
    "latest": "2026-12-22T14:00:00+08:00",
-   "bytes": 2022943,
-   "hash": "990e0f2bed526f23"
+   "bytes": 2023098,
+   "hash": "e997df0eb75a7733"
   },
   "en/posts.json": {
    "path": "/api/v1/en/posts.json",
    "paginated": false,
-   "count": 106,
-   "latest": "2026-12-17T22:00:00+08:00",
-   "bytes": 443257,
-   "hash": "0c980a744ac14a86"
+   "count": 107,
+   "latest": "2026-12-22T14:00:00+08:00",
+   "bytes": 448722,
+   "hash": "532a687e0f9d0017"
   }
  }
 }

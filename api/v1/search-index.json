@@ -1,6 +1,22 @@
 [
  {
   "slug": "webconf-2026-feiniao-ai-game-marketing",
+  "lang": "en",
+  "title": "Sam Liang (飛鳥): AI Can Make Games and Ads, but Why Would Players Click?",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "Game Marketing",
+   "Conference Notes"
+  ],
+  "summary": "AI can now turn out several versions of an ad very quickly, but in the cases Sam Liang (飛鳥) shared, ads built on an existing IP still brought better returns than relying on AI-generated material alone.",
+  "url": "https://www.marvinswift.com/en/programming/webconf-2026-feiniao-ai-game-marketing/",
+  "date": "2026-12-22T14:00:00+08:00",
+  "word_count": 512
+ },
+ {
+  "slug": "webconf-2026-feiniao-ai-game-marketing",
   "lang": "zh",
   "title": "飛鳥：AI 能做遊戲，也能做廣告，但玩家為什麼要點進來？",
   "category": "programming",
@@ -13,7 +29,7 @@
   "summary": "現在用 AI 可以很快做出好幾版廣告，但在飛鳥分享的案例裡，用既有 IP 做廣告，回報還是比單靠 AI 生成的素材好。",
   "url": "https://www.marvinswift.com/zh/programming/webconf-2026-feiniao-ai-game-marketing/",
   "date": "2026-12-22T14:00:00+08:00",
-  "word_count": 666
+  "word_count": 686
  },
  {
   "slug": "webconf-2026-gipi-ai-reshapes-organization",

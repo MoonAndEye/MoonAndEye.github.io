@@ -1,5 +1,27 @@
 [
  {
+  "slug": "webconf-2026-feiniao-ai-game-marketing",
+  "title": "Sam Liang (飛鳥): AI Can Make Games and Ads, but Why Would Players Click?",
+  "lang": "en",
+  "date": "2026-12-22T14:00:00+08:00",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "Game Marketing",
+   "Conference Notes"
+  ],
+  "summary": "AI can now turn out several versions of an ad very quickly, but in the cases Sam Liang (飛鳥) shared, ads built on an existing IP still brought better returns than relying on AI-generated material alone.",
+  "url": "https://www.marvinswift.com/en/programming/webconf-2026-feiniao-ai-game-marketing/",
+  "hero_image": "https://www.marvinswift.com/assets/programming/webconf-2026-feiniao-ai-game-marketing/webconf-2026-feiniao-ai-game-marketing-01.jpg",
+  "content_format": "markdown",
+  "inline_html_tags": [],
+  "has_insecure_images": false,
+  "word_count": 512,
+  "reading_minutes": 2,
+  "source_path": "_posts/programming/en/2026-12-22-webconf-2026-feiniao-ai-game-marketing.md"
+ },
+ {
   "slug": "webconf-2026-gipi-ai-reshapes-organization",
   "title": "WebConf Taiwan 2026 Notes: Gipi on \"AI x Traditional Industries: How AI Reshapes Organizations\"",
   "lang": "en",
