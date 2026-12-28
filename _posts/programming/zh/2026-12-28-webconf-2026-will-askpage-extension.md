@@ -69,7 +69,7 @@ button "送出" e12
 
 第二，它動手之前不會停下來問你。共筆裡記了一句：「提示詞不是信任邊界」，意思是在提示詞裡寫「不要送出表單」，不能當成保險，真的要擋，就要擋在工具執行的那一層。頁問已經把工具分好風險等級，讀頁面是唯讀，點擊和填表算有外部副作用，執行 JavaScript 是高衝擊。
 
-它也準備了兩種模式：`observe` 只記錄、不擋，`enforce` 沒核准就擋。不過照[專案文件](https://github.com/doggy8088/ask-page-extension/blob/main/docs/GOVERNED_TOOL_EXECUTION.md)的說明，目前還是用 `observe` 在跑，核准的畫面還沒接上。
+它也準備了兩種模式：`observe` 只標註風險、不擋，`enforce` 沒核准就擋。不過照[專案文件](https://github.com/doggy8088/ask-page-extension/blob/main/docs/GOVERNED_TOOL_EXECUTION.md)的說明，目前還是用 `observe` 在跑，核准的畫面還沒接上。
 
 ## 模型以外的一切
 
