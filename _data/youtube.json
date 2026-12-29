@@ -16,28 +16,28 @@
   },
   {
    "id": "akZMau_pP6A",
-   "title": "Cyclops Level Builder for Godot 4.8: I Built a Dungeon and a Castle",
+   "title": "Godot 4.8 Level Design: Build 3D Levels Without Leaving the Editor",
    "published": "2026-12-27",
    "thumbnail": "https://i.ytimg.com/vi/akZMau_pP6A/hqdefault.jpg",
    "description": "Godot's own manual says its built-in CSG nodes are mainly intended for prototyping, and for level design it names two plugins instead. One of them lets you draw the level inside the editor: Cyclops Le…"
   },
   {
    "id": "dIisYHEeBRY",
-   "title": "Tesla FSD v15 Reality View: Why It Draws Cars That Aren't There",
+   "title": "Tesla FSD v15 Reality View: 4 Mistakes, and Why a Camera Can't Make Them",
    "published": "2026-12-27",
    "thumbnail": "https://i.ytimg.com/vi/dIisYHEeBRY/hqdefault.jpg",
    "description": "Tesla's Reality View in FSD v15 drew a car that the windshield did not show, and left a light pole out beside another owner's car. Neither is a camera fault: there is no camera picture on that screen.…"
   },
   {
    "id": "CcDhCniVEmA",
-   "title": "xQc Made a Song With AI. The AI Couldn't Hear It",
+   "title": "Can AI Replace a Music Producer? xQc Tried It in FL Studio",
    "published": "2026-12-26",
    "thumbnail": "https://i.ytimg.com/vi/CcDhCniVEmA/hqdefault.jpg",
    "description": "OpenAI's Skydive built xQc a whole song inside FL Studio, by voice, on his December 19 stream. Half an hour in he called it \"trash\". The reason was on his own screen: Skydive wrote that it could see a…"
   },
   {
    "id": "67Abhz4Hu3A",
-   "title": "Claude 3D Builds: One Sentence In, a 7-Part Printable Desk Toy Out",
+   "title": "Claude 3D Builds Hands-On: From One Sentence to a Part You Can Make",
    "published": "2026-12-26",
    "thumbnail": "https://i.ytimg.com/vi/67Abhz4Hu3A/hqdefault.jpg",
    "description": "I typed one sentence into Claude 3D Builds, Anthropic's new beta, and it designed a palm-sized desk toy: a hand crank that drives a piston, 7 parts, about 42 grams, with build steps and print files. T…"
@@ -65,21 +65,21 @@
   },
   {
    "id": "GSP9eGh1QXw",
-   "title": "Godot 4.9 Turns On the Setting 4.8 Marked \"Not Recommended for Production\"",
+   "title": "Godot 4.9: What's New in Dev 1. One Default Changed, and One Game Ran Nearly 6x Faster",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/GSP9eGh1QXw/hqdefault.jpg",
    "description": "Godot 4.9 dev 1 is out, 13 days after 4.8 stable. Its headline change is four lines of code: new projects now run rendering on a separate thread by default, a setting the 4.8 manual called \"not recomm…"
   },
   {
    "id": "mocs1lebv1E",
-   "title": "Starship Flight 16 Explained: 2 Heat-Shield Tiles Fell Off, and SpaceX Still Caught the Whole Rocket",
+   "title": "SpaceX Caught the Whole Rocket 15 Hours After Clearing a Heat Shield With 2 Missing Tiles",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/mocs1lebv1E/hqdefault.jpg",
    "description": "SpaceX just recovered an entire orbital rocket for the first time: booster and ship, both caught by the tower at Starbase. On the way up, the ship lost two heat-shield tiles, and its path home crossed…"
   },
   {
    "id": "-G3JRKs8Dtc",
-   "title": "xQc Had an AI Copy an Indie Dev's Unreleased Game. The Dev: \"I Feel Pretty Helpless\"",
+   "title": "xQc Vibe-Coded a Solo Dev's Unreleased Game Idea in 15 Minutes. The Dev Feels Helpless",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/-G3JRKs8Dtc/hqdefault.jpg",
    "description": "xQc had the Steam page of an unreleased indie game, Basement to the Sky, open on stream. Thirty minutes later an AI agent handed him his own bottle rocket game. The developer of the original says he f…"
@@ -93,21 +93,21 @@
   },
   {
    "id": "kciJ-cXcry8",
-   "title": "Claude Opus 5.6 vs 5.5 and Sonnet 5.6 vs 5.5 in Blender: Same Price, 39% Fewer Tokens",
+   "title": "Claude 5.6 vs 5.5 in Blender: Same Prompt, Same Price. What Did the New Models Build?",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/kciJ-cXcry8/hqdefault.jpg",
    "description": "Claude Opus 5.6 vs 5.5 and Claude Sonnet 5.6 vs 5.5 in Blender. All four models got the same prompt at the same effort level (medium): build a V8 engine cutaway and a marble loop factory from scratch,…"
   },
   {
    "id": "YhoqjQD1Q-w",
-   "title": "xQc Made Claude Fire Itself and Hand Its Job to Codex",
+   "title": "Switching From Claude to Codex? xQc Made Claude Do the Handover",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/YhoqjQD1Q-w/hqdefault.jpg",
    "description": "xQc ran his Roblox game with Claude as the agent in charge. Just after midnight on December 12 he told Claude to fire itself and hand the job to Codex. This is how that handover went, in five orders, …"
   },
   {
    "id": "cHR9bzeC-Bk",
-   "title": "xQc's School of AI Game Dev: Go Big, Scrap It, Keep One Thing",
+   "title": "How xQc Makes Games With AI Agents: Go Big, Scrap It, Keep One Thing",
    "published": "2026-12-22",
    "thumbnail": "https://i.ytimg.com/vi/cHR9bzeC-Bk/hqdefault.jpg",
    "description": "xQc builds games with AI agents live on stream, and three nights in ten days ended the same way. He ordered something huge, scrapped or outgrew it, and came back to one small thing. This is how that g…"
@@ -142,7 +142,7 @@
   },
   {
    "id": "fgelMqPnJqY",
-   "title": "SpaceX Caught Starship From Orbit. The Booster Ended Up in the Gulf",
+   "title": "SpaceX's \"Don't Panic\" Explained: Why Full Rocket Reuse Is So Hard",
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
    "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
@@ -156,14 +156,14 @@
   },
   {
    "id": "pkeAbAcXSww",
-   "title": "OpenAI's Skydive Won a Game of League. Riot Banned the Account That Night",
+   "title": "OpenAI's Skydive Got a League Account Banned. Riot Says It Didn't Really Cheat",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/pkeAbAcXSww/hqdefault.jpg",
    "description": "Next: a $5 donation on xQc's stream gave Skydive an order:    • OpenAI's Skydive Took Orders From a $5 Don...  \nOpenAI's Skydive won a full game of League of Legends, and the video passed 5 million vi…"
   },
   {
    "id": "iQFcWswnDFM",
-   "title": "MITNC: The \"No Claude\" License Got 5,000 Stars in a Day. You Can Still Use Claude on It",
+   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
    "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
@@ -177,21 +177,21 @@
   },
   {
    "id": "Tfmrx44GdJc",
-   "title": "Hidden AI Traps in Job Posts: I Tested 5. Only 1 Worked.",
+   "title": "Hidden AI Traps in Job Posts: I Tested 5. Only 1 Worked Every Time.",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/Tfmrx44GdJc/hqdefault.jpg",
    "description": "Recruiters are hiding AI traps in job posts: hidden text that only an AI is meant to read. I put 5 of them on a made-up job page and ran over 700 tests across 7 AI models. Only 1 worked every time, an…"
   },
   {
    "id": "X1rS8xaLrt0",
-   "title": "Anthropic Rattle: A New Programming Language That Proves Code Correct (Don't Use It Yet)",
+   "title": "Anthropic Rattle: The New Language Built to Prove AI-Written Code Correct",
    "published": "2026-12-19",
    "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
    "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
   },
   {
    "id": "pp2IicRBWPI",
-   "title": "Why Nvidia Stock Jumped 12% After the Lutnick Senate Hearing",
+   "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
    "published": "2026-12-18",
    "thumbnail": "https://i.ytimg.com/vi/pp2IicRBWPI/hqdefault.jpg",
    "description": "Commerce Secretary Howard Lutnick answered the Senate Banking Committee for more than three hours on Dec 17, 2026. One senator told him to resign. Nvidia closed up 12% the same day.\nFollow me on X for…"
@@ -212,6 +212,27 @@
   }
  ],
  "shorts": [
+  {
+   "id": "6JYwgpfCDv0",
+   "title": "Godot Level Design: Painting an 86-Block Castle, One Click per Block #Shorts",
+   "published": "2026-12-29T03:00:22+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/6JYwgpfCDv0/hqdefault.jpg",
+   "description": "This castle is 86 blocks, built in Godot 4.8 with Cyclops Level Builder, and it starts grey. The Material Brush paints a whole block with one click: 24 clicks put stone on the walls, a second stone go…"
+  },
+  {
+   "id": "wqs5Td5FMRs",
+   "title": "Claude and Grok Bot Doubled Your AI Limits. See Who Else Did #Shorts",
+   "published": "2026-12-28T06:22:32+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/wqs5Td5FMRs/hqdefault.jpg",
+   "description": "Claude and Grok Bot doubled your AI limits for the holidays. Here is who else did, and when each offer ends.\n\nFollow me on X for AI news as it happens: https://x.com/atimisMoon\n\nRunning at double:\n• C…"
+  },
+  {
+   "id": "kwZhpLs-o84",
+   "title": "Godot Stairs in One Drag: This Treasury Had No Way Down #Shorts",
+   "published": "2026-12-28T03:00:12+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/kwZhpLs-o84/hqdefault.jpg",
+   "description": "A dungeon with a treasury one floor down and no way to reach it. With Godot's built-in CSG nodes eight steps would be eight boxes. With the Stairs tool in Cyclops Level Builder it is one drag for the …"
+  },
   {
    "id": "6W39PKmQFSg",
    "title": "Not Python. Not C++. Elon Musk Says \"Just C\" for AI Training #Shorts",
@@ -526,27 +547,6 @@
    "published": "2026-12-08T08:48:23+00:00",
    "thumbnail": "https://i.ytimg.com/vi/PuQUxc_2sss/hqdefault.jpg",
    "description": "Tesla and SpaceX ended their merger talks on Monday. Tesla's 8-K says the two special committees could not agree on terms, including valuation; Tesla's committee was dissolved and its advisers' engage…"
-  },
-  {
-   "id": "iz7xz61jy94",
-   "title": "OpenAI tts-1 Dies Jan 6. The Fix Isn't a Rename. #Shorts",
-   "published": "2026-12-08T08:04:17+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/iz7xz61jy94/hqdefault.jpg",
-   "description": "OpenAI shuts down tts-1, tts-1-hd and gpt-4o-mini-tts on January 6, 2027. The replacement, gpt-realtime-2.1-mini, is not a drop-in swap: it runs only on the Realtime API, not on the old /v1/audio/spee…"
-  },
-  {
-   "id": "JB7OhOCKSiM",
-   "title": "300 Million Stars in One Picture: NASA Roman's First Images #Shorts",
-   "published": "2026-12-07T23:01:21+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/JB7OhOCKSiM/hqdefault.jpg",
-   "description": "300 million stars in one picture, from NASA's new telescope. These are the first images from the Nancy Grace Roman Space Telescope, released Dec 7, 2026 at AGU26 in San Francisco.\n\nWhat NASA showed (D…"
-  },
-  {
-   "id": "MVqhvh-zuXw",
-   "title": "The AI Pin Died. Meta Just Shipped One Anyway. #Shorts",
-   "published": "2026-12-07T15:54:37+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/MVqhvh-zuXw/hqdefault.jpg",
-   "description": "Humane's AI Pin was shut off in under a year. Meta just shipped its own AI gadget anyway: Muse Charm.\n\nMark Zuckerberg's post on Dec 7, 2026 was one word: \"Shipped 🚀\"\n\nWhat Meta says Muse Charm is (Me…"
   }
  ]
 }
