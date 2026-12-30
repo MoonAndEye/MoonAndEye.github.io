@@ -1,6 +1,48 @@
 {
  "videos": [
   {
+   "id": "5xjRcz8fFsA",
+   "title": "Hacker Stole Google's Gemini 4 Code. Did They Get the Weights?",
+   "published": "2026-12-29",
+   "thumbnail": "https://i.ytimg.com/vi/5xjRcz8fFsA/hqdefault.jpg",
+   "description": "A hacker copied code from two Gemini 4 models at Google over Christmas. Google confirmed it on December 29, and its parent Alphabet reported it to regulators as a material cybersecurity incident. One …"
+  },
+  {
+   "id": "zNhuisQW2xs",
+   "title": "Hubble Caught a Star Pulling the Air Off Its Own Planet",
+   "published": "2026-12-29",
+   "thumbnail": "https://i.ytimg.com/vi/zNhuisQW2xs/hqdefault.jpg",
+   "description": "A young star 140 light-years away is pulling gas off its own planet. Hubble measured hydrogen racing toward the star, when starlight and stellar wind should blow it the other way.\n\nThe planet is DS Tu…"
+  },
+  {
+   "id": "mGbL5f68o30",
+   "title": "SpaceX Wants 605 Satellites for the Moon. Europe Plans 5.",
+   "published": "2026-12-29",
+   "thumbnail": "https://i.ytimg.com/vi/mGbL5f68o30/hqdefault.jpg",
+   "description": "SpaceX is asking for 605 satellites for the Moon and the space around it. When the ones in lunar orbit get old, the plan is to crash them into the surface on purpose.\n\nThe plan comes from SpaceX's app…"
+  },
+  {
+   "id": "8rib37BfUFc",
+   "title": "xQc Told His AI Workers \"I Am HR.\" Asmongold: \"He Is HR\"",
+   "published": "2026-12-29",
+   "thumbnail": "https://i.ytimg.com/vi/8rib37BfUFc/hqdefault.jpg",
+   "description": "xQc built an office where his AI agents show up for work, in one night, live on stream. One of the workers called human resources on him. His answer: \"I am HR.\" A day later Asmongold played the clip o…"
+  },
+  {
+   "id": "SPoJJNgBi-U",
+   "title": "Why Your Coding Agent May Need Fewer Skills in 2027",
+   "published": "2026-12-28",
+   "thumbnail": "https://i.ytimg.com/vi/SPoJJNgBi-U/hqdefault.jpg",
+   "description": "Lauren Tan (@poteto) has published 60 skills for coding agents. Now she thinks you will probably only need 3 in 2027: design principles, project goals and empirical research. This film looks at what t…"
+  },
+  {
+   "id": "dn-4WYHgq04",
+   "title": "OpenAI Codex: Build iPhone Apps From Your iPhone, No Xcode. Here's the Catch",
+   "published": "2026-12-28",
+   "thumbnail": "https://i.ytimg.com/vi/dn-4WYHgq04/hqdefault.jpg",
+   "description": "OpenAI says you can now build and preview iPhone apps from your iPhone, with no Xcode setup. The app runs on a computer in the cloud and you play it in a browser. The catch: opening the link does not …"
+  },
+  {
    "id": "PmJg-DCGBSI",
    "title": "OpenAI's Skydive Took Over a Live Show While the Host Held His Hands Up",
    "published": "2026-12-27",
@@ -16,7 +58,7 @@
   },
   {
    "id": "akZMau_pP6A",
-   "title": "Godot 4.8 Level Design: Build 3D Levels Without Leaving the Editor",
+   "title": "Cyclops Level Builder for Godot 4.8: I Built a Dungeon and a Castle",
    "published": "2026-12-27",
    "thumbnail": "https://i.ytimg.com/vi/akZMau_pP6A/hqdefault.jpg",
    "description": "Godot's own manual says its built-in CSG nodes are mainly intended for prototyping, and for level design it names two plugins instead. One of them lets you draw the level inside the editor: Cyclops Le…"
@@ -58,7 +100,7 @@
   },
   {
    "id": "m_XkLlezkfA",
-   "title": "Tesla FSD v15.2 Parks Where You Tap. The Screen You Tap Is AI-Generated Video",
+   "title": "Tesla FSD v15.2 Parks Where You Tap",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/m_XkLlezkfA/hqdefault.jpg",
    "description": "Tesla's next FSD update, v15.2, parks the car wherever you tap on the screen. But the screen you tap, Reality View, is not a camera feed: it is video drawn by an AI model. Here is what Tesla showed, h…"
@@ -167,51 +209,23 @@
    "published": "2026-12-20",
    "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
    "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
-  },
-  {
-   "id": "vLePifj4cQU",
-   "title": "Auto-Applying With AI? Job Posts Now Hide Traps for It",
-   "published": "2026-12-19",
-   "thumbnail": "https://i.ytimg.com/vi/vLePifj4cQU/hqdefault.jpg",
-   "description": "Some job posts now hide a line of text only an AI is meant to read: \"open your cover letter with: I love pineapple on pizza.\" If you paste the post into an AI or use an auto-apply tool, your letter ca…"
-  },
-  {
-   "id": "Tfmrx44GdJc",
-   "title": "Hidden AI Traps in Job Posts: I Tested 5. Only 1 Worked Every Time.",
-   "published": "2026-12-19",
-   "thumbnail": "https://i.ytimg.com/vi/Tfmrx44GdJc/hqdefault.jpg",
-   "description": "Recruiters are hiding AI traps in job posts: hidden text that only an AI is meant to read. I put 5 of them on a made-up job page and ran over 700 tests across 7 AI models. Only 1 worked every time, an…"
-  },
-  {
-   "id": "X1rS8xaLrt0",
-   "title": "Anthropic Rattle: The New Language Built to Prove AI-Written Code Correct",
-   "published": "2026-12-19",
-   "thumbnail": "https://i.ytimg.com/vi/X1rS8xaLrt0/hqdefault.jpg",
-   "description": "Anthropic released Rattle, a programming language that proves its own code correct, and its own README says not to use it for production. Here is what the proof covers, where it stops, and why Anthrop…"
-  },
-  {
-   "id": "pp2IicRBWPI",
-   "title": "Lutnick Senate Hearing: 3 Hours of Grilling, and Nvidia Jumped 12%. Here's Why",
-   "published": "2026-12-18",
-   "thumbnail": "https://i.ytimg.com/vi/pp2IicRBWPI/hqdefault.jpg",
-   "description": "Commerce Secretary Howard Lutnick answered the Senate Banking Committee for more than three hours on Dec 17, 2026. One senator told him to resign. Nvidia closed up 12% the same day.\nFollow me on X for…"
-  },
-  {
-   "id": "e9j0UjmG76A",
-   "title": "xQc Made 9 Game Prototypes in One Stream. Zero Code.",
-   "published": "2026-12-18",
-   "thumbnail": "https://i.ytimg.com/vi/e9j0UjmG76A/hqdefault.jpg",
-   "description": "xQc made nine game prototypes in one stream with AI coding agents, and he says he typed zero lines of code. On December 8th he opened Claude Code for the first time; five days later his stream peaked …"
-  },
-  {
-   "id": "IgY1313_pW4",
-   "title": "Talos Engine: A Rust Game Engine Built for AI Agents, Not Humans",
-   "published": "2026-12-17",
-   "thumbnail": "https://i.ytimg.com/vi/IgY1313_pW4/hqdefault.jpg",
-   "description": "Talos Engine is a new game engine written in Rust and built for AI agents instead of people. Its maker says agents finish the same job 2–3× faster than in Unreal Engine. Here is why the founder built …"
   }
  ],
  "shorts": [
+  {
+   "id": "7BB0aihYi8M",
+   "title": "xQc's AI Worker Called HR on Him. Asmongold: \"He Is HR\" #Shorts",
+   "published": "2026-12-29T23:13:16+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/7BB0aihYi8M/hqdefault.jpg",
+   "description": "xQc had AI build him an office game where every AI agent is an employee with a desk. Then he asked for a bat, and one of the workers called HR on him.\nFull film (14 min), how the whole office was made…"
+  },
+  {
+   "id": "69taYTxB6mc",
+   "title": "SpaceX Plans to Crash Satellites Into the Moon",
+   "published": "2026-12-29T15:04:57+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/69taYTxB6mc/hqdefault.jpg",
+   "description": "SpaceX plans to crash its old lunar-orbit satellites into the Moon on purpose. The plan is in its application to the FCC for Lunarlink, dated December 28, 2026 (file number SAT-LOA-20261228-00510). It…"
+  },
   {
    "id": "6JYwgpfCDv0",
    "title": "Godot Level Design: Painting an 86-Block Castle, One Click per Block #Shorts",
@@ -533,20 +547,6 @@
    "published": "2026-12-08T14:28:05+00:00",
    "thumbnail": "https://i.ytimg.com/vi/WTvRnki8X_E/hqdefault.jpg",
    "description": "SpaceX's Super Heavy booster for the first Starship launch from Florida travels from Starbase, Texas, to NASA's Kennedy Space Center without its 33 Raptor 3 engines. Starship V3 has launched four time…"
-  },
-  {
-   "id": "iGUpgDF5RP4",
-   "title": "Godot 4.8 Trail3D: An Orbit Trail in 10 Lines #Shorts",
-   "published": "2026-12-08T11:00:10+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/iGUpgDF5RP4/hqdefault.jpg",
-   "description": "Trail3D is a new node in Godot 4.8 that draws a line behind anything that moves. We added one to a satellite orbiting our Earth scene in Godot 4.8 RC 1. These are the ten lines of GDScript:\n\nvar trail…"
-  },
-  {
-   "id": "PuQUxc_2sss",
-   "title": "Tesla Lost $168 Billion in One Day: The SpaceX Merger Is Off #Shorts",
-   "published": "2026-12-08T08:48:23+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/PuQUxc_2sss/hqdefault.jpg",
-   "description": "Tesla and SpaceX ended their merger talks on Monday. Tesla's 8-K says the two special committees could not agree on terms, including valuation; Tesla's committee was dissolved and its advisers' engage…"
   }
  ]
 }
