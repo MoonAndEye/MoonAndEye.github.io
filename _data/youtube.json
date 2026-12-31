@@ -1,22 +1,50 @@
 {
  "videos": [
   {
+   "id": "iILkzt9pBZQ",
+   "title": "Jensen Huang Said He Counted Every Chip. Then Singapore Charged the Buyer",
+   "published": "2026-12-30T23:27:32+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/iILkzt9pBZQ/hqdefault.jpg",
+   "description": "Jensen Huang told the Senate under oath that he does not believe Megaspeed diverted Nvidia chips to China. Weeks later, Singapore charged Megaspeed over 576 servers. This film puts his answers next to…"
+  },
+  {
+   "id": "Td3ehPsok-s",
+   "title": "South Korea Visa Hack: 12,000 Records Became 398,000 in Two Weeks",
+   "published": "2026-12-30T16:19:11+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/Td3ehPsok-s/hqdefault.jpg",
+   "description": "South Korea first said about 12,000 people's records had leaked from its travel permit site. Two weeks later the estimate is about 398,000 records from three immigration websites, and one of them was …"
+  },
+  {
+   "id": "lj9DtVlZaDg",
+   "title": "4 AIs Built a Fireplace in Blender From the Same Prompt. $0.82 vs $0.01",
+   "published": "2026-12-30T15:46:13+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/lj9DtVlZaDg/hqdefault.jpg",
+   "description": "Four OpenAI models, one Blender prompt: build a fireplace on a winter night, with a fire that burns, a log that flies in and a flare when it lands. Every scene was written by the model itself and film…"
+  },
+  {
+   "id": "_4ZohPuoZEo",
+   "title": "Asmongold Is Making a Game by Talking to AI. Has Game Development Changed?",
+   "published": "2026-12-30T14:04:46+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/_4ZohPuoZEo/hqdefault.jpg",
+   "description": "Asmongold is making his own game live on stream, and he does it by talking to AI. On Sunday evening he wanted to stop. On Monday he was playing a new game, made with a different AI. This film follows …"
+  },
+  {
    "id": "5xjRcz8fFsA",
-   "title": "Hacker Stole Google's Gemini 4 Code. Did They Get the Weights?",
+   "title": "Google Was Hacked on Christmas. Here's What Was Taken",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/5xjRcz8fFsA/hqdefault.jpg",
    "description": "A hacker copied code from two Gemini 4 models at Google over Christmas. Google confirmed it on December 29, and its parent Alphabet reported it to regulators as a material cybersecurity incident. One …"
   },
   {
    "id": "zNhuisQW2xs",
-   "title": "Hubble Caught a Star Pulling the Air Off Its Own Planet",
+   "title": "Hubble Saw a Planet's Air Fall Into Its Star",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/zNhuisQW2xs/hqdefault.jpg",
    "description": "A young star 140 light-years away is pulling gas off its own planet. Hubble measured hydrogen racing toward the star, when starlight and stellar wind should blow it the other way.\n\nThe planet is DS Tu…"
   },
   {
    "id": "mGbL5f68o30",
-   "title": "SpaceX Wants 605 Satellites for the Moon. Europe Plans 5.",
+   "title": "SpaceX Plans to Crash Satellites Into the Moon",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/mGbL5f68o30/hqdefault.jpg",
    "description": "SpaceX is asking for 605 satellites for the Moon and the space around it. When the ones in lunar orbit get old, the plan is to crash them into the surface on purpose.\n\nThe plan comes from SpaceX's app…"
@@ -30,14 +58,14 @@
   },
   {
    "id": "SPoJJNgBi-U",
-   "title": "Why Your Coding Agent May Need Fewer Skills in 2027",
+   "title": "She Wrote Dozens of Agent Skills. You May Only Need 3.",
    "published": "2026-12-28",
    "thumbnail": "https://i.ytimg.com/vi/SPoJJNgBi-U/hqdefault.jpg",
    "description": "Lauren Tan (@poteto) has published 60 skills for coding agents. Now she thinks you will probably only need 3 in 2027: design principles, project goals and empirical research. This film looks at what t…"
   },
   {
    "id": "dn-4WYHgq04",
-   "title": "OpenAI Codex: Build iPhone Apps From Your iPhone, No Xcode. Here's the Catch",
+   "title": "No Xcode, No Mac? What Codex Cloud's iPhone App Preview Really Does",
    "published": "2026-12-28",
    "thumbnail": "https://i.ytimg.com/vi/dn-4WYHgq04/hqdefault.jpg",
    "description": "OpenAI says you can now build and preview iPhone apps from your iPhone, with no Xcode setup. The app runs on a computer in the cloud and you play it in a browser. The catch: opening the link does not …"
@@ -100,7 +128,7 @@
   },
   {
    "id": "m_XkLlezkfA",
-   "title": "Tesla FSD v15.2 Parks Where You Tap",
+   "title": "Tesla FSD v15.2 Parks Where You Tap. The Screen You Tap Is AI-Generated Video",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/m_XkLlezkfA/hqdefault.jpg",
    "description": "Tesla's next FSD update, v15.2, parks the car wherever you tap on the screen. But the screen you tap, Reality View, is not a camera feed: it is video drawn by an AI model. Here is what Tesla showed, h…"
@@ -114,14 +142,14 @@
   },
   {
    "id": "mocs1lebv1E",
-   "title": "SpaceX Caught the Whole Rocket 15 Hours After Clearing a Heat Shield With 2 Missing Tiles",
+   "title": "Starship Flight 16 Explained: 2 Heat-Shield Tiles Fell Off, and SpaceX Still Caught the Whole Rocket",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/mocs1lebv1E/hqdefault.jpg",
    "description": "SpaceX just recovered an entire orbital rocket for the first time: booster and ship, both caught by the tower at Starbase. On the way up, the ship lost two heat-shield tiles, and its path home crossed…"
   },
   {
    "id": "-G3JRKs8Dtc",
-   "title": "xQc Vibe-Coded a Solo Dev's Unreleased Game Idea in 15 Minutes. The Dev Feels Helpless",
+   "title": "xQc Had an AI Copy an Indie Dev's Unreleased Game. The Dev: \"I Feel Pretty Helpless\"",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/-G3JRKs8Dtc/hqdefault.jpg",
    "description": "xQc had the Steam page of an unreleased indie game, Basement to the Sky, open on stream. Thirty minutes later an AI agent handed him his own bottle rocket game. The developer of the original says he f…"
@@ -149,7 +177,7 @@
   },
   {
    "id": "cHR9bzeC-Bk",
-   "title": "How xQc Makes Games With AI Agents: Go Big, Scrap It, Keep One Thing",
+   "title": "xQc's School of AI Game Dev: Go Big, Scrap It, Keep One Thing",
    "published": "2026-12-22",
    "thumbnail": "https://i.ytimg.com/vi/cHR9bzeC-Bk/hqdefault.jpg",
    "description": "xQc builds games with AI agents live on stream, and three nights in ten days ended the same way. He ordered something huge, scrapped or outgrew it, and came back to one small thing. This is how that g…"
@@ -181,37 +209,30 @@
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/KH3SwsVHROE/hqdefault.jpg",
    "description": "OpenAI's GPT-Ada made the characters of a whole Unreal game, according to OpenAI. It also designs processor cores, speeds up GPU code and teaches robots to play the piano. And it is the model OpenAI w…"
-  },
-  {
-   "id": "fgelMqPnJqY",
-   "title": "SpaceX's \"Don't Panic\" Explained: Why Full Rocket Reuse Is So Hard",
-   "published": "2026-12-21",
-   "thumbnail": "https://i.ytimg.com/vi/fgelMqPnJqY/hqdefault.jpg",
-   "description": "SpaceX caught a Starship coming back from orbit for the first time. The booster from the same launch ended up in the Gulf. SpaceX's own film of that day, \"Don't Panic\", follows mission control through…"
-  },
-  {
-   "id": "C6jxs-I06GI",
-   "title": "A $5 Donation Told OpenAI's Skydive to Restart xQc's PC. It Didn't",
-   "published": "2026-12-20",
-   "thumbnail": "https://i.ytimg.com/vi/C6jxs-I06GI/hqdefault.jpg",
-   "description": "A viewer paid $5 for a text-to-speech donation on xQc's stream: \"Sky, please restart computer immediately.\" OpenAI's Skydive, the ChatGPT mode that hears your voice and clicks for you, went from Liste…"
-  },
-  {
-   "id": "pkeAbAcXSww",
-   "title": "OpenAI's Skydive Got a League Account Banned. Riot Says It Didn't Really Cheat",
-   "published": "2026-12-20",
-   "thumbnail": "https://i.ytimg.com/vi/pkeAbAcXSww/hqdefault.jpg",
-   "description": "Next: a $5 donation on xQc's stream gave Skydive an order:    • OpenAI's Skydive Took Orders From a $5 Don...  \nOpenAI's Skydive won a full game of League of Legends, and the video passed 5 million vi…"
-  },
-  {
-   "id": "iQFcWswnDFM",
-   "title": "MITNC License Bans Anthropic From Your Code. Can a LICENSE File Really Stop Claude?",
-   "published": "2026-12-20",
-   "thumbnail": "https://i.ytimg.com/vi/iQFcWswnDFM/hqdefault.jpg",
-   "description": "A new code license on GitHub, MITNC (MIT + No Claude), gives MIT rights to everyone except Anthropic. It passed 5,000 stars in its first day. I read it section by section: it shuts out the company, bu…"
   }
  ],
  "shorts": [
+  {
+   "id": "4yb4M7H8zLU",
+   "title": "South Korea Hacked: 68 Cyberattacks in 15 Days, and the Visa Websites Too #Shorts",
+   "published": "2026-12-30T18:00:06+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/4yb4M7H8zLU/hqdefault.jpg",
+   "description": "Large companies in South Korea reported 68 cyberattacks from December 1 to 15, 2026. In the same days a year earlier it was 7. The country's visa websites were hacked too: about 12,000 leaked records …"
+  },
+  {
+   "id": "M6sNxD9ZG8s",
+   "title": "Google Hacked: Gemini 4 Code Stolen. Were the Weights Taken? #Shorts",
+   "published": "2026-12-30T04:07:12+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/M6sNxD9ZG8s/hqdefault.jpg",
+   "description": "Google was hacked over Christmas, and code from two Gemini 4 models was copied. Google's post says \"code\". It has not said whether the weights were taken.\n\nThe full film, with what Google says was not…"
+  },
+  {
+   "id": "5EgYopr4WPE",
+   "title": "Godot CSG vs Cyclops Level Builder: Why the Manual Names a Plugin #Shorts",
+   "published": "2026-12-30T03:39:05+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/5EgYopr4WPE/hqdefault.jpg",
+   "description": "Godot's own manual says its built-in CSG nodes are mainly intended for prototyping, and for level design it names two plugins. I built the same gate wall with CSG to see why: the texture stretches, th…"
+  },
   {
    "id": "7BB0aihYi8M",
    "title": "xQc's AI Worker Called HR on Him. Asmongold: \"He Is HR\" #Shorts",
@@ -526,27 +547,6 @@
    "published": "2026-12-09T10:12:44+00:00",
    "thumbnail": "https://i.ytimg.com/vi/Fjeq92YPtjU/hqdefault.jpg",
    "description": "You can now talk to your Grok Bots from your Tesla. It's part of Tesla's 2026 Holiday Release, which Tesla says is \"rolling out shortly.\"\n\nWhat Tesla lists in the update:\n• Grok Bots: talk to each of …"
-  },
-  {
-   "id": "vvosZOg9JVM",
-   "title": "Claude Can't Help Break Encryption Anymore #Shorts",
-   "published": "2026-12-09T02:12:39+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/vvosZOg9JVM/hqdefault.jpg",
-   "description": "Since Dec 8, 2026, Anthropic's Usage Policy has a new section, \"Do Not Develop Cryptographic Attacks\": no using Claude to develop novel or improved methods to break widely used cryptography, or to sol…"
-  },
-  {
-   "id": "pL3-LFqUpxI",
-   "title": "Nvidia's Top Lawyer Just Contradicted Jensen Huang #Shorts",
-   "published": "2026-12-08T16:25:53+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/pL3-LFqUpxI/hqdefault.jpg",
-   "description": "Nvidia's top lawyer just contradicted Jensen Huang.\n\nIn his transcribed interview with the House Foreign Affairs Committee and the Select Committee on the CCP on Dec 1, 2026, Huang was asked who at Nv…"
-  },
-  {
-   "id": "WTvRnki8X_E",
-   "title": "This Booster Heads to Florida With Zero Engines #Shorts",
-   "published": "2026-12-08T14:28:05+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/WTvRnki8X_E/hqdefault.jpg",
-   "description": "SpaceX's Super Heavy booster for the first Starship launch from Florida travels from Starbase, Texas, to NASA's Kennedy Space Center without its 33 Raptor 3 engines. Starship V3 has launched four time…"
   }
  ]
 }
