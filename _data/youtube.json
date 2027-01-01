@@ -1,6 +1,13 @@
 {
  "videos": [
   {
+   "id": "6am4KBZGsNk",
+   "title": "Grok 5 Beats Every Public AI on \"Some\" Tests, Elon Musk Says. His Chart Said 6th",
+   "published": "2026-12-31",
+   "thumbnail": "https://i.ytimg.com/vi/6am4KBZGsNk/hqdefault.jpg",
+   "description": "In 13 days, Elon Musk's next AI model went from Grok 4.9 to Grok 4.8 to Grok 5. The one anyone can use is still Grok 4.7. This is what he wrote, date by date, and what is still missing.\nFollow me on X…"
+  },
+  {
    "id": "iILkzt9pBZQ",
    "title": "Jensen Huang Said He Counted Every Chip. Then Singapore Charged the Buyer",
    "published": "2026-12-30T23:27:32+00:00",
@@ -9,7 +16,7 @@
   },
   {
    "id": "Td3ehPsok-s",
-   "title": "South Korea Visa Hack: 12,000 Records Became 398,000 in Two Weeks",
+   "title": "South Korea's Visa Sites Were Hacked. Five Days Later, It Happened Again",
    "published": "2026-12-30T16:19:11+00:00",
    "thumbnail": "https://i.ytimg.com/vi/Td3ehPsok-s/hqdefault.jpg",
    "description": "South Korea first said about 12,000 people's records had leaked from its travel permit site. Two weeks later the estimate is about 398,000 records from three immigration websites, and one of them was …"
@@ -128,14 +135,14 @@
   },
   {
    "id": "m_XkLlezkfA",
-   "title": "Tesla FSD v15.2 Parks Where You Tap. The Screen You Tap Is AI-Generated Video",
+   "title": "Tesla FSD v15.2 Parks Where You Tap",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/m_XkLlezkfA/hqdefault.jpg",
    "description": "Tesla's next FSD update, v15.2, parks the car wherever you tap on the screen. But the screen you tap, Reality View, is not a camera feed: it is video drawn by an AI model. Here is what Tesla showed, h…"
   },
   {
    "id": "GSP9eGh1QXw",
-   "title": "Godot 4.9: What's New in Dev 1. One Default Changed, and One Game Ran Nearly 6x Faster",
+   "title": "Godot 4.9 Turns On the Setting 4.8 Marked \"Not Recommended for Production\"",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/GSP9eGh1QXw/hqdefault.jpg",
    "description": "Godot 4.9 dev 1 is out, 13 days after 4.8 stable. Its headline change is four lines of code: new projects now run rendering on a separate thread by default, a setting the 4.8 manual called \"not recomm…"
@@ -202,16 +209,44 @@
    "published": "2026-12-21",
    "thumbnail": "https://i.ytimg.com/vi/WlpHJNedsUs/hqdefault.jpg",
    "description": "Claude Opus 5.6 finished the same jigsaw puzzle in five tries out of five. Opus 5.5 never finished it. The price per token is the same. So why do some of your questions still go back to an older model…"
-  },
-  {
-   "id": "KH3SwsVHROE",
-   "title": "OpenAI's GPT-Ada Built the Characters of a Whole Unreal Game. It's Also Rated \"Critical\" for Hacking",
-   "published": "2026-12-21",
-   "thumbnail": "https://i.ytimg.com/vi/KH3SwsVHROE/hqdefault.jpg",
-   "description": "OpenAI's GPT-Ada made the characters of a whole Unreal game, according to OpenAI. It also designs processor cores, speeds up GPU code and teaches robots to play the piano. And it is the model OpenAI w…"
   }
  ],
  "shorts": [
+  {
+   "id": "e2EW7nQVl70",
+   "title": "Asmongold: Claude vs Codex. 'Claude Is Way Better' #Shorts",
+   "published": "2026-12-31T13:00:24+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/e2EW7nQVl70/hqdefault.jpg",
+   "description": "\"Claude is way better.\" Asmongold said it on December 28, 2026, 17 hours after he said he wanted to stop making his AI game. On Sunday he was making it with OpenAI's Codex and Astra. On Monday he had …"
+  },
+  {
+   "id": "ghexNofBpfg",
+   "title": "xQc Said His Game Was Original. Then Someone Remade It #Shorts",
+   "published": "2026-12-31T11:00:14+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/ghexNofBpfg/hqdefault.jpg",
+   "description": "He said his mouse game was original. By the next morning, a viewer had remade it, in \"less than 2 hours\" by the viewer's own count.\nFull movie, where his AI refuses to copy Fortnite: https://youtu.be/…"
+  },
+  {
+   "id": "ycHbwKwfFKI",
+   "title": "Grok Trained on Claude? Elon Musk vs The New York Times #Shorts",
+   "published": "2026-12-31T06:05:13+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/ycHbwKwfFKI/hqdefault.jpg",
+   "description": "Grok trained on Claude? The New York Times reported that SpaceX used Anthropic's AI to improve Grok for more than a year. Elon Musk says the amount is irrelevant.\nFollow me on X for AI news as it happ…"
+  },
+  {
+   "id": "xNyQbUFz0kk",
+   "title": "xQc Walks Into a Screen to Start His Game. Asmongold: \"Like, Super Mario 64?\" #Shorts",
+   "published": "2026-12-31T05:00:33+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/xNyQbUFz0kk/hqdefault.jpg",
+   "description": "In xQc's AI-built office, he starts his game by walking into a screen on the wall. Asmongold needed one look: \"like, Super Mario 64?\"\nFull movie (14 min), how the whole office was made: https://youtu.…"
+  },
+  {
+   "id": "pqzG8Kw79Wk",
+   "title": "Godot Cyclops Level Builder Limits: 4 Arches Took 40 Blocks #Shorts",
+   "published": "2026-12-31T03:00:19+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/pqzG8Kw79Wk/hqdefault.jpg",
+   "description": "Cyclops Level Builder is fast for walls, floors and steps, but no block can have an inside corner, so every curve is cut into slices: four round arches took 40 blocks here. Props are imported models a…"
+  },
   {
    "id": "4yb4M7H8zLU",
    "title": "South Korea Hacked: 68 Cyberattacks in 15 Days, and the Visa Websites Too #Shorts",
@@ -512,41 +547,6 @@
    "published": "2026-12-11T12:43:23+00:00",
    "thumbnail": "https://i.ytimg.com/vi/Po1OPrleZxU/hqdefault.jpg",
    "description": "Godot 4.8, the final release, came out this week. Its release notes list a speed-up for removing many child nodes: 16,000 nodes went from 3,134 ms to 14 ms, about 220 times faster on Godot's test mach…"
-  },
-  {
-   "id": "Z8L8r32t01U",
-   "title": "Coding Agents Can Now Drive Unity #Shorts",
-   "published": "2026-12-10T16:26:36+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Z8L8r32t01U/hqdefault.jpg",
-   "description": "Unity 6.7 LTS came out on December 9, 2026, with two years of bug-fix patches. It comes with the Unity CLI, a free command-line tool. Unity says you can automate builds, script repetitive tasks, and l…"
-  },
-  {
-   "id": "8Uxsw21lIII",
-   "title": "Trump Demanded a Cut. The Fed Hiked Anyway. #Shorts",
-   "published": "2026-12-10T05:52:30+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/8Uxsw21lIII/hqdefault.jpg",
-   "description": "Trump demanded a rate cut. On December 9, 2026, the Fed raised rates by a quarter point to 4 to 4.25%, by a 12 to 0 vote.\n\nInflation (PCE, October) was 3.8%, almost double the Fed's 2% goal. A White H…"
-  },
-  {
-   "id": "uEqVwMJ8haU",
-   "title": "One Big Find Past Neptune in 6 Years. Then Two in One Fall. #Shorts",
-   "published": "2026-12-10T03:44:35+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/uEqVwMJ8haU/hqdefault.jpg",
-   "description": "Very bright worlds beyond Neptune had nearly stopped turning up. Then two came in a single autumn.\n\nAnthropic counts them: at least 18 were found in the 2000s, eight in the 2010s, and one from 2020 to…"
-  },
-  {
-   "id": "F2SNRY-mvkM",
-   "title": "Two AIs May Have Each Found a New World #Shorts",
-   "published": "2026-12-10T01:41:16+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/F2SNRY-mvkM/hqdefault.jpg",
-   "description": "Two AI tools may have each found a new world, and none of the three people who used them hunts planets for a living.\n\nOpenAI's story (Nov 24, 2026): Kevin Bond, an engineer at OpenAI, and Ethan Byrd, …"
-  },
-  {
-   "id": "Fjeq92YPtjU",
-   "title": "You Can Now Talk to Your Grok Bots From Your Tesla #Shorts",
-   "published": "2026-12-09T10:12:44+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Fjeq92YPtjU/hqdefault.jpg",
-   "description": "You can now talk to your Grok Bots from your Tesla. It's part of Tesla's 2026 Holiday Release, which Tesla says is \"rolling out shortly.\"\n\nWhat Tesla lists in the update:\n• Grok Bots: talk to each of …"
   }
  ]
 }
