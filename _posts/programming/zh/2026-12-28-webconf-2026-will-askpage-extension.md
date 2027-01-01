@@ -10,6 +10,8 @@ summary: "「頁問」是 Will 保哥做的 Chrome extension，可以直接問 A
 description: "「頁問」是 Will 保哥做的 Chrome extension，可以直接問 AI 眼前這一頁在講什麼，也可以叫它填表、點按鈕、改版面。這篇整理它怎麼用、為什麼這樣設計，還有用代理模式之前要知道的事。"
 ---
 
+*英文版：[AskPage (頁問) by Will 保哥: Ask Any Web Page Questions in Chrome, or Have It Do Things for You](/en/programming/webconf-2026-will-askpage-extension/)。*
+
 「[頁問](https://chromewebstore.google.com/detail/lehmnfefdojedijepclonkbajnjonnji)」(AskPage) 是 Will 保哥做的 Chrome extension。打開一個網頁，按下 `Ctrl+Shift+Y`（Mac 是 `Command+Shift+Y`），就會跳出對話框，讓你直接問 AI 這一頁的內容。它也可以動手，幫你填表、點按鈕，或是把頁面改成暗黑模式。
 
 保哥在 WebConf 講的就是這個 extension 是怎麼做出來的，題目是〈頁問背後的秘密：自製 harness 的心得分享〉。[保哥場次共筆](https://hackmd.io/@webconf/S1trYGikXx/%2F_J8emfOVRuuTcNn134IFjg)
