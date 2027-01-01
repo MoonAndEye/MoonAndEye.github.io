@@ -1,5 +1,22 @@
 [
  {
+  "slug": "webconf-2026-will-askpage-extension",
+  "lang": "zh",
+  "title": "Will 保哥的「頁問」：在 Chrome 裡直接問網頁，還能叫它動手",
+  "category": "programming",
+  "tags": [
+   "WebConf",
+   "AI",
+   "AI Agent",
+   "Chrome Extension",
+   "研討會心得"
+  ],
+  "summary": "「頁問」是 Will 保哥做的 Chrome extension，可以直接問 AI 眼前這一頁在講什麼，也可以叫它填表、點按鈕、改版面。這篇整理它怎麼用、為什麼這樣設計，還有用代理模式之前要知道的事。",
+  "url": "https://www.marvinswift.com/zh/programming/webconf-2026-will-askpage-extension/",
+  "date": "2026-12-28T09:00:00+08:00",
+  "word_count": 1485
+ },
+ {
   "slug": "webconf-2026-feiniao-ai-game-marketing",
   "lang": "en",
   "title": "Sam Liang (飛鳥): AI Can Make Games and Ads, but Why Would Players Click?",

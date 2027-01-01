@@ -1,7 +1,7 @@
 {
  "api_version": 1,
- "generated_at": "2026-12-28T00:40:38.223029+00:00",
- "build_id": "82ee6c901167b9dd",
+ "generated_at": "2027-01-01T15:55:17.499235+00:00",
+ "build_id": "9a76723143787417",
  "site": {
   "url": "https://www.marvinswift.com",
   "title": "Marv[in]sight",
@@ -13,10 +13,10 @@
  "endpoints": {
   "zh/summaries.json": {
    "path": "/api/v1/zh/summaries.json",
-   "count": 272,
-   "latest": "2026-12-22T14:00:00+08:00",
-   "bytes": 536068,
-   "hash": "12bf44d0fd8ba25e"
+   "count": 273,
+   "latest": "2026-12-28T09:00:00+08:00",
+   "bytes": 537005,
+   "hash": "267f1f901d6dad91"
   },
   "en/summaries.json": {
    "path": "/api/v1/en/summaries.json",
@@ -30,14 +30,14 @@
    "count": 5,
    "latest": null,
    "bytes": 1182,
-   "hash": "71c1c3d27da1fa74"
+   "hash": "87c982a9cd819562"
   },
   "videos.json": {
    "path": "/api/v1/videos.json",
    "count": null,
    "latest": null,
-   "bytes": 38374,
-   "hash": "d3ff640470b0972c"
+   "bytes": 38498,
+   "hash": "61ea7f45c6acbbfc"
   },
   "series/agent-build-log.json": {
    "path": "/api/v1/series/agent-build-log.json",
@@ -48,10 +48,10 @@
   },
   "search-index.json": {
    "path": "/api/v1/search-index.json",
-   "count": 379,
-   "latest": "2026-12-22T14:00:00+08:00",
-   "bytes": 229283,
-   "hash": "617c2610c7d1c2d1"
+   "count": 380,
+   "latest": "2026-12-28T09:00:00+08:00",
+   "bytes": 229992,
+   "hash": "f654c13f8d4dad81"
   },
   "zh/posts.json": {
    "paginated": true,
@@ -59,10 +59,10 @@
    "pages": [
     {
      "path": "/api/v1/zh/posts-1.json",
-     "count": 160,
-     "latest": "2026-12-22T14:00:00+08:00",
-     "bytes": 890419,
-     "hash": "e97654f8d345df94"
+     "count": 161,
+     "latest": "2026-12-28T09:00:00+08:00",
+     "bytes": 896931,
+     "hash": "a23397483cfc8619"
     },
     {
      "path": "/api/v1/zh/posts-2.json",
@@ -79,10 +79,10 @@
      "hash": "dc40642174122b80"
     }
    ],
-   "count": 272,
-   "latest": "2026-12-22T14:00:00+08:00",
-   "bytes": 2023098,
-   "hash": "e997df0eb75a7733"
+   "count": 273,
+   "latest": "2026-12-28T09:00:00+08:00",
+   "bytes": 2029610,
+   "hash": "b25bd9568cb37264"
   },
   "en/posts.json": {
    "path": "/api/v1/en/posts.json",
