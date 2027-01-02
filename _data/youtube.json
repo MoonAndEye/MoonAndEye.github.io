@@ -1,8 +1,29 @@
 {
  "videos": [
   {
+   "id": "Bd6yRq_-MtE",
+   "title": "Godot 4.8 Texture Streaming Tested: 4K Textures Use Half the Memory, 8K Saves 69%",
+   "published": "2027-01-01",
+   "thumbnail": "https://i.ytimg.com/vi/Bd6yRq_-MtE/hqdefault.jpg",
+   "description": "Follow me on X for AI news as it happens: https://x.com/atimisMoon\n\nGodot 4.8 adds texture streaming: only the mip levels a texture needs on screen stay in video memory. I tested it on a Mac mini M4 (…"
+  },
+  {
+   "id": "S5Ma99donIg",
+   "title": "Lauren Tan (Poteto) Shared 10 3D Worlds Made by Grok 5. No Unreal, No Unity",
+   "published": "2027-01-01",
+   "thumbnail": "https://i.ytimg.com/vi/S5Ma99donIg/hqdefault.jpg",
+   "description": "Follow me on X for AI news as it happens: https://x.com/atimisMoon\n\nLauren Tan, known online as Poteto, shared ten 3D scenes that Grok 5 built with no outside engine (no Unreal, no Unity, no Godot), n…"
+  },
+  {
+   "id": "i5G4yNeVy-4",
+   "title": "Asmongold's $100,000 AI Game Jam: What He Said vs. What the Rules Say",
+   "published": "2026-12-31",
+   "thumbnail": "https://i.ytimg.com/vi/i5G4yNeVy-4/hqdefault.jpg",
+   "description": "Asmongold announced an AI game jam with $100,000 in prizes and answered his chat's questions about it live. In five places, his answer and his own website say different things. This film goes through …"
+  },
+  {
    "id": "6am4KBZGsNk",
-   "title": "Grok 5 Beats Every Public AI on \"Some\" Tests, Elon Musk Says. His Chart Said 6th",
+   "title": "Elon Musk Calls It Grok 5. Last Week It Was Grok 4.8. You Still Get 4.7",
    "published": "2026-12-31",
    "thumbnail": "https://i.ytimg.com/vi/6am4KBZGsNk/hqdefault.jpg",
    "description": "In 13 days, Elon Musk's next AI model went from Grok 4.9 to Grok 4.8 to Grok 5. The one anyone can use is still Grok 4.7. This is what he wrote, date by date, and what is still missing.\nFollow me on X…"
@@ -23,7 +44,7 @@
   },
   {
    "id": "lj9DtVlZaDg",
-   "title": "4 AIs Built a Fireplace in Blender From the Same Prompt. $0.82 vs $0.01",
+   "title": "Same Prompt, Same Fire? GPT-6.3 Astra Cost $0.82, GPT-6 Luna $0.01",
    "published": "2026-12-30T15:46:13+00:00",
    "thumbnail": "https://i.ytimg.com/vi/lj9DtVlZaDg/hqdefault.jpg",
    "description": "Four OpenAI models, one Blender prompt: build a fireplace on a winter night, with a fire that burns, a log that flies in and a flare when it lands. Every scene was written by the model itself and film…"
@@ -37,21 +58,21 @@
   },
   {
    "id": "5xjRcz8fFsA",
-   "title": "Google Was Hacked on Christmas. Here's What Was Taken",
+   "title": "Hacker Stole Google's Gemini 4 Code. Did They Get the Weights?",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/5xjRcz8fFsA/hqdefault.jpg",
    "description": "A hacker copied code from two Gemini 4 models at Google over Christmas. Google confirmed it on December 29, and its parent Alphabet reported it to regulators as a material cybersecurity incident. One …"
   },
   {
    "id": "zNhuisQW2xs",
-   "title": "Hubble Saw a Planet's Air Fall Into Its Star",
+   "title": "Hubble Caught a Star Pulling the Air Off Its Own Planet",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/zNhuisQW2xs/hqdefault.jpg",
    "description": "A young star 140 light-years away is pulling gas off its own planet. Hubble measured hydrogen racing toward the star, when starlight and stellar wind should blow it the other way.\n\nThe planet is DS Tu…"
   },
   {
    "id": "mGbL5f68o30",
-   "title": "SpaceX Plans to Crash Satellites Into the Moon",
+   "title": "SpaceX Wants 605 Satellites for the Moon. Europe Plans 5.",
    "published": "2026-12-29",
    "thumbnail": "https://i.ytimg.com/vi/mGbL5f68o30/hqdefault.jpg",
    "description": "SpaceX is asking for 605 satellites for the Moon and the space around it. When the ones in lunar orbit get old, the plan is to crash them into the surface on purpose.\n\nThe plan comes from SpaceX's app…"
@@ -65,14 +86,14 @@
   },
   {
    "id": "SPoJJNgBi-U",
-   "title": "She Wrote Dozens of Agent Skills. You May Only Need 3.",
+   "title": "Why Your Coding Agent May Need Fewer Skills in 2027",
    "published": "2026-12-28",
    "thumbnail": "https://i.ytimg.com/vi/SPoJJNgBi-U/hqdefault.jpg",
    "description": "Lauren Tan (@poteto) has published 60 skills for coding agents. Now she thinks you will probably only need 3 in 2027: design principles, project goals and empirical research. This film looks at what t…"
   },
   {
    "id": "dn-4WYHgq04",
-   "title": "No Xcode, No Mac? What Codex Cloud's iPhone App Preview Really Does",
+   "title": "OpenAI Codex: Build iPhone Apps From Your iPhone, No Xcode. Here's the Catch",
    "published": "2026-12-28",
    "thumbnail": "https://i.ytimg.com/vi/dn-4WYHgq04/hqdefault.jpg",
    "description": "OpenAI says you can now build and preview iPhone apps from your iPhone, with no Xcode setup. The app runs on a computer in the cloud and you play it in a browser. The catch: opening the link does not …"
@@ -93,14 +114,14 @@
   },
   {
    "id": "akZMau_pP6A",
-   "title": "Cyclops Level Builder for Godot 4.8: I Built a Dungeon and a Castle",
+   "title": "Godot 4.8 Level Design: Build 3D Levels Without Leaving the Editor",
    "published": "2026-12-27",
    "thumbnail": "https://i.ytimg.com/vi/akZMau_pP6A/hqdefault.jpg",
    "description": "Godot's own manual says its built-in CSG nodes are mainly intended for prototyping, and for level design it names two plugins instead. One of them lets you draw the level inside the editor: Cyclops Le…"
   },
   {
    "id": "dIisYHEeBRY",
-   "title": "Tesla FSD v15 Reality View: 4 Mistakes, and Why a Camera Can't Make Them",
+   "title": "Tesla FSD v15 Reality View: Why It Draws Cars That Aren't There",
    "published": "2026-12-27",
    "thumbnail": "https://i.ytimg.com/vi/dIisYHEeBRY/hqdefault.jpg",
    "description": "Tesla's Reality View in FSD v15 drew a car that the windshield did not show, and left a light pole out beside another owner's car. Neither is a camera fault: there is no camera picture on that screen.…"
@@ -128,7 +149,7 @@
   },
   {
    "id": "hbPRDGJrC5U",
-   "title": "Falcon 9 \"Hold, Hold, Hold\": A Plane, a Boat, and 10,000 Launches a Year",
+   "title": "SpaceX Wants 10,000 Launches a Year. One Aircraft Just Stopped One at T-27 Seconds",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/hbPRDGJrC5U/hqdefault.jpg",
    "description": "On Wednesday, December 23, 2026, a Falcon 9 countdown at Vandenberg stopped with 27 seconds left. The call on the webcast was \"hold, hold, hold\": an aircraft had entered the area closed for the launch…"
@@ -142,35 +163,35 @@
   },
   {
    "id": "GSP9eGh1QXw",
-   "title": "Godot 4.9 Turns On the Setting 4.8 Marked \"Not Recommended for Production\"",
+   "title": "Godot 4.9: What's New in Dev 1. One Default Changed, and One Game Ran Nearly 6x Faster",
    "published": "2026-12-24",
    "thumbnail": "https://i.ytimg.com/vi/GSP9eGh1QXw/hqdefault.jpg",
    "description": "Godot 4.9 dev 1 is out, 13 days after 4.8 stable. Its headline change is four lines of code: new projects now run rendering on a separate thread by default, a setting the 4.8 manual called \"not recomm…"
   },
   {
    "id": "mocs1lebv1E",
-   "title": "Starship Flight 16 Explained: 2 Heat-Shield Tiles Fell Off, and SpaceX Still Caught the Whole Rocket",
+   "title": "SpaceX Caught the Whole Rocket 15 Hours After Clearing a Heat Shield With 2 Missing Tiles",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/mocs1lebv1E/hqdefault.jpg",
    "description": "SpaceX just recovered an entire orbital rocket for the first time: booster and ship, both caught by the tower at Starbase. On the way up, the ship lost two heat-shield tiles, and its path home crossed…"
   },
   {
    "id": "-G3JRKs8Dtc",
-   "title": "xQc Had an AI Copy an Indie Dev's Unreleased Game. The Dev: \"I Feel Pretty Helpless\"",
+   "title": "xQc Vibe-Coded a Solo Dev's Unreleased Game Idea in 15 Minutes. The Dev Feels Helpless",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/-G3JRKs8Dtc/hqdefault.jpg",
    "description": "xQc had the Steam page of an unreleased indie game, Basement to the Sky, open on stream. Thirty minutes later an AI agent handed him his own bottle rocket game. The developer of the original says he f…"
   },
   {
    "id": "P7Yfy4Ebh-8",
-   "title": "Why Godot Movie Maker Videos Flicker When the Camera Moves (and How to Fix It)",
+   "title": "Godot Movie Maker Flicker: The 2 Settings That Fixed It",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/P7Yfy4Ebh-8/hqdefault.jpg",
    "description": "My Godot Movie Maker renders flickered whenever the camera moved. I recorded the same shots 134 times to find the causes, and the two settings that fixed most of it. The checker I used is a free agent…"
   },
   {
    "id": "kciJ-cXcry8",
-   "title": "Claude 5.6 vs 5.5 in Blender: Same Prompt, Same Price. What Did the New Models Build?",
+   "title": "Claude Opus 5.6 vs 5.5 and Sonnet 5.6 vs 5.5 in Blender: Same Price, 39% Fewer Tokens",
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/kciJ-cXcry8/hqdefault.jpg",
    "description": "Claude Opus 5.6 vs 5.5 and Claude Sonnet 5.6 vs 5.5 in Blender. All four models got the same prompt at the same effort level (medium): build a V8 engine cutaway and a marble loop factory from scratch,…"
@@ -181,37 +202,37 @@
    "published": "2026-12-23",
    "thumbnail": "https://i.ytimg.com/vi/YhoqjQD1Q-w/hqdefault.jpg",
    "description": "xQc ran his Roblox game with Claude as the agent in charge. Just after midnight on December 12 he told Claude to fire itself and hand the job to Codex. This is how that handover went, in five orders, …"
-  },
-  {
-   "id": "cHR9bzeC-Bk",
-   "title": "xQc's School of AI Game Dev: Go Big, Scrap It, Keep One Thing",
-   "published": "2026-12-22",
-   "thumbnail": "https://i.ytimg.com/vi/cHR9bzeC-Bk/hqdefault.jpg",
-   "description": "xQc builds games with AI agents live on stream, and three nights in ten days ended the same way. He ordered something huge, scrapped or outgrew it, and came back to one small thing. This is how that g…"
-  },
-  {
-   "id": "1DU_HC4tSFU",
-   "title": "AI Made an Enzyme Without Copying Nature. It Makes a Reaction 200 Million Times Faster",
-   "published": "2026-12-22",
-   "thumbnail": "https://i.ytimg.com/vi/1DU_HC4tSFU/hqdefault.jpg",
-   "description": "AI designed a working enzyme without a template from nature. It speeds up its test reaction about 200 million times. But first the team had to work out why a confident AI was wrong, and what bad examp…"
-  },
-  {
-   "id": "gYxr7GxIZkM",
-   "title": "NASA's Moon Base, Explained: From 12 Days to 12 Months on the Moon",
-   "published": "2026-12-22",
-   "thumbnail": "https://i.ytimg.com/vi/gYxr7GxIZkM/hqdefault.jpg",
-   "description": "NASA's Moon Base, explained in two and a half minutes. All six Apollo landings add up to about 12 days on the Moon. NASA now wants a base near the lunar South Pole that runs for 12 months a year. Here…"
-  },
-  {
-   "id": "WlpHJNedsUs",
-   "title": "Claude Opus 5.6 Beat the Old Model 5 to 0. It Also Sends Some Questions Back to It",
-   "published": "2026-12-21",
-   "thumbnail": "https://i.ytimg.com/vi/WlpHJNedsUs/hqdefault.jpg",
-   "description": "Claude Opus 5.6 finished the same jigsaw puzzle in five tries out of five. Opus 5.5 never finished it. The price per token is the same. So why do some of your questions still go back to an older model…"
   }
  ],
  "shorts": [
+  {
+   "id": "H0tfI86XGAk",
+   "title": "Asmongold Uses Codex and Claude. What About Google's Gemini? #Shorts",
+   "published": "2027-01-01T13:00:37+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/H0tfI86XGAk/hqdefault.jpg",
+   "description": "Asmongold makes his AI games with OpenAI's Codex and with Claude. Google's Gemini never gets a turn. He has two lines about it: \"Probably because it sucks, right?\" (December 15, 2026) and \"Nobody's be…"
+  },
+  {
+   "id": "HbmyM_lgqkM",
+   "title": "Asmongold's $100,000 AI Game Jam: Who Gets the Money #Shorts",
+   "published": "2027-01-01T11:24:41+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/HbmyM_lgqkM/hqdefault.jpg",
+   "description": "Asmongold announced his own AI Game Jam on stream: $100,000 in prizes and 28 days to build a game. This is how the money is split, in his own words and on the jam's site.\nFollow me on X for AI news as…"
+  },
+  {
+   "id": "8u6xPlcWk5k",
+   "title": "Claude Refused to Make Up Progress Numbers for xQc's Dashboard #Shorts",
+   "published": "2027-01-01T05:00:31+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/8u6xPlcWk5k/hqdefault.jpg",
+   "description": "xQc had ten AI helpers building his game and asked Claude for a dashboard to watch them. It came back with no progress bar, on purpose.\nFull movie (14 min), how the whole office was made: https://yout…"
+  },
+  {
+   "id": "ZwpLWej7SFg",
+   "title": "Godot Editor Automation: A Script Drove the Mouse in My Video #Shorts",
+   "published": "2027-01-01T03:00:11+00:00",
+   "thumbnail": "https://i.ytimg.com/vi/ZwpLWej7SFg/hqdefault.jpg",
+   "description": "Nobody held the mouse in these Godot editor shots. A small addon replays a list of steps on the real editor: a move, a click or a key. It draws its own pointer and saves every frame, so the same job g…"
+  },
   {
    "id": "e2EW7nQVl70",
    "title": "Asmongold: Claude vs Codex. 'Claude Is Way Better' #Shorts",
@@ -519,34 +540,6 @@
    "published": "2026-12-15T00:30:35+00:00",
    "thumbnail": "https://i.ytimg.com/vi/BK-FNb53FB8/hqdefault.jpg",
    "description": "Unity 6.7 adds Surface Cache GI to URP: bounce light worked out while the game runs, with no baking and no lightmap UVs.\n\n• Move a light, and the indirect light follows it (Unity's manual: it \"follows…"
-  },
-  {
-   "id": "L8AGxm22_gg",
-   "title": "4 AIs Built the Same Orrery. One Got Earth Wrong. #Shorts",
-   "published": "2026-12-14T13:55:51+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/L8AGxm22_gg/hqdefault.jpg",
-   "description": "Four OpenAI models got the same prompt: build a hand-cranked Solar System orrery in Blender, with one control that turns the crank and moves every planet.\n\nThe test: turn the crank once. Earth must go…"
-  },
-  {
-   "id": "8hbrpCeOIQQ",
-   "title": "Starship Booster 23 Just Fired #Shorts",
-   "published": "2026-12-12T15:58:36+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/8hbrpCeOIQQ/hqdefault.jpg",
-   "description": "Starship's Booster 23 fired its engines on Friday, December 11, 2026, at Starbase Pad 2, ahead of Flight 16.\n\n• On Flight 15 the tower caught the ship for the first time; Super Heavy Booster 22 was di…"
-  },
-  {
-   "id": "dZxjADYv1NU",
-   "title": "GPT-6.3 Made Its Own Launch Video #Shorts",
-   "published": "2026-12-12T00:25:29+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/dZxjADYv1NU/hqdefault.jpg",
-   "description": "OpenAI says GPT-6.3 Astra made its own launch video, using code and animation software. Here is what else is new, from OpenAI's launch post (December 11, 2026).\n\n• For the first time, Astra perceives …"
-  },
-  {
-   "id": "Po1OPrleZxU",
-   "title": "Godot 4.8: Removing 16,000 Nodes Went From 5 Seconds to 4 ms #Shorts",
-   "published": "2026-12-11T12:43:23+00:00",
-   "thumbnail": "https://i.ytimg.com/vi/Po1OPrleZxU/hqdefault.jpg",
-   "description": "Godot 4.8, the final release, came out this week. Its release notes list a speed-up for removing many child nodes: 16,000 nodes went from 3,134 ms to 14 ms, about 220 times faster on Godot's test mach…"
   }
  ]
 }
